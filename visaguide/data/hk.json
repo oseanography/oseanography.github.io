@@ -54,6 +54,11 @@
    "colour": "#7b4fb8",
    "description": "Special documents or permits apply."
   },
+  "notrecog": {
+   "label": "Document not recognised",
+   "colour": "#5d6575",
+   "description": "This passport is not accepted for entering Hong Kong."
+  },
   "visa": {
    "label": "Visa required",
    "colour": "#c4352b",
@@ -166,8 +171,8 @@
   },
   {
    "passport": "British National (Overseas)",
-   "status": "special",
-   "note": "BN(O) passports are not accepted for entering Hong Kong since 31 January 2021. Holders with the right of abode or right to land use their Hong Kong ID card."
+   "status": "notrecog",
+   "note": "BN(O) passports are not accepted for entering Hong Kong since 31 January 2021. A Hong Kong ID card with the right of abode (or right to land) is required instead."
   },
   {
    "passport": "British Overseas Territories citizen",

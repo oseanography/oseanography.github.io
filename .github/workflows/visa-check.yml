@@ -1,0 +1,70 @@
+# Monthly visa check for the visa guide.
+#
+# On the 1st of each month this reads the official visa pages, and if
+# anything changed it opens a pull request for Sean to review and merge.
+# If a page could not be read, it opens an issue instead.
+# It can also be started by hand: Actions tab > "Monthly visa check" > "Run workflow".
+name: Monthly visa check
+
+on:
+  schedule:
+    - cron: "0 9 1 * *" # 09:00 UTC on the 1st (9am UK time in winter, 10am in summer)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: visa-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: visa-bot/monthly-update
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the official pages
+        id: check
+        run: python3 -I .github/visa-bot/check.py --report "$RUNNER_TEMP/report.md"
+
+      - name: Open or update the pull request
+        if: steps.check.outputs.data_changed == 'true' || steps.check.outputs.pages_changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add visaguide/data .github/visa-bot/snapshots
+          git commit -m "Visa guide: monthly check $(date -u +%Y-%m-%d)"
+          git push --force origin "$BRANCH"
+          title="Visa guide: monthly check $(date -u +'%B %Y')"
+          existing=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$existing" ]; then
+            gh pr edit "$existing" --title "$title" --body-file "$RUNNER_TEMP/report.md"
+            echo "Updated pull request #$existing"
+          elif gh pr create --base main --head "$BRANCH" --title "$title" --body-file "$RUNNER_TEMP/report.md"; then
+            n=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+            gh pr edit "$n" --add-assignee "${{ github.repository_owner }}" || true
+          else
+            # Usually means the setting "Allow GitHub Actions to create and
+            # approve pull requests" is off. Leave a note so the changes are not lost.
+            { echo "The monthly visa check found changes but could not open a pull request."
+              echo "Open it here: ${{ github.server_url }}/${{ github.repository }}/compare/main...$BRANCH"
+              echo "(To let the bot do this itself: Settings > Actions > General > tick 'Allow GitHub Actions to create and approve pull requests'.)"
+              echo; cat "$RUNNER_TEMP/report.md"; } > "$RUNNER_TEMP/issue.md"
+            gh issue create --title "$title: please open the pull request" --body-file "$RUNNER_TEMP/issue.md" --assignee "${{ github.repository_owner }}"
+          fi
+
+      - name: Report pages that could not be read
+        if: steps.check.outputs.problems == 'true'
+        run: |
+          gh issue create --title "Visa check $(date -u +'%B %Y'): some pages could not be read" \
+            --body-file "$RUNNER_TEMP/report.md" --assignee "${{ github.repository_owner }}"
+
+      - name: Nothing changed
+        if: steps.check.outputs.data_changed != 'true' && steps.check.outputs.pages_changed != 'true' && steps.check.outputs.problems != 'true'
+        run: echo "No changes on any official page this month. Nothing to do."

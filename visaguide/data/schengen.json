@@ -1,7 +1,7 @@
 {
  "destination": "Schengen Area",
  "lastChecked": "2026-12-12",
- "summary": "Rules for short visits (tourism, business) to the 29 Schengen countries: Austria, Belgium, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden and Switzerland. Visa-free visitors can stay up to 90 days in any 180-day period, counted across all of them together. Cyprus uses the same visa list but is not yet in Schengen; Ireland has its own rules. ETIAS, a planned online travel authorisation for visa-free visitors, has not started and has no start date yet. Studying or working needs a different visa.",
+ "summary": "Rules for short visits (tourism, business) to the 29 Schengen countries: Austria, Belgium, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden and Switzerland. Visa-free visitors can stay up to 90 days in any 180-day period, counted across all of them together. Cyprus uses the same visa list but is not yet in Schengen; Ireland has its own rules. ETIAS, a planned online travel authorisation for visa-free visitors, has not started and has no start date yet. Since 15 July 2026, Schengen rules also apply when arriving in Gibraltar, under the UK–EU agreement on Gibraltar, and time spent there counts towards the 90 days. Gibraltar residents are exempt from the Entry/Exit System.",
  "transitLabel": "Airside transit visa needed",
  "transitNote": "Airside transit: nationals of the 12 marked countries need an airport transit visa even to change planes without leaving the airport. Some Schengen countries ask other nationalities for one too, so check the rules of the country where you change planes. People holding a valid visa or residence permit for a Schengen country, the US, Canada, Japan or a few others are usually exempt.",
  "sources": [
@@ -16,6 +16,10 @@
   {
    "title": "EUR-Lex: Implementing Regulation (EU) 2026/496 (Georgia, diplomatic and service passports)",
    "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/496/oj/eng"
+  },
+  {
+   "title": "House of Commons Library: UK–EU agreement in respect of Gibraltar (applies from 15 July 2026)",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10980/"
   },
   {
    "title": "Wikipedia: Visa policy of the Schengen Area",
@@ -156,7 +160,8 @@
   },
   {
    "passport": "British Overseas Territories citizen",
-   "status": "free"
+   "status": "free",
+   "note": "Gibraltar residents are exempt from the Entry/Exit System (fingerprints and photo at the border)."
   },
   {
    "passport": "Brunei",

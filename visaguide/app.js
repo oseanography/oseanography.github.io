@@ -69,7 +69,8 @@ function passportFor(shapeName) {
 
 function drawMap() {
   const w = 960, h = 470;
-  const projection = d3.geoNaturalEarth1().fitSize([w, h], { type: "FeatureCollection", features: world });
+  // Centre the map on 11°E so the edge falls in the Bering Strait: all of Russia stays on the right.
+  const projection = d3.geoNaturalEarth1().rotate([-11, 0]).fitSize([w, h], { type: "FeatureCollection", features: world });
   const path = d3.geoPath(projection);
   const svg = els.map;
   svg.setAttribute("viewBox", `0 0 ${w} ${h}`);

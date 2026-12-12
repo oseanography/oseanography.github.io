@@ -19,6 +19,11 @@
   }
  ],
  "statuses": {
+  "hkid": {
+   "label": "HKID",
+   "colour": "#0f766e",
+   "description": "Hong Kong residents enter with their Hong Kong ID card."
+  },
   "free180": {
    "label": "Visa-free 180 days",
    "colour": "#0b5d2e",
@@ -402,8 +407,8 @@
   },
   {
    "passport": "Hong Kong",
-   "status": "special",
-   "note": "Hong Kong permanent residents (HKSAR passport or permanent ID card) do not need a visa."
+   "status": "hkid",
+   "note": "Hong Kong permanent residents (HKSAR passport holders) enter with their Hong Kong permanent identity card (HKID). No visa needed."
   },
   {
    "passport": "Hungary",

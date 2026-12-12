@@ -264,7 +264,8 @@
   {
    "passport": "China",
    "status": "visa",
-   "transitVisa": true
+   "transitVisa": true,
+   "label": "China (mainland)"
   },
   {
    "passport": "Colombia",

@@ -1,0 +1,31 @@
+:root { --bg:#f6f7f9; --card:#fff; --text:#1d2433; --muted:#5d6575; --line:#e2e5ea; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.45; }
+header { background:#1d2433; color:#fff; padding:28px 20px; text-align:center; }
+header h1 { margin:0; font-size:2rem; }
+.tagline { margin:6px 0 0; color:#c9cfdb; }
+main { max-width:1000px; margin:0 auto; padding:20px; }
+.controls { display:flex; gap:14px; flex-wrap:wrap; }
+.controls label { display:flex; flex-direction:column; font-size:.85rem; color:var(--muted); gap:4px; }
+.controls .grow { flex:1; min-width:220px; }
+select, input { font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--text); }
+.summary { color:var(--muted); margin:16px 0 8px; }
+.filters { display:flex; gap:8px; flex-wrap:wrap; margin:8px 0; }
+.chip { border:2px solid var(--c); background:#fff; color:var(--text); border-radius:999px; padding:6px 14px; font:inherit; font-size:.9rem; cursor:pointer; }
+.chip .dot { display:inline-block; width:10px; height:10px; border-radius:50%; background:var(--c); margin-right:6px; }
+.chip[aria-pressed="true"] { background:var(--c); color:#fff; }
+.chip[aria-pressed="true"] .dot { background:#fff; }
+.count { font-size:.85rem; color:var(--muted); margin:8px 0; }
+.results { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:10px; }
+.results li { background:var(--card); border:1px solid var(--line); border-left:6px solid var(--c); border-radius:8px; padding:12px 14px; }
+.results .name { font-weight:600; display:flex; justify-content:space-between; gap:8px; align-items:baseline; }
+.results .status { color:var(--c); font-size:.85rem; font-weight:600; white-space:nowrap; }
+.results .note { font-size:.85rem; color:var(--muted); margin-top:6px; }
+.badge { display:inline-block; font-size:.72rem; padding:1px 7px; border-radius:4px; margin-top:6px; margin-right:4px; }
+.badge.transit { background:#fff1d6; color:#8a5a00; }
+.badge.guess { background:#eee; color:#444; border:1px dashed #888; cursor:help; }
+.empty { color:var(--muted); }
+.about { margin-top:36px; padding-top:12px; border-top:1px solid var(--line); font-size:.9rem; }
+.about h2 { font-size:1.1rem; }
+.about a { color:#2f6fd6; }
+.disclaimer { background:#fff8e5; border:1px solid #f0dca0; padding:10px 12px; border-radius:8px; }

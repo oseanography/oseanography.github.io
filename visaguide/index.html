@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visa Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Visa Guide</h1>
+    <p class="tagline">Do I need a visa? Pick a destination, then find your passport.</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label>Destination
+        <select id="destination"></select>
+      </label>
+      <label class="grow">Passport
+        <input id="search" type="search" placeholder="Type a country, e.g. Japan" autocomplete="off">
+      </label>
+    </section>
+
+    <p id="summary" class="summary"></p>
+    <div id="filters" class="filters" role="group" aria-label="Filter by status"></div>
+    <p id="count" class="count"></p>
+    <ul id="results" class="results"></ul>
+
+    <section class="about">
+      <h2>About this data</h2>
+      <p id="checked"></p>
+      <p>Badges: <span class="badge transit">Transit visa</span> means you also need a visa just to change planes in the UK.
+         <span class="badge guess">?</span> marks something I interpreted rather than read directly from the source.</p>
+      <p>Sources:</p>
+      <ul id="sources"></ul>
+      <p class="disclaimer">This is a hobby project and may be out of date. Always check the official government website before you travel.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

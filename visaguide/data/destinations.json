@@ -1,0 +1,9 @@
+{
+ "destinations": [
+  {
+   "id": "uk",
+   "name": "United Kingdom",
+   "file": "data/uk.json"
+  }
+ ]
+}

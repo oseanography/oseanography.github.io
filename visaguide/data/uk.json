@@ -1,0 +1,942 @@
+{
+ "destination": "United Kingdom",
+ "lastChecked": "2026-12-12",
+ "summary": "Rules for short visits (tourism, family, business meetings) of up to 6 months. Working, studying or moving to the UK needs a different visa.",
+ "sources": [
+  {
+   "title": "GOV.UK: UK visa requirements for international carriers (updated 3 Aug 2026)",
+   "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers"
+  },
+  {
+   "title": "GOV.UK: Immigration Rules, Appendix ETA National List (updated 10 Dec 2026)",
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list"
+  },
+  {
+   "title": "GOV.UK: When you do not need an ETA",
+   "url": "https://www.gov.uk/eta/when-not-need-eta"
+  },
+  {
+   "title": "Wikipedia: Visa policy of the United Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_the_United_Kingdom"
+  }
+ ],
+ "statuses": {
+  "free": {
+   "label": "No visa or ETA",
+   "colour": "#1a7f37",
+   "description": "Enter freely, no paperwork in advance."
+  },
+  "eta": {
+   "label": "ETA needed",
+   "colour": "#2f6fd6",
+   "description": "No visa, but apply online for an Electronic Travel Authorisation before you travel. Valid 2 years, stays of up to 6 months."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a Standard Visitor visa before you travel."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Albania",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Andorra",
+   "status": "eta"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "eta"
+  },
+  {
+   "passport": "Argentina",
+   "status": "eta"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "eta"
+  },
+  {
+   "passport": "Austria",
+   "status": "eta"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "eta"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "eta"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Barbados",
+   "status": "eta"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Belgium",
+   "status": "eta"
+  },
+  {
+   "passport": "Belize",
+   "status": "eta"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "visa"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Brazil",
+   "status": "eta"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free",
+   "note": "BN(O) passport holders do not need an ETA. There is also a BN(O) route to live in the UK."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free",
+   "note": "BOTC passport holders do not need an ETA."
+  },
+  {
+   "passport": "Brunei",
+   "status": "eta"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "eta"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Canada",
+   "status": "eta"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "eta"
+  },
+  {
+   "passport": "China",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and service passport holders can transit airside without a visa."
+  },
+  {
+   "passport": "Colombia",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Became visa-required on 26 November 2024."
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "eta"
+  },
+  {
+   "passport": "Croatia",
+   "status": "eta"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "eta"
+  },
+  {
+   "passport": "Czechia",
+   "status": "eta"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Denmark",
+   "status": "eta"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Estonia",
+   "status": "eta"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa"
+  },
+  {
+   "passport": "Finland",
+   "status": "eta"
+  },
+  {
+   "passport": "France",
+   "status": "eta"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Germany",
+   "status": "eta"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Greece",
+   "status": "eta"
+  },
+  {
+   "passport": "Grenada",
+   "status": "eta"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "eta"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guyana",
+   "status": "eta"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "eta",
+   "note": "Hong Kong SAR passport. British National (Overseas) passport holders are listed separately."
+  },
+  {
+   "passport": "Hungary",
+   "status": "eta"
+  },
+  {
+   "passport": "Iceland",
+   "status": "eta"
+  },
+  {
+   "passport": "India",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can transit without a visa."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ireland",
+   "status": "free",
+   "note": "Common Travel Area: Irish citizens can live, work and travel freely in the UK."
+  },
+  {
+   "passport": "Israel",
+   "status": "eta"
+  },
+  {
+   "passport": "Italy",
+   "status": "eta"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Japan",
+   "status": "eta"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kiribati",
+   "status": "eta"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kuwait",
+   "status": "eta"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "eta"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Libya",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "eta"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "eta"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "eta"
+  },
+  {
+   "passport": "Macao",
+   "status": "eta",
+   "note": "Macao SAR passport."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Malaysia",
+   "status": "eta"
+  },
+  {
+   "passport": "Maldives",
+   "status": "eta"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "eta"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "eta"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "eta"
+  },
+  {
+   "passport": "Mexico",
+   "status": "eta"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "eta"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Monaco",
+   "status": "eta"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Nauru",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Listed on GOV.UK under its local name 'Naoero'.",
+   "guess": "GOV.UK spells it 'Naoero'; I've assumed this means Nauru."
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Netherlands",
+   "status": "eta"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "eta"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Passport not recognised by the UK. A separate form is issued to go with the e-Visa.",
+   "guess": "Not a recognised state; included because GOV.UK lists it."
+  },
+  {
+   "passport": "Norway",
+   "status": "eta"
+  },
+  {
+   "passport": "Oman",
+   "status": "eta"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Palau",
+   "status": "eta"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Panama",
+   "status": "eta"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "eta"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "eta"
+  },
+  {
+   "passport": "Peru",
+   "status": "eta"
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa"
+  },
+  {
+   "passport": "Poland",
+   "status": "eta"
+  },
+  {
+   "passport": "Portugal",
+   "status": "eta"
+  },
+  {
+   "passport": "Qatar",
+   "status": "eta",
+   "note": "First country to need an ETA (from November 2023)."
+  },
+  {
+   "passport": "Romania",
+   "status": "eta"
+  },
+  {
+   "passport": "Russia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "eta"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "eta"
+  },
+  {
+   "passport": "Samoa",
+   "status": "eta"
+  },
+  {
+   "passport": "San Marino",
+   "status": "eta"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "eta"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Serbia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Seychelles",
+   "status": "eta"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Singapore",
+   "status": "eta"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "eta"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "eta"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "eta"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Passport not recognised by the UK. A separate form is issued to go with the e-Visa."
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic passport holders can transit airside without a visa."
+  },
+  {
+   "passport": "South Korea",
+   "status": "eta"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Spain",
+   "status": "eta"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "eta"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "eta"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Taiwan",
+   "status": "eta",
+   "note": "ETA only if the passport shows the Taiwan ID card number. Otherwise a visa is needed."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Thailand",
+   "status": "visa"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "eta"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic passport holders can transit airside without a visa."
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "eta"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ukraine",
+   "status": "visa"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "eta"
+  },
+  {
+   "passport": "United Kingdom",
+   "status": "free",
+   "note": "British citizens have the right of abode. Not a visitor."
+  },
+  {
+   "passport": "United States",
+   "status": "eta"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "eta"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Vatican City",
+   "status": "eta"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Visa required. Holders of older non-biometric passports also need a transit visa; biometric passport holders do not."
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can transit airside without a visa."
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa",
+   "transitVisa": true
+  }
+ ]
+}

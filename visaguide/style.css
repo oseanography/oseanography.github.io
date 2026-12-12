@@ -37,7 +37,6 @@ select, input { font:inherit; padding:10px 12px; border:1px solid var(--line); b
 #map path { stroke:#fff; stroke-width:.4; cursor:pointer; }
 #map path.nodata { fill:#c9ced6; cursor:default; }
 #map path.faded { opacity:.25; }
-#map path.dest { stroke:#1d2433; stroke-width:1.6; }
 #map path.picked { stroke:#1d2433; stroke-width:1.2; }
 #map path:hover { filter:brightness(1.15); }
 .map-wrap figcaption { font-size:.8rem; color:var(--muted); background:#fff; padding:6px 10px; }
@@ -51,4 +50,3 @@ main { display:flex; flex-direction:column; }
 main.searching #filters { display:none; }
 main.searching .map-wrap { order:1; }
 main.searching .about { order:2; }
-#map .dot.dest circle { stroke:#1d2433; stroke-width:1.6; }

@@ -1,5 +1,5 @@
 {
- "_about": "Settings for the monthly visa bot (check.py). 'manual' passports are never changed by the bot: their rules have exceptions a person words by hand, so the bot only flags changes on the source page. 'names' maps names used on official pages to the passport names in visaguide/data. 'ignore' lists source rows that are not a passport in our data.",
+ "_about": "Settings for the monthly visa bot (check.py). 'manual' passports are never changed by the bot: their rules have exceptions a person words by hand, so the bot only flags changes on the source page. 'names' maps names used on official pages to the passport names in visaguide/data. 'ignore' lists source rows that are not a passport in our data. 'wiki-policy' sources are only compared with the guide: differences are listed in the pull request, never applied.",
  "names": {
   "china (people's republic of)": "China",
   "people's republic of china": "China",
@@ -68,21 +68,215 @@
   "timor leste": "Timor-Leste",
   "guinea bissau": "Guinea-Bissau"
  },
- "ignore": ["stateless", "other foreign countries", "refugee", "travel document", "document of identity", "non-national", "alien's passport", "aliens passport"],
+ "ignore": [
+  "stateless",
+  "other foreign countries",
+  "refugee",
+  "travel document",
+  "document of identity",
+  "non-national",
+  "alien's passport",
+  "aliens passport"
+ ],
  "destinations": {
   "uk": {
-   "manual": ["United Kingdom", "Ireland", "British National (Overseas)", "British Overseas Territories citizen", "Taiwan", "Venezuela"],
+   "manual": [
+    "United Kingdom",
+    "Ireland",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Taiwan",
+    "Venezuela"
+   ],
    "sources": [
-    {"id": "uk-visa-nationals", "kind": "uk-carriers", "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers", "min_items": 80},
-    {"id": "uk-eta-list", "kind": "uk-eta", "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list", "min_items": 50},
-    {"id": "uk-eta-exemptions", "kind": "text", "url": "https://www.gov.uk/eta/when-not-need-eta"}
+    {
+     "id": "uk-visa-nationals",
+     "kind": "uk-carriers",
+     "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers",
+     "min_items": 80
+    },
+    {
+     "id": "uk-eta-list",
+     "kind": "uk-eta",
+     "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+     "min_items": 50
+    },
+    {
+     "id": "uk-eta-exemptions",
+     "kind": "text",
+     "url": "https://www.gov.uk/eta/when-not-need-eta"
+    },
+    {
+     "id": "uk-wikipedia",
+     "kind": "wiki-policy",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_the_United_Kingdom&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_the_United_Kingdom",
+     "min_items": 100,
+     "rules": {
+      "skip": [
+       "history",
+       "date of visa changes",
+       "statistic",
+       "visitor",
+       "arrival",
+       "reciproc",
+       "tubercul",
+       "\\bfees?\\b",
+       "former",
+       "cancel",
+       "abolish",
+       "diplomatic",
+       "official passport",
+       "service passport",
+       "\\birish\\b",
+       "bivs",
+       "future",
+       "proposed",
+       "planned",
+       "suspend",
+       "previous",
+       "transit.{0,20}(exempt|without)",
+       "twov",
+       "see also",
+       "references"
+      ],
+      "sections": [
+       [
+        "transit",
+        "transit"
+       ],
+       [
+        "electronic travel|\\beta\\b",
+        "eta"
+       ],
+       [
+        "not required|visa[- ]?free|exempt|waiver|without a visa",
+        "exempt"
+       ],
+       [
+        "visa required|required to (possess|obtain|hold) a visa|requires? a visa|need a visa|visa nationals",
+        "visa"
+       ]
+      ]
+     },
+     "compat": {
+      "exempt": [
+       "free",
+       "eta"
+      ],
+      "eta": [
+       "eta"
+      ],
+      "visa": [
+       "visa"
+      ]
+     },
+     "words": {
+      "exempt": "No visa needed"
+     }
+    }
    ]
   },
   "hk": {
-   "manual": ["China", "Hong Kong", "Macao", "Taiwan", "British National (Overseas)", "Kosovo", "Northern Cyprus"],
+   "manual": [
+    "China",
+    "Hong Kong",
+    "Macao",
+    "Taiwan",
+    "British National (Overseas)",
+    "Kosovo",
+    "Northern Cyprus"
+   ],
    "sources": [
-    {"id": "hk-immd-part2", "kind": "hk-immd", "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html", "min_items": 150},
-    {"id": "hk-wikipedia-china-macao-taiwan", "kind": "wiki-keywords", "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Hong_Kong&action=raw", "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Hong_Kong", "keywords": ["mainland", "two-way permit", "macao", "macau", "taiwan", "hukou", "mainland travel permit"]}
+    {
+     "id": "hk-immd-part2",
+     "kind": "hk-immd",
+     "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+     "min_items": 150
+    },
+    {
+     "id": "hk-wikipedia-china-macao-taiwan",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Hong_Kong&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Hong_Kong",
+     "keywords": [
+      "mainland",
+      "two-way permit",
+      "macao",
+      "macau",
+      "taiwan",
+      "hukou",
+      "mainland travel permit"
+     ]
+    },
+    {
+     "id": "hk-wikipedia",
+     "kind": "wiki-policy",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Hong_Kong&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Hong_Kong",
+     "min_items": 100,
+     "rules": {
+      "skip": [
+       "history",
+       "date of visa changes",
+       "statistic",
+       "visitor",
+       "arrival",
+       "reciproc",
+       "tubercul",
+       "\\bfees?\\b",
+       "former",
+       "cancel",
+       "abolish",
+       "diplomatic",
+       "official passport",
+       "service passport",
+       "\\birish\\b",
+       "bivs",
+       "future",
+       "proposed",
+       "planned",
+       "suspend",
+       "previous",
+       "transit.{0,20}(exempt|without)",
+       "twov",
+       "see also",
+       "references"
+      ],
+      "days_from_line": true,
+      "sections": [
+       [
+        "pre-arrival|\\bpar\\b",
+        "par"
+       ],
+       [
+        "\\b180 days",
+        "free180"
+       ],
+       [
+        "\\b90 days",
+        "free90"
+       ],
+       [
+        "\\b30 days",
+        "free30"
+       ],
+       [
+        "\\b14 days",
+        "free14"
+       ],
+       [
+        "\\b7 days",
+        "free7"
+       ],
+       [
+        "visa required|required to (possess|obtain|hold) a visa|requires? a visa|need a visa",
+        "visa"
+       ]
+      ]
+     },
+     "compat": {}
+    }
    ]
   }
  }

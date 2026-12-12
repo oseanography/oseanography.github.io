@@ -392,6 +392,85 @@ def read_wiki_keywords(page, names, keywords):
     return {"items": lines, "status": {}, "unmatched": [], "updated": None}
 
 
+FLAG_RE = re.compile(r"\{\{\s*(?:flag|flagu|flagcountry|flagicon|flag icon|flagdeco|flaglink)\s*\|\s*([^|}]+)", re.I)
+
+
+def classify(context, rules):
+    c = context.lower()
+    if any(re.search(x, c) for x in rules.get("skip", [])):
+        return "SKIP"
+    for pattern, cat in rules.get("sections", []):
+        if re.search(pattern, c):
+            return cat
+    return None
+
+
+def read_wiki_policy(page, names, rules):
+    """Reads a Wikipedia 'Visa policy of ...' article (raw wikitext).
+
+    Countries are found through their flag templates ({{flag|France}}), and
+    each one gets the category of the heading or label it is listed under
+    (for example "Visa not required (90 days)" -> free90). The rules for
+    turning headings into categories are in config.json.
+    """
+    headings = {}
+    label = ""
+    found = {}          # passport -> set of categories
+    lines_seen = []
+    for line in page.splitlines():
+        h = re.match(r"^(=+)\s*(.*?)\s*=+\s*$", line)
+        if h:
+            level = len(h.group(1))
+            headings = {k: v for k, v in headings.items() if k < level}
+            headings[level] = h.group(2)
+            label = ""
+            continue
+        flags = FLAG_RE.findall(line)
+        if not flags:
+            t = re.sub(r"<ref.*?(</ref>|/>)", "", line).strip()
+            t2 = re.sub(r"[{}|'\[\]!;:*#=-]", "", t).strip()
+            if t2 and len(t2) < 150 and not t.startswith(("{{div", "{{col", "{{refbegin", "|}", "{|", "[[File", "[[Image")):
+                label = t2
+            continue
+        context = " / ".join(headings[k] for k in sorted(headings)) + " / " + label
+        cat = classify(context, rules)
+        if cat is None:
+            # a table row may carry its own "90 days" style text
+            m = re.search(r"(\d+)\s*days", line.lower())
+            if m and rules.get("days_from_line"):
+                cat = "free" + m.group(1)
+        if cat in (None, "SKIP"):
+            continue
+        for name in flags:
+            p = names.find(name.strip())
+            if p and p != "IGNORE":
+                found.setdefault(p, set()).add(cat)
+                lines_seen.append(f"{cat}: {p}")
+    return {"items": sorted(set(lines_seen)), "found": found, "status": {}, "unmatched": [], "updated": None}
+
+
+def wiki_differences(data, found, compat, words):
+    """Lists passports where Wikipedia and the guide disagree."""
+    out = []
+    statuses = data.get("statuses", {})
+    transit_listed = sum(1 for cats in found.values() if "transit" in cats)
+    for e in data["entries"]:
+        p = e["passport"]
+        cats = found.get(p, set())
+        main = {c for c in cats if c != "transit"}
+        if main:
+            ok = any(e["status"] in compat.get(c, [c]) for c in main)
+            if not ok:
+                wiki_words = " or ".join(sorted({words.get(c) or label(statuses, compat.get(c, [c])[0]) for c in main}))
+                out.append(f"{p}: Wikipedia says **{wiki_words}**, the guide says **{label(statuses, e['status'])}**")
+        if transit_listed >= 10:
+            if "transit" in cats and not e.get("transitVisa") and e["status"] == "visa":
+                out.append(f"{p}: Wikipedia lists it as needing an airside transit visa, the guide does not")
+            elif "transit" not in cats and e.get("transitVisa"):
+                out.append(f"{p}: the guide says it needs an airside transit visa, Wikipedia does not list it")
+    return out
+
+
 # ---------------------------------------------------------------- comparing
 
 def load_json(path):
@@ -475,6 +554,7 @@ def main():
     auto, by_hand, page_changes, problems = [], [], [], []
     data_changed = False
     checked_ok = []
+    wiki_report = []
 
     for d in dests:
         did, dname = d["id"], d["name"]
@@ -493,11 +573,18 @@ def main():
             sid = src["id"]
             try:
                 page = fetch(src, args.offline)
-                if src["kind"] == "wiki-keywords":
+                if src["kind"] == "wiki-policy":
+                    res = read_wiki_policy(page, names, src["rules"])
+                    if len(res["found"]) < src.get("min_items", 50):
+                        by_hand.append(f"**{dname}**: the bot could only read {len(res['found'])} countries from {src['page']}, so its Wikipedia comparison is incomplete. Wikipedia may have changed how the article is laid out.")
+                    diffs = wiki_differences(data, res["found"], src.get("compat", {}), src.get("words", {}))
+                    res["items"] = diffs or ["(no differences)"]
+                    res["wiki_diffs"] = diffs
+                elif src["kind"] == "wiki-keywords":
                     res = read_wiki_keywords(page, names, [k.lower() for k in src["keywords"]])
                 else:
                     res = READERS[src["kind"]](page, names)
-                if src.get("min_items") and len(res["items"]) < src["min_items"]:
+                if src["kind"] != "wiki-policy" and src.get("min_items") and len(res["items"]) < src["min_items"]:
                     raise SourceError(f"found only {len(res['items'])} countries, expected at least {src['min_items']} (the page layout may have changed)")
             except SourceError as e:
                 problems.append(f"**{dname}**: {src.get('page', src['url'])} — {e}")
@@ -506,6 +593,8 @@ def main():
             results[sid] = res
             for u in res["unmatched"]:
                 by_hand.append(f"**{dname}**: the page lists “{u}”, which the bot could not match to a passport in the guide. If it is a new country, add it by hand; if it is a different spelling, add it to `names` in `.github/visa-bot/config.json`.")
+            if res.get("wiki_diffs") is not None:
+                wiki_report.append((dname, src["page"], res["wiki_diffs"]))
             snap_path, old, new = snapshot_diff(sid, res["items"])
             if old != new:
                 link = src.get("page", src["url"])
@@ -587,8 +676,15 @@ def main():
         out += ["### Please check by hand", "", "The bot did not change these, because they need a person's judgement.", ""] + [f"- [ ] {b}" for b in by_hand] + [""]
     if problems:
         out += ["### Pages the bot could not read", "", "Nothing was changed for these destinations. If this keeps happening, the page has probably been redesigned and the bot needs a fix.", ""] + [f"- {p}" for p in problems] + [""]
+    if wiki_report and (auto or by_hand or problems or page_changes):
+        out += ["### Where Wikipedia and the guide disagree", "", "The bot never changes the guide because of Wikipedia. The official pages win, but a difference can be a hint that something changed, or that a card needs a closer look.", ""]
+        for dname, link, diffs in wiki_report:
+            if diffs:
+                out += [f"**{dname}** ({link}):", ""] + [f"- [ ] {x}" for x in diffs] + [""]
+            else:
+                out += [f"**{dname}**: no differences with {link}.", ""]
     if page_changes:
-        out += ["### What changed on the official pages", ""]
+        out += ["### What changed on the pages", ""]
         for dname, link, diff in page_changes:
             if diff is None:
                 out.append(f"- **{dname}**: first copy of {link} saved, so next month's check can show what changed.")

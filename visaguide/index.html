@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visa Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <svg class="logo" viewBox="0 0 64 80" aria-hidden="true">
+      <rect x="4" y="2" width="56" height="76" rx="6" fill="#7a1f2b"/>
+      <rect x="9" y="7" width="46" height="66" rx="3" fill="none" stroke="#d9b45a" stroke-width="1.5"/>
+      <circle cx="32" cy="34" r="13" fill="none" stroke="#d9b45a" stroke-width="2"/>
+      <ellipse cx="32" cy="34" rx="5.5" ry="13" fill="none" stroke="#d9b45a" stroke-width="1.5"/>
+      <path d="M19 34h26M21.5 27h21M21.5 41h21" stroke="#d9b45a" stroke-width="1.5"/>
+      <text x="32" y="61" text-anchor="middle" font-size="7" font-family="Georgia, serif" letter-spacing="1.5" fill="#d9b45a">PASSPORT</text>
+    </svg>
+    <div class="title">
+      <h1>Visa Guide</h1>
+      <p class="tagline">Do I need a visa? Pick a destination, then find your passport.</p>
+    </div>
+  </header>
+  <div class="wip" role="note"><strong>Under construction.</strong> Only the United Kingdom is covered so far. More destinations are coming.</div>
+
+  <main>
+    <section class="controls">
+      <label>Destination
+        <select id="destination"></select>
+      </label>
+      <label class="grow">Passport
+        <input id="search" type="search" placeholder="Type a country, e.g. Japan" autocomplete="off">
+      </label>
+    </section>
+
+    <p id="summary" class="summary"></p>
+    <div id="filters" class="filters" role="group" aria-label="Filter by status"></div>
+    <figure class="map-wrap">
+      <svg id="map" role="img" aria-label="World map coloured by visa status"></svg>
+      <div id="tip" class="tip" hidden></div>
+      <figcaption>Click a country to see its details below. Click it again to clear. Dark outline: the destination.</figcaption>
+    </figure>
+    <p id="count" class="count"></p>
+    <ul id="results" class="results"></ul>
+
+    <section class="about">
+      <h2>About this data</h2>
+      <p id="checked"></p>
+      <p>Transit: everyone marked <strong>Visa required</strong> needs a visa to transit <em>landside</em> (passing through UK border control, e.g. to change airports or collect bags). <span class="badge transit">Airside transit visa needed</span> means a Direct Airside Transit Visa is needed even to change planes without leaving the airport.</p>
+      <p>Sources:</p>
+      <ul id="sources"></ul>
+      <p class="disclaimer">This is a hobby project and may be out of date. Always check the official government website before you travel.</p>
+    </section>
+  </main>
+
+  <script src="lib/d3-array.min.js"></script>
+  <script src="lib/d3-geo.min.js"></script>
+  <script src="lib/topojson-client.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

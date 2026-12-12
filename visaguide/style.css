@@ -42,3 +42,10 @@ select, input { font:inherit; padding:10px 12px; border:1px solid var(--line); b
 #map path:hover { filter:brightness(1.15); }
 .map-wrap figcaption { font-size:.8rem; color:var(--muted); background:#fff; padding:6px 10px; }
 .tip { position:absolute; pointer-events:none; background:#1d2433; color:#fff; font-size:.8rem; padding:5px 8px; border-radius:6px; white-space:nowrap; transform:translate(-50%, -120%); }
+#map .dot { cursor:pointer; }
+#map .dot line { stroke:#1d2433; stroke-width:.8; }
+#map .dot circle { stroke:#fff; stroke-width:1.5; }
+#map .dot text { font-size:10px; fill:#1d2433; font-weight:700; paint-order:stroke; stroke:#dfe9f3; stroke-width:3px; }
+#map .dot:hover circle { r:7; }
+#map .dot.faded { opacity:.25; }
+#map .dot.picked circle { stroke:#1d2433; }

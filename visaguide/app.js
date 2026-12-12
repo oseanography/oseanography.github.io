@@ -93,6 +93,34 @@ function drawMap() {
     });
     svg.append(p);
   }
+  // Places too small to click get a dot, nudged aside (dx, dy in map pixels) with a short line.
+  const dots = [
+    { shape: "Hong Kong", label: "HK", dx: 18, dy: -4 },
+    { shape: "Macao", label: "Macao", dx: 6, dy: 18 },
+  ];
+  const ns = "http://www.w3.org/2000/svg";
+  for (const d of dots) {
+    const f = world.find(f => f.properties.name === d.shape);
+    const entry = f && passportFor(d.shape);
+    if (!entry) continue;
+    const [x, y] = projection(d3.geoCentroid(f));
+    const g = document.createElementNS(ns, "g");
+    g.setAttribute("class", "dot");
+    g.innerHTML = `<line x1="${x}" y1="${y}" x2="${x + d.dx}" y2="${y + d.dy}"/>
+      <circle cx="${x + d.dx}" cy="${y + d.dy}" r="5"/>
+      <text x="${x + d.dx + (d.dx < 0 ? -8 : 8)}" y="${y + d.dy + 3}" text-anchor="${d.dx < 0 ? "end" : "start"}">${d.label}</text>`;
+    const c = g.querySelector("circle");
+    c.style.fill = data.statuses[entry.status].colour;
+    g.entry = entry; g.shapeName = d.shape;
+    g.addEventListener("mousemove", ev => showTip(ev, g));
+    g.addEventListener("mouseleave", () => els.tip.hidden = true);
+    g.addEventListener("click", () => {
+      picked = picked === entry.passport ? null : entry.passport;
+      els.search.value = picked || "";
+      render();
+    });
+    svg.append(g);
+  }
 }
 
 function showTip(ev, p) {

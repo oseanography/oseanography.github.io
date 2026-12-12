@@ -94,7 +94,8 @@
   "south georgia and the south sandwich islands": "British Overseas Territories citizen",
   "the sovereign base areas of akrotiri and dhekelia": "British Overseas Territories citizen",
   "sovereign base areas of akrotiri and dhekelia": "British Overseas Territories citizen",
-  "turks and caicos islands": "British Overseas Territories citizen"
+  "turks and caicos islands": "British Overseas Territories citizen",
+  "congo (democratic republic of)": "DR Congo"
  },
  "ignore": [
   "stateless",
@@ -179,11 +180,15 @@
        "transit.{0,20}(exempt|without)",
        "twov",
        "see also",
-       "references"
+       "references",
+       "non-ordinary",
+       "ukraine scheme",
+       "without right of abode",
+       "as of right"
       ],
       "sections": [
        [
-        "direct airside transit|\\bdatv\\b|airside transit visa",
+        "direct airside transit|\\bdatv\\b|airside transit visa|transit visa required",
         "transit"
        ],
        [
@@ -292,7 +297,11 @@
        "transit.{0,20}(exempt|without)",
        "twov",
        "see also",
-       "references"
+       "references",
+       "non-ordinary",
+       "ukraine scheme",
+       "without right of abode",
+       "as of right"
       ],
       "days_from_line": true,
       "sections": [

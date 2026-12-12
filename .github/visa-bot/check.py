@@ -24,6 +24,7 @@ import os
 import re
 import sys
 import unicodedata
+import urllib.error
 import urllib.request
 from html.parser import HTMLParser
 
@@ -41,23 +42,36 @@ class SourceError(Exception):
 # ---------------------------------------------------------------- fetching
 
 def fetch(src, offline):
+    """Downloads a source page. Returns (page, n): n is 0 for the main url,
+    or 1, 2, ... for the first, second ... address in the source's optional
+    "fallbacks" list, tried in order when the main one cannot be read
+    (some government sites refuse requests from GitHub's servers)."""
+    urls = [src["url"]] + list(src.get("fallbacks", []))
     if offline:
-        path = os.path.join(offline, src["id"] + ".html")
-        if not os.path.exists(path):
-            raise SourceError("no saved copy for testing")
-        with open(path, encoding="utf-8") as f:
-            return f.read()
-    req = urllib.request.Request(src["url"], headers={"User-Agent": UA, "Accept-Language": "en"})
-    last = None
-    for _ in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                raw = r.read()
-                charset = r.headers.get_content_charset() or "utf-8"
-                return raw.decode(charset, errors="replace")
-        except Exception as e:  # network trouble: try again
-            last = e
-    raise SourceError(f"could not download the page ({last})")
+        for n in range(len(urls)):
+            path = os.path.join(offline, src["id"] + (f"-alt{n}" if n else "") + ".html")
+            if os.path.exists(path):
+                with open(path, encoding="utf-8") as f:
+                    return f.read(), n
+        raise SourceError("could not download the page (no saved copy for testing)")
+    errors = []
+    for n, url in enumerate(urls):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en"})
+        last = None
+        for _ in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    raw = r.read()
+                    charset = r.headers.get_content_charset() or "utf-8"
+                    return raw.decode(charset, errors="replace"), n
+            except urllib.error.HTTPError as e:  # the site said no: retrying won't help
+                last = e
+                if e.code in (401, 403, 404, 410, 451):
+                    break
+            except Exception as e:  # network trouble: try again
+                last = e
+        errors.append(f"{url}: {last}")
+    raise SourceError("could not download the page (" + "; ".join(errors) + ")")
 
 
 # ------------------------------------------------------- turning HTML into blocks
@@ -634,7 +648,7 @@ def main():
         for src in conf["sources"]:
             sid = src["id"]
             try:
-                page = fetch(src, args.offline)
+                page, alt = fetch(src, args.offline)
                 if src["kind"] == "wiki-policy":
                     res = read_wiki_policy(page, names, src["rules"])
                     if len(res["found"]) < src.get("min_items", 50):
@@ -653,6 +667,11 @@ def main():
                 if src["kind"] != "wiki-policy" and src.get("min_items") and len(res["items"]) < src["min_items"]:
                     raise SourceError(f"found only {len(res['items'])} countries, expected at least {src['min_items']} (the page layout may have changed)")
             except SourceError as e:
+                if src.get("soft") and str(e).startswith("could not download"):
+                    # A site known to block automated checks: ask for a look by hand
+                    # instead of stopping the whole destination.
+                    by_hand.append(f"**{dname}**: the bot could not open {src.get('page', src['url'])}: {e}. Please open it yourself and check nothing changed since {data.get('lastChecked', 'the last check')}.")
+                    continue
                 problems.append(f"**{dname}**: {src.get('page', src['url'])} — {e}")
                 failed = True
                 continue
@@ -661,9 +680,10 @@ def main():
                 by_hand.append(f"**{dname}**: the page lists “{u}”, which the bot could not match to a passport in the guide. If it is a new country, add it by hand; if it is a different spelling, add it to `names` in `.github/visa-bot/config.json`.")
             if res.get("wiki_diffs") is not None:
                 wiki_report.append((dname, src["page"], res["wiki_diffs"]))
-            snap_path, old, new = snapshot_diff(sid, res["items"])
+            # A fallback page reads differently from the main one, so it keeps its own copy.
+            snap_path, old, new = snapshot_diff(sid + (f"-alt{alt}" if alt else ""), res["items"])
             if old != new:
-                link = src.get("page", src["url"])
+                link = src.get("page", src["url"]) if not alt else src["fallbacks"][alt - 1]
                 if old is None:
                     page_changes.append((dname, link, None))
                 else:

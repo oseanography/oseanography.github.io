@@ -369,7 +369,12 @@
     {
      "id": "us-vwp",
      "kind": "text",
-     "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html"
+     "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+     "fallbacks": [
+      "https://www.dhs.gov/visa-waiver-program",
+      "https://www.cbp.gov/travel/international-visitors/visa-waiver-program"
+     ],
+     "soft": true
     },
     {
      "id": "us-wikipedia-vwp-bans-bonds",

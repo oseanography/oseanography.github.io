@@ -59,6 +59,11 @@
    "colour": "#5d6575",
    "description": "This passport is not accepted for entering Hong Kong."
   },
+  "unknown": {
+   "label": "Unknown",
+   "colour": "#8a919c",
+   "description": "Status unknown. Check with the Hong Kong Immigration Department."
+  },
   "visa": {
    "label": "Visa required",
    "colour": "#c4352b",
@@ -470,8 +475,8 @@
   },
   {
    "passport": "Kosovo",
-   "status": "free7",
-   "guess": "Not listed by the Immigration Department. The 7-day rule for other nationals may apply, but check with the Immigration Department before travelling."
+   "status": "unknown",
+   "note": "Status unknown. Travellers are advised to consult the Hong Kong Immigration Department."
   },
   {
    "passport": "Kuwait",
@@ -645,8 +650,8 @@
   },
   {
    "passport": "Northern Cyprus",
-   "status": "free7",
-   "guess": "Not listed by the Immigration Department. Check with the Immigration Department before travelling."
+   "status": "unknown",
+   "note": "Status unknown. Travellers are advised to consult the Hong Kong Immigration Department."
   },
   {
    "passport": "Norway",

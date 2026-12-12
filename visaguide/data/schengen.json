@@ -1,0 +1,900 @@
+{
+ "destination": "Schengen Area",
+ "lastChecked": "2026-12-12",
+ "summary": "Rules for short visits (tourism, business) to the 29 Schengen countries: Austria, Belgium, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden and Switzerland. Visa-free visitors can stay up to 90 days in any 180-day period, counted across all of them together. Cyprus uses the same visa list but is not yet in Schengen; Ireland has its own rules. ETIAS, a planned online travel authorisation for visa-free visitors, has not started and has no start date yet. Since 15 July 2026, Schengen rules also apply when arriving in Gibraltar, under the UK–EU agreement on Gibraltar, and time spent there counts towards the 90 days. Gibraltar residents are exempt from the Entry/Exit System.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Airside transit: nationals of the 12 marked countries need an airport transit visa even to change planes without leaving the airport. Some Schengen countries ask other nationalities for one too, so check the rules of the country where you change planes. People holding a valid visa or residence permit for a Schengen country, the US, Canada, Japan or a few others are usually exempt.",
+ "sources": [
+  {
+   "title": "EUR-Lex: Regulation (EU) 2018/1806, the EU visa list (consolidated 30 December 2025)",
+   "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30"
+  },
+  {
+   "title": "European Commission: EU visa policy",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en"
+  },
+  {
+   "title": "EUR-Lex: Implementing Regulation (EU) 2026/496 (Georgia, diplomatic and service passports)",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/496/oj/eng"
+  },
+  {
+   "title": "House of Commons Library: UK–EU agreement in respect of Gibraltar (applies from 15 July 2026)",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10980/"
+  },
+  {
+   "title": "Wikipedia: Visa policy of the Schengen Area",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_the_Schengen_Area"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Freedom of movement",
+   "colour": "#2f5fb3",
+   "description": "EU, EEA and Swiss citizens: travel, live and work freely with a passport or national ID card."
+  },
+  "free": {
+   "label": "Visa-free (90 days)",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days in any 180-day period. Fingerprints and a photo are taken at the border (Entry/Exit System)."
+  },
+  "unknown": {
+   "label": "Status unknown",
+   "colour": "#8a919c",
+   "description": "Not covered by the EU visa lists."
+  },
+  "visa": {
+   "label": "Schengen visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a short-stay Schengen visa at the consulate of the country you will visit (or stay longest in)."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Albania",
+   "status": "free",
+   "note": "Visa-free with a biometric passport only."
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free",
+   "note": "No border checks with France and Spain."
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "free"
+  },
+  {
+   "passport": "Austria",
+   "status": "home"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Barbados",
+   "status": "free"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "home"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free",
+   "note": "Visa-free with a biometric passport only."
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free"
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free",
+   "note": "Gibraltar residents are exempt from the Entry/Exit System."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "home"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free"
+  },
+  {
+   "passport": "China",
+   "status": "visa",
+   "note": "Hong Kong SAR and Macao SAR passport holders are listed separately and are visa-free.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free"
+  },
+  {
+   "passport": "Croatia",
+   "status": "home"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "home",
+   "note": "Cypriot citizens move freely in the Schengen Area. Cyprus is not yet part of it, so there are passport checks."
+  },
+  {
+   "passport": "Czechia",
+   "status": "home"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Denmark",
+   "status": "home"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "free"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Estonia",
+   "status": "home"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa"
+  },
+  {
+   "passport": "Finland",
+   "status": "home"
+  },
+  {
+   "passport": "France",
+   "status": "home"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free",
+   "note": "Visa-free with a biometric passport only. Holders of diplomatic, service and official passports need a visa from 6 March 2026 to 6 March 2027."
+  },
+  {
+   "passport": "Germany",
+   "status": "home"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Greece",
+   "status": "home"
+  },
+  {
+   "passport": "Grenada",
+   "status": "free"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "free"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free",
+   "note": "Visa-free with a Hong Kong SAR passport."
+  },
+  {
+   "passport": "Hungary",
+   "status": "home"
+  },
+  {
+   "passport": "Iceland",
+   "status": "home"
+  },
+  {
+   "passport": "India",
+   "status": "visa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ireland",
+   "status": "home",
+   "note": "Irish citizens move freely in the Schengen Area, but Ireland is not part of it, so there are passport checks."
+  },
+  {
+   "passport": "Israel",
+   "status": "free"
+  },
+  {
+   "passport": "Italy",
+   "status": "home"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "free"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "free",
+   "note": "Visa-free since 1 January 2024, with a biometric passport."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "visa"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "home"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "home"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "home"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "home"
+  },
+  {
+   "passport": "Macao",
+   "status": "free",
+   "note": "Visa-free with a Macao SAR passport."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "home"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "free"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "free"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "free"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free",
+   "note": "Visa-free with a biometric passport only."
+  },
+  {
+   "passport": "Monaco",
+   "status": "free",
+   "note": "No border checks with France."
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "free",
+   "note": "Visa-free with a biometric passport only."
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Nauru (Naoero)",
+   "status": "free"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "home"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "free"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free",
+   "note": "Visa-free with a biometric passport only."
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "unknown",
+   "note": "Status unknown. Travellers are advised to consult the consulate of the Schengen country they plan to visit."
+  },
+  {
+   "passport": "Norway",
+   "status": "home"
+  },
+  {
+   "passport": "Oman",
+   "status": "visa"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Palau",
+   "status": "free"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "free"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free"
+  },
+  {
+   "passport": "Peru",
+   "status": "free"
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa"
+  },
+  {
+   "passport": "Poland",
+   "status": "home"
+  },
+  {
+   "passport": "Portugal",
+   "status": "home"
+  },
+  {
+   "passport": "Qatar",
+   "status": "visa"
+  },
+  {
+   "passport": "Romania",
+   "status": "home"
+  },
+  {
+   "passport": "Russia",
+   "status": "visa"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "free"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "free"
+  },
+  {
+   "passport": "Samoa",
+   "status": "free"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free",
+   "note": "No border checks with Italy."
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free",
+   "note": "Visa-free with a biometric passport only."
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "home"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "home"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "free"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "home"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "home"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "home"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "free",
+   "note": "Visa-free only if the passport shows the holder's ID card number."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "visa"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "free"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "free"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "free"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free",
+   "note": "Visa-free with a biometric passport only."
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free"
+  },
+  {
+   "passport": "United Kingdom",
+   "status": "free"
+  },
+  {
+   "passport": "United States",
+   "status": "free"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa",
+   "note": "Visa-free travel ended on 3 February 2025."
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free",
+   "note": "No border checks with Italy."
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{{short description|Policy on permits required to enter the United States and its unincorporated territories}}
+{{Use mdy dates|date=May 2019}}
+{{Use American English|date=October 2024}}
+{{Politics of the United States}}
+[[File:USA Visa specimen.jpg|thumb|218px|Bridge visa specimen]]
+[[File:USA-wiza-anonymous.jpg|thumb|218px|Lincoln visa specimen]]
+Visitors to the [[United States]] must obtain a [[visa (document)|visa]] from one of the [[List of diplomatic missions of the United States|U.S. diplomatic missions]] unless they are citizens from one of the visa-exempt or [[Visa Waiver Program]] countries.
+==Travel documents==
+The U.S. government requires all individuals entering or departing the United States by air, or entering the United States by sea from outside the [[Americas]], to hold one of the following documents:
+* [[U.S. passport]]
+* Foreign passport; for entry, a U.S. visa is also required except for:
+** Citizens of the [[Compact of Free Association|freely associated states]] ([[Marshall Islands]], [[Federated States of Micronesia|Micronesia]] and [[Palau]])
+** Nationals of certain neighboring jurisdictions (Canada and [[Bermuda]] generally; [[Bahamas]], [[British Virgin Islands]], [[Cayman Islands]] and [[Turks and Caicos Islands]] under certain conditions; and Mexico under limited categories)
+** Nationals of countries in the [[Visa Waiver Program]] who possess a valid [[Electronic System for Travel Authorization|ESTA]] (or of certain additional countries only for [[Guam]] and the [[Northern Mariana Islands]])
+* [[Green card|U.S. permanent resident card]] (Form I-551) or temporary I-551 stamp
+* U.S. travel document serving as a [[U.S. re-entry permit|re-entry permit]] (Form I-327) or [[refugee travel document]] (Form I-571)
+* [[Parole (United States immigration)|U.S. advance parole authorization]] (Form I-512), [[temporary protected status]] document (Form I-512T), or [[employment authorization document]] (Form I-766) annotated "valid for re-entry to U.S." or "serves as I-512 advance parole"
+* [[U.S. military]] or [[NATO]] identification with official travel order
+* [[Merchant Mariner Credential|U.S. merchant mariner credential]] indicating [[U.S. citizenship]]
+* [[NEXUS]] card indicating U.S. or [[Canadian citizenship]] (only to or from [[List of airports in Canada|Canadian airports]] with [[United States border preclearance|preclearance]])
+* U.S. government-issued transportation letter or boarding foil (for entry only)
+* Foreign emergency travel document or U.S. removal order (for departure only)
+For entry by land or sea from the Americas, individuals must present one of the documents acceptable for entry by air or one of the following:
+* [[United States Passport Card|U.S. passport card]]
+* [[NEXUS]], [[SENTRI]], [[Free and Secure Trade|FAST]] or [[Global Entry]] card indicating U.S. or Canadian citizenship
+* U.S. or Canadian [[enhanced driver's license]]
+* Enhanced tribal card, [[Native Americans in the United States|Native American]] photo identification card, or [[Indian register|Canadian Indian status]] card
+* [[Border Crossing Card]], only for entry from Mexico by land, [[boating|pleasure vessel]] or [[ferry]]
+* U.S. or Canadian [[birth certificate]], U.S. Consular Report of Birth Abroad, U.S. naturalization certificate or Canadian citizenship certificate, only for children under age 16, or under age 19 in a supervised group
+* Government-issued photo identification along with U.S. birth certificate, Consular Report of Birth Abroad or naturalization certificate, only for travel by [[cruise ship]] returning to the same place of departure in the United States
+==Visa policy map==
+[[File:Visa policy of the USA.svg|thumb|800px|none|Visa policy of the United States
+{{legend|#ED1C24|The United States and [[Territories of the United States|its territories]]}}
+{{legend|#1191E5|[[Freely associated states]] (freedom of movement)}}
+{{legend|#008000|Visa not required, [[Electronic System for Travel Authorization|ESTA]] not required (6 months)}}
+{{legend|#B5E61D|[[Visa Waiver Program]] – ESTA (90 days)}}
+{{legend|#FFD000|Visa not required with a police certificate (6 months)}}
+{{legend|#C0C0C0|Visa required}}
+{{legend|#A8A8A8|Immigrant visa issuance suspended (with limited exceptions)}}
+{{legend|#909090|Immigrant, visitor, student and exchange visa issuance suspended (with limited exceptions)}}
+{{legend|#606060|Visa issuance suspended (with limited exceptions)}}
+{{legend|#000000|Admission refused}}
+This map does not include visa waivers that apply only to certain U.S. territories.
+]]
+|-
+! scope="row" style="text-align: left;" | {{flag|Marshall Islands}}
+| {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw|Indefinite stay and work under [[Compact of Free Association]].}} || {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw}} || {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw}} || {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Micronesia}}
+| {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw|Indefinite stay and work under [[Compact of Free Association]].}} || {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw}} || {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw}} || {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Palau}}
+| {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw|Indefinite stay and work under [[Compact of Free Association]].}} || {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw}} || {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw}} || {{shade|color=blue|100|Yes}}{{efn|name=mhfmpw}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Australia}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA/ETA}} || {{yes2|ESTA/ETA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Brunei}}{{efn|name=bn|For nationals of Brunei, ESTA is valid for 1 year.}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA/ETA}} || {{yes2|ESTA/ETA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Japan}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA/ETA}} || {{yes2|ESTA/ETA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|New Zealand}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA/ETA}} || {{yes2|ESTA/ETA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Singapore}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA/ETA}} || {{yes2|ESTA/ETA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|South Korea}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA/ETA}} || {{yes2|ESTA/ETA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Taiwan}}
+| {{yes2|ESTA}}{{efn|name=tw|Only holders of passports containing a [[National identification card (Taiwan)|national identification number]].}} || {{yes2|ESTA}}{{efn|name=tw}} || {{yes2|ESTA{{efn|name=tw}}/ETA{{efn|name=twgnmi|Must also hold a [[National Identification Card (Taiwan)|national identification card]].}}}} || {{yes2|ESTA{{efn|name=tw}}/ETA{{efn|name=twgnmi}}}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|United Kingdom}}
+| {{yes2|ESTA}}{{efn|name=gb|Only [[British nationality law|British citizens]] are eligible to participate in the VWP.}} || {{yes2|ESTA}}{{efn|name=gb}} || {{yes2|ESTA{{efn|name=gb}}/ETA{{efn|name=gbgnmi}}}} || {{yes2|ESTA{{efn|name=gb}}/ETA{{efn|name=gbgnmi}}}} || {{yes2|Online permit}}{{efn|name=gbas}}
+|-
+! scope="row" style="text-align: left;" | {{flag|EU}}{{efn|Except [[Bulgaria]], [[Cyprus]] and [[Romania]].}}{{efn|name=de}} and [[EFTA]]
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Andorra}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Chile}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Israel}}{{efn|name=il|Only holders of [[biometric passport]]s issued with full validity, which can only be requested in Israel, are eligible for ESTA. Passports requested at [[Israeli diplomatic missions]] abroad, which are not biometric, or for recent immigrants in Israel, which are issued with reduced validity, are not eligible for ESTA.}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Monaco}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|Qatar}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|Online permit}}
+|-
+! scope="row" style="text-align: left;" | {{flag|San Marino}}
+| {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|ESTA}} || {{yes2|Online permit}}
+Under [[Compact of Free Association|Compacts of Free Association]], citizens of the Marshall Islands, Micronesia and Palau may enter, reside, study and work in the United States indefinitely without a visa. These benefits are granted to citizens from birth or [[Trust Territory of the Pacific Islands|independence]], and to [[naturalization|naturalized citizens]] who have resided in the respective country for at least five years, excluding those who acquired citizenship by investment.
+The United States also grants visa-free entry to nationals of some other neighboring jurisdictions under certain conditions:
+* {{flag|Bahamas}}{{snd}} Nationals of the Bahamas do not need a visa to the United States if they apply for admission at a [[United States border preclearance|U.S. preclearance facility]] located in the Bahamas. In addition to a [[Bahamian passport]], applicants 14 years of age or older must present a police certificate issued by the [[Royal Bahamas Police Force]] in the previous six months indicating no criminal record.
+* {{flag|British Virgin Islands}}{{snd}} [[British Overseas Territories citizen]]s of the British Virgin Islands may travel without a visa to the [[U.S. Virgin Islands]] with their [[British Virgin Islands passport]]. They may also continue travel to other parts of the United States if they present a Certificate of Good Conduct issued by the [[Royal Virgin Islands Police Force]] indicating no criminal record.
+* {{flag|Cayman Islands}}{{snd}} British Overseas Territories citizens of the Cayman Islands may travel without a visa to the United States. To qualify, they must receive a visa waiver from the Cayman Islands Passport and Corporate Services Office, for which they must present a [[Cayman Islands passport]] valid for at least six months beyond their intended departure from the United States, a fee of 25 [[Cayman Islands dollar]]s, and a police clearance certificate for applicants age 13 or older. The visa waiver is valid for only one entry and for travel directly from the Cayman Islands to the United States.
+* {{flag|Turks and Caicos Islands}}{{snd}}British Overseas Territories citizens of the [[Turks and Caicos Islands]] may travel to the United States without a visa for short stays for business or pleasure. To qualify, they must travel directly from the territory to the United States, present a [[Turks and Caicos Islands passport]] or another travel document stating that they are British Overseas Territory citizens with the right of abode in the Turks and Caicos Islands, and applicants 14 years of age or older must also present a police certificate issued by the [[Royal Turks and Caicos Islands Police Force]] in the previous six months indicating no criminal record.
+Visa-free entry is also granted to limited categories of nationals of another neighboring country:
+* {{flag|Mexico}}{{snd}} Some nationals of Mexico do not need a visa to travel to the United States: government officials not permanently assigned to the United States and their accompanying family members, holding diplomatic or official passports, for stays of up to 6 months; members of the [[Kickapoo people|Kickapoo]] tribes of Texas or Oklahoma, holding Form I-872, American Indian Card; and crew members of [[List of airlines of Mexico|Mexican airlines]] operating in the United States. Other nationals of Mexico may travel to the United States with a [[Border Crossing Card]], which functions as a visa and has similar requirements. Under the [[USMCA]] (and earlier [[NAFTA]]), they may also obtain authorization to work under a [[TN status|simplified procedure]].
+===Visa Waiver Program===
+{{sidebar | outertitle=Date of visa exemption | contentstyle=text-align: left | width=25em | content1=
+{{timeline-start}}
+* {{Timeline-event |date={{Start date|1988|7|1}} |event=United Kingdom}}
+* {{Timeline-event |date={{Start date|1988|12|15}} |event=Japan}}
+* {{Timeline-event |date={{Start date|1989|07|01}} |event=France, Switzerland}}
+* {{Timeline-event |date={{Start date|1989|07|15}} |event=(West) Germany, Sweden}}
+* {{Timeline-event |date={{Start date|1989|07|29}} |event=Italy, Netherlands}}
+* {{Timeline-event |date={{Start date|1991|10|01}} |event=Andorra, Austria, Belgium, Denmark, Finland, Iceland, Liechtenstein, Luxembourg, Monaco, New Zealand, Norway, San Marino, Spain}}
+* {{Timeline-event |date={{Start date|1993|07|29}} |event=Brunei}}
+* {{Timeline-event |date={{Start date|1995|04|01}} |event=Ireland}}
+* {{Timeline-event |date={{Start date|1996|07|08}} |event=Argentina}}
+* {{Timeline-event |date={{Start date|1996|07|29}} |event=Australia}}
+* {{Timeline-event |date={{Start date|1997|09|30}} |event=Slovenia}}
+* {{Timeline-event |date={{Start date|1999|08|09}} |event=Portugal, Singapore, Uruguay}}
+* {{Timeline-event |date={{Start date|2002|02|21}} |event=removed Argentina}}
+* {{Timeline-event |date={{Start date|2003|04|15}} |event=removed Uruguay}}
+* {{Timeline-event |date={{Start date|2008|11|17}} |event=Czech Republic, Estonia, Hungary, Latvia, Lithuania, Slovakia, South Korea}}
+* {{Timeline-event |date={{Start date|2008|12|30}} |event=Malta}}
+* {{Timeline-event |date={{Start date|2010|04|05}} |event=Greece}}
+* {{Timeline-event |date={{Start date|2012|11|01}} |event=Taiwan}}
+* {{Timeline-event |date={{Start date|2014|03|31}} |event=Chile}}
+* {{Timeline-event |date={{Start date|2019|11|11}} |event=Poland}}
+* {{Timeline-event |date={{Start date|2021|10|23}} |event=Croatia}}
+* {{Timeline-event |date={{Start date|2023|10|19}} |event=Israel}}
+* {{Timeline-event |date={{Start date|2024|11|21}} |event=Qatar}}
+{{timeline-end}}}}
+{{main|Visa Waiver Program}}
+As of 2026, 42 countries{{efn|According to the [[Taiwan Relations Act]], U.S. laws treat Taiwan as a country despite the absence of [[diplomatic recognition]].}} have been selected by the U.S. government for inclusion in the [[Visa Waiver Program]] (VWP). Their nationals do not need a U.S. visa for short stays, but they are required to obtain an [[Electronic System for Travel Authorization]] (ESTA) prior to arrival. Visitors may stay for up to 90 days in the United States, which also includes time spent in Canada, Mexico, [[Bermuda]] or the islands in the [[Caribbean]] if the arrival was through the United States. Nationals of the following countries can only apply for an ESTA if they hold a [[biometric passport]]:
+{|style="border-radius:1em; box-shadow: 0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color: white; border: 1px solid white; padding: 5px;"
+|style=width:42em|Program countries:
+* {{flagicon|European Union}} [[Member state of the European Union|European Union member states]] (except [[Bulgaria]], [[Cyprus]] and [[Romania]]){{efn|name=de|Only holders of [[biometric passport]]s are eligible for ESTA. [[German passport#Child's passport|German child passports]], which could be requested for children under age 12 as an alternative to a standard German passport before 2024, are not biometric and thus are not eligible for ESTA. The last passports of this kind were set to expire at the end of 2026.}}
+* {{flagicon|EFTA}} All [[European Free Trade Association]] member states
+{{div col|colwidth=12em|gap=0|content=
+* {{flag|Andorra}}
+* {{flag|Australia}}
+* {{flag|Brunei}}{{efn|name=bn}}
+* {{flag|Chile}}
+* {{flag|Israel}}{{efn|name=il}}
+* {{flag|Japan}}
+* {{flag|Monaco}}
+* {{flag|New Zealand}}
+* {{flag|Qatar}}
+* {{flag|San Marino}}
+* {{flag|Singapore}}
+* {{flag|South Korea}}
+* {{flag|Taiwan}}{{efn|Only holders of passports with a [[National Identification Card (Taiwan)|national identification number]].}}
+* {{flag|United Kingdom}}{{efn|name=gb}}
+}}
+|}
+The [[Electronic System for Travel Authorization]] (ESTA) is not considered a visa, but a prerequisite to traveling to the United States under the Visa Waiver Program. ESTA has an application fee of [[United States dollar|US$]]10.62, and if approved, an additional fee of $30 is charged, for a total of $40.62. Once obtained, the authorization is valid for up to two years or until the traveler's passport expires, whichever comes first, and is valid for multiple entries into the United States.{{efn|name=bn}} Passengers are advised to apply for ESTA at least 72 hours before departure.
+Travel by air or sea with ESTA must be made on a participating commercial carrier. The VWP does not apply at all if arriving by air or sea on an unapproved carrier (e.g. a private ship or plane), in which case a standard visa is required. ESTA is also required for entry by land.
+When entering the United States by land, travelers must, apart from their ESTA, also have an I-94 (Arrival/Departure Record) as their official record of admission and authorized stay. Unlike air or sea travel, where the I-94 is created automatically, land travelers must usually apply for the I-94, either at the border or in advance online using the official CBP website. The I-94 costs an additional $30.
+As of 2026, those who have previously been in [[Iran]], [[Iraq]], [[Libya]], [[North Korea]], [[Somalia]], [[Sudan]], [[Syria]] or [[Yemen]] on or after March 1, 2011, or in [[Cuba]] on or after January 12, 2021, or who are [[multiple citizenship|dual nationals]] of Cuba, Iran, Iraq, North Korea, Sudan or Syria, are not eligible to travel under the VWP and must obtain a standard visa. However, those who traveled to such countries for diplomatic, military, humanitarian, reporting or legitimate business purposes may have this ineligibility waived.
+{{clear}}
+===Visa waiver program of Guam and the Northern Mariana Islands===
+Although the visa policy of the United States also applies to the [[Territories of the United States|U.S. territories]] of [[Guam]] and the [[Northern Mariana Islands]], both territories have an additional visa waiver program for certain nationalities. The Guam–CNMI Visa Waiver Program, first enacted in October 1988 and periodically amended, permits nationals of 12 countries to visit Guam and the Northern Mariana Islands for up to 45 days, for tourism or business, without the need to obtain a U.S. visa.
+{{sidebar | outertitle=Changes to visa waiver program of Guam and the Northern Mariana Islands | width=100% | float=left | style=margin-top: 20px | contentstyle=text-align: left | content1=
+{{timeline-start}}
+* {{Timeline-event |date={{Start date|1988|10|01}} |event=Visa waiver program of Guam created for nationals of Australia, Brunei, Indonesia, Japan, Malaysia, Myanmar, Nauru, New Zealand, Papua New Guinea, Samoa, Singapore, Solomon Islands, South Korea, United Kingdom ([[British citizen]]s, [[British Dependent Territories citizen]]s of Hong Kong, [[British Nationals (Overseas)]]), Vanuatu}}
+* {{Timeline-event |date={{Start date|1993|07|15}} |event=For Guam, visa waiver added for nationals of Taiwan with [[National identification card (Taiwan)|national identification card]] on nonstop flights from Taiwan}}
+* {{Timeline-event |date={{Start date|1994|07|13}} |event=For Guam, visa waiver added for nationals of Taiwan with national identification card on flights from Taiwan with stop in another U.S. territory}}
+* {{Timeline-event |date={{Start date|2001|01|10}} |event=For Guam, visa waiver removed for nationals of Myanmar}}
+* {{Timeline-event |date={{Start date|2009|11|28}} |event=Visa waiver program of Guam extended to the Northern Mariana Islands; visa waiver removed for nationals of Indonesia, Samoa, Solomon Islands, Vanuatu, and added for holders of [[Hong Kong SAR passport]] with [[Hong Kong identity card]]; for the Northern Mariana Islands only, visa waiver also added under parole policy for nationals of China and Russia}}
+* {{Timeline-event |date={{Start date|2011|05|23}} |event=Hong Kong identity card required for visa waiver for holders of [[British National (Overseas) passport]]}}
+* {{Timeline-event |date={{Start date|2012|01|15}} |event=Visa waiver under parole policy for nationals of Russia extended to Guam}}
+* {{Timeline-event |date={{Start date|2019|10|03}} |event=Visa waiver under parole policy removed for nationals of Russia; for the Northern Mariana Islands only, period of stay with visa waiver under parole policy for nationals of China reduced from 45 to 14 days}}
+* {{Timeline-event |date={{Start date|2020|07|14}} |event=Visa waiver removed for holders of Hong Kong SAR and British National (Overseas) passports}}
+* {{Timeline-event |date={{Start date|2021|07|09}} |event=Visa waiver restored for holders of Hong Kong SAR and British National (Overseas) passports}}
+* {{Timeline-event |date={{Start date|2024|11|29}} |event=Electronic authorization required before travel under the Guam-CNMI Visa Waiver Program}}
+* {{Timeline-event |date={{Start date|2025|02|20}} |event=Visa waiver for nationals of China, for the Northern Mariana Islands only, implemented as a sub-program of the Guam-CNMI Visa Waiver Program rather than a parole policy, requiring the same electronic authorization}}
+* {{Timeline-event |date={{Start date|2026|10|30}} 14:00 [[Eastern Daylight Time|EDT]] / {{Start date|2026|10|31}} 04:00 [[ChST]] |event=Visa waiver suspended for nationals of China}}
+{{timeline-end}}
+}}
+Travelers with a visa or ESTA are admitted to the territories in accordance with the terms of the visa or ESTA.
+Travelers using the Guam–CNMI Visa Waiver Program are required to obtain a Guam–CNMI Electronic Travel Authorization (G-CNMI ETA), similar to ESTA. This authorization is valid for up to two years, or until the traveler's passport expires (six months before the passport expires, for nationals of Brunei and Nauru), whichever comes first, and it is valid for multiple entries during this period. This authorization does not require a fee.
+Travelers using this program must also hold a machine-readable passport and nonrefundable return ticket, and are not permitted to travel to other parts of the United States. Because of work visas specific to the Northern Mariana Islands, traveling between Guam and the Northern Mariana Islands still requires a full immigration inspection, and all visitors departing Guam or Northern Mariana Islands are inspected regardless of final destination.
+Holders of a valid U.S. visa or [[green card]], nationals of Canada, Marshall Islands, Micronesia, Palau and countries in the U.S. Visa Waiver Program may apply online for a visitor permit for a stay of up to 30 days, at least 3 business days before travel, providing a copy of their passport valid for at least 6 months after their planned departure from the territory, a ticket for such departure, proof of accommodation, and a fee of $40. Cruise ship passengers do not need a visitor permit.
+The agreement establishing this policy was signed by Russia (then the [[Soviet Union]]) and the United States on September 23, 1989. The United States made it effective as of July 17, 2015.
+In order to qualify, an individual must possess "at least 50 per centum blood of the American Indian Race". Tribal membership alone does not qualify an individual. The individual bears the burden of proof in establishing eligibility, typically by way of presenting identification based on reliable tribal records, birth certificates, and other documents establishing the percentage of indigenous ancestry. A Canadian Certificate of Indian Status is insufficient proof because it does not indicate the percentage of indigenous ancestry.
+==Restricted visa issuance or entry==
+===Sanctions===
+The United States has suspended the issuance of certain types of visas for certain people from certain countries as sanctions for their lack of cooperation in accepting the return of their nationals [[Deportation|deported]] from the United States. In April 2025, these sanctions were applied to all visas of all nationals of [[South Sudan]].
+===Security concerns===
+On June 4, 2025, President [[Donald Trump]] issued a proclamation suspending the issuance of visas for nationals of several countries, effective June 9, 2025, due to insufficient sharing of information for their security screening. On December 16, 2025, another proclamation modified some of the previous restrictions and added other countries, effective January 1, 2026.
+With limited exceptions, the proclamation suspends the issuance of new visas for nationals of the following countries:
+With limited exceptions, the proclamation suspends the issuance of new immigrant, visitor (B), student (F, M) and exchange (J) visas for nationals of the following countries:
+With limited exceptions, the proclamation suspends the issuance of new immigrant visas for nationals of [[Turkmenistan]].
+Exceptions include people already in the United States or holding valid U.S. visas on the effective date of the proclamation; U.S. permanent residents; dual nationals of a country not included in the proclamation; non-immigrant visas for government officials and their family members (A, C, G, NATO); athletes, their supporting staff and family members traveling for major sporting events; [[Special Immigrant Visa]]s for people who worked for the U.S. government; immigrant visas for persecuted minorities in Iran; witnesses in criminal proceedings; and national interest cases.
+===Visa bonds===
+In August 2026, the Department of State finalized a previously established 12-month pilot program to test the feasibility of a visa bond system (with amounts of $5,000, $10,000, or $15,000 depending on the applicants circumstances) for B-1/B-2 visitor visa applicants from countries whose nationals have high overstay rates; where screening and vetting information is deemed insufficient causing the Department to have difficulty obtaining full background and criminal history information; or that offer [[Immigrant investor programs|citizenship by investment]] programs whereby the applicant obtained citizenship with no residency requirement. In August 2026, the program became permanent, and the bond amounts were increased to $10,000, $15,000, and $20,000, to be periodically adjusted with inflation.
+Nationals of the following countries are required to post a bond before receiving a B-1/B-2 visa:
+All visa holders who have posted a visa bond must enter and exit the United States through ports of entry designated by the Department of State. Compliance with the terms of the visa bond will result in its cancellation and the automatic return of the money if the visa holder's departure from the United States is recorded on or before the date to which they are authorized to stay in the United States; if the visa holder does not travel to the United States before the expiration of the visa; or if the visa holder is denied entry at arrival. Failure to comply with the terms of the bond will result in the forfeiture of the bond deposit.
+Holders of B visas may also attend short non-credit courses. Nationals of Mexico are eligible for [[Border Crossing Card]]s.
+Effective January 24, 2020, B visas are not issued to individuals expected to [[birth tourism|give birth during their stay]], unless they demonstrate that the primary purpose of their visit is not to [[Birthright citizenship in the United States|obtain U.S. citizenship for the child]]. In addition, B visa applicants [[medical tourism|seeking medical treatment]] in the United States must demonstrate their arrangements for the medical treatment and sufficiently establish their ability to pay for it.
+Most visas are named after the paragraph of the [[Code of Federal Regulations]] that established the visa.
+As this will only apply to individuals requiring a visa, this is different to the established [[Electronic System for Travel Authorization|ESTA]] system for [[Visa Waiver Program|visa-waived nationals]].
+==See also==
+{{Portal|United States|Politics}}
+* [[Diversity Immigrant Visa]]
+* [[Electronic System for Travel Authorization]]
+* [[Real ID Act]]
+* [[Security Advisory Opinion]]
+* [[U.S. Citizenship and Immigration Services]]
+* [[U.S. Customs and Border Protection]]
+* [[U.S. Department of Homeland Security]]
+* [[U.S. Immigration and Customs Enforcement]]
+* [[Visa requirements for United States citizens]]
+* [[Visa Waiver Program]]
+* [[Western Hemisphere Travel Initiative]]

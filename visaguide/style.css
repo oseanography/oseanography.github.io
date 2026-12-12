@@ -47,3 +47,7 @@ select, input { font:inherit; padding:10px 12px; border:1px solid var(--line); b
 #map .dot:hover circle { r:4.5; }
 #map .dot.faded { opacity:.25; }
 #map .dot.picked circle { stroke:#1d2433; }
+main { display:flex; flex-direction:column; }
+main.searching #filters { display:none; }
+main.searching .map-wrap { order:1; }
+main.searching .about { order:2; }

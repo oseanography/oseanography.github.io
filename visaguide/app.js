@@ -174,6 +174,8 @@ function render() {
     .sort((a, b) => exact(b) - exact(a));
 
   if (picked && els.search.value !== picked) picked = null;
+  // While searching, show the matching cards above the map and hide the status buttons.
+  document.querySelector("main").classList.toggle("searching", !!q);
   updateMap(shown);
   els.count.textContent = `Showing ${shown.length} of ${data.entries.length} passports`;
   els.results.innerHTML = "";

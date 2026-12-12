@@ -585,11 +585,9 @@
    "transitVisa": true
   },
   {
-   "passport": "Nauru",
+   "passport": "Nauru (Naoero)",
    "status": "visa",
-   "transitVisa": true,
-   "note": "Listed on GOV.UK under its local name 'Naoero'.",
-   "guess": "GOV.UK spells it 'Naoero'; I've assumed this means Nauru."
+   "transitVisa": true
   },
   {
    "passport": "Nepal",

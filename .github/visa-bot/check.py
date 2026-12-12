@@ -237,15 +237,26 @@ class Names:
     def search(self, text):
         """Returns the one passport name found inside a longer text, else None."""
         n = norm(text)
-        hits = {p for k, p in self.table.items() if len(k) > 3 and re.search(r"(?<![a-z])" + re.escape(k) + r"(?![a-z])", n)}
-        return hits.pop() if len(hits) == 1 else None
+        best = None
+        for k, p in self.table.items():
+            if len(k) <= 3:
+                continue
+            m = re.search(r"(?<![a-z])" + re.escape(k) + r"(?![a-z])", n)
+            if m and (best is None or m.start() < best[0] or (m.start() == best[0] and len(k) > best[1])):
+                best = (m.start(), len(k), p)
+        return best[2] if best else None
 
     def find(self, name):
         n = norm(name)
         base = re.sub(r"\s*\(.*?\)\s*", " ", n).strip()
         if any(i in base for i in self.ignore):
             return "IGNORE"
-        tries = [n, re.sub(r"\s*\(.*?\)\s*", " ", n).strip(), re.sub(r"^the ", "", n)]
+        tries = [n]
+        peel = n
+        while re.search(r"\s*\([^()]*\)\s*$", peel):
+            peel = re.sub(r"\s*\([^()]*\)\s*$", "", peel)
+            tries.append(peel)
+        tries += [re.sub(r"\s*\(.*?\)\s*", " ", n).strip(), re.sub(r"^the ", "", n)]
         if "," in n:  # "Korea, Republic of" -> "Republic of Korea"
             a, b = n.split(",", 1)
             tries.append(f"{b.strip()} {a.strip()}")
@@ -444,7 +455,7 @@ def read_wiki_policy(page, names, rules):
     turning headings into categories are in config.json.
     """
     headings = {}
-    label = ""
+    labels = []
     found = {}          # passport -> set of categories
     lines_seen = []
     for line in page.splitlines():
@@ -453,7 +464,7 @@ def read_wiki_policy(page, names, rules):
             level = len(h.group(1))
             headings = {k: v for k, v in headings.items() if k < level}
             headings[level] = h.group(2)
-            label = ""
+            labels = []
             continue
         flags = FLAG_RE.findall(line)
         if not flags and rules.get("links_as_countries"):
@@ -465,11 +476,20 @@ def read_wiki_policy(page, names, rules):
         if not flags:
             t = re.sub(r"<ref.*?(</ref>|/>)", "", line).strip()
             t2 = re.sub(r"[{}|'\[\]!;:*#=-]", "", t).strip()
-            if t2 and len(t2) < 150 and not t.startswith(("{{div", "{{col", "{{refbegin", "|}", "{|", "[[File", "[[Image")):
-                label = t2
+            if (t2 and len(t2) < 150 and not t.startswith(("{{div", "{{col", "{{refbegin", "|}", "{|", "[[File", "[[Image"))
+                    and not re.match(r"^\|?\s*(valign|style|class|colspan|rowspan|align|width|scope)\b", t)):
+                labels.append(t2)
             continue
-        context = " / ".join(headings[k] for k in sorted(headings)) + " / " + label
-        cat = classify(context, rules)
+        chain = " / ".join(headings[k] for k in sorted(headings))
+        # use the newest label under this heading that says something useful
+        cat, context = None, chain
+        for lbl in reversed(labels[-6:]):
+            c = classify(chain + " / " + lbl, rules)
+            if c:
+                cat, context = c, chain + " / " + lbl
+                break
+        if cat is None:
+            cat = classify(chain, rules)
         if cat is None:
             # a table row may carry its own "90 days" style text
             m = re.search(r"(\d+)\s*days", line.lower())
@@ -490,6 +510,9 @@ def wiki_differences(data, found, compat, words, manual):
     out = []
     statuses = data.get("statuses", {})
     transit_listed = sum(1 for cats in found.values() if "transit" in cats)
+    # Wikipedia's transit list can be partial: only say "Wikipedia does not
+    # list it" when its list is about as long as the guide's.
+    guide_transit = sum(1 for e in data["entries"] if e.get("transitVisa"))
     for e in data["entries"]:
         p = e["passport"]
         if p in manual:
@@ -504,7 +527,7 @@ def wiki_differences(data, found, compat, words, manual):
         if transit_listed >= 10:
             if "transit" in cats and not e.get("transitVisa") and e["status"] == "visa":
                 out.append(f"{p}: Wikipedia lists it as needing an airside transit visa, the guide does not")
-            elif "transit" not in cats and e.get("transitVisa"):
+            elif "transit" not in cats and e.get("transitVisa") and transit_listed >= 0.8 * guide_transit:
                 out.append(f"{p}: the guide says it needs an airside transit visa, Wikipedia does not list it")
     return out
 

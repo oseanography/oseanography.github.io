@@ -45,6 +45,8 @@ jobs:
           existing=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
           if [ -n "$existing" ]; then
             gh pr edit "$existing" --title "$title" --body-file "$RUNNER_TEMP/report.md"
+            # Editing a pull request sends no email, a comment does.
+            gh pr comment "$existing" --body "@${{ github.repository_owner }} the visa check ran again on $(date -u +'%-d %B %Y') and updated this pull request. The description above has the new report."
             echo "Updated pull request #$existing"
           elif gh pr create --base main --head "$BRANCH" --title "$title" --body-file "$RUNNER_TEMP/report.md"; then
             n=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')

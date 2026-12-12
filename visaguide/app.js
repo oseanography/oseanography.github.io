@@ -82,7 +82,7 @@ function render() {
     li.innerHTML = `
       <div class="name"><span>${e.passport}</span><span class="status">${s.label}</span></div>
       ${e.note ? `<div class="note">${e.note}</div>` : ""}
-      ${e.transitVisa ? `<span class="badge transit">Transit visa</span>` : ""}
+      ${e.transitVisa ? `<span class="badge transit">Airside transit visa</span>` : ""}
       ${e.guess ? `<span class="badge guess" title="${e.guess}">? ${e.guess}</span>` : ""}`;
     els.results.append(li);
   }

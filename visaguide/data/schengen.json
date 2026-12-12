@@ -32,9 +32,9 @@
  ],
  "statuses": {
   "home": {
-   "label": "EU/EEA/Swiss citizens",
+   "label": "Freedom of movement",
    "colour": "#2f5fb3",
-   "description": "Free movement: travel, live and work with a passport or national ID card."
+   "description": "EU, EEA and Swiss citizens: travel, live and work freely with a passport or national ID card."
   },
   "free": {
    "label": "Visa-free (90 days)",

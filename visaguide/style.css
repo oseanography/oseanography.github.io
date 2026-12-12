@@ -32,3 +32,13 @@ select, input { font:inherit; padding:10px 12px; border:1px solid var(--line); b
 .about h2 { font-size:1.1rem; }
 .about a { color:#2f6fd6; }
 .disclaimer { background:#fff8e5; border:1px solid #f0dca0; padding:10px 12px; border-radius:8px; }
+.map-wrap { position:relative; margin:12px 0 4px; background:#dfe9f3; border-radius:10px; overflow:hidden; }
+#map { display:block; width:100%; height:auto; }
+#map path { stroke:#fff; stroke-width:.4; cursor:pointer; }
+#map path.nodata { fill:#c9ced6; cursor:default; }
+#map path.faded { opacity:.25; }
+#map path.dest { stroke:#1d2433; stroke-width:1.6; }
+#map path.picked { stroke:#1d2433; stroke-width:1.2; }
+#map path:hover { filter:brightness(1.15); }
+.map-wrap figcaption { font-size:.8rem; color:var(--muted); background:#fff; padding:6px 10px; }
+.tip { position:absolute; pointer-events:none; background:#1d2433; color:#fff; font-size:.8rem; padding:5px 8px; border-radius:6px; white-space:nowrap; transform:translate(-50%, -120%); }

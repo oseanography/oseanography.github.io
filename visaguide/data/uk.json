@@ -18,6 +18,10 @@
   {
    "title": "Wikipedia: Visa policy of the United Kingdom",
    "url": "https://en.wikipedia.org/wiki/Visa_policy_of_the_United_Kingdom"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
   }
  ],
  "statuses": {

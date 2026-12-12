@@ -11,7 +11,13 @@ const els = {
   summary: document.getElementById("summary"),
   checked: document.getElementById("checked"),
   sources: document.getElementById("sources"),
+  map: document.getElementById("map"),
+  tip: document.getElementById("tip"),
 };
+
+let world = null;           // map shapes, loaded once
+let mapNames = {};          // map shape name -> passport name (data/map-names.json)
+let picked = null;          // passport chosen by clicking the map
 
 let data = null;            // the currently loaded destination file
 let activeStatus = null;    // null = show all
@@ -25,6 +31,10 @@ const wordStart = (name, q) => (" " + norm(name).replace(/[()\-]/g, " ")).includ
 async function start() {
   const list = await fetch("data/destinations.json").then(r => r.json());
   aliases = await fetch("data/aliases.json").then(r => r.json()).catch(() => ({}));
+  mapNames = await fetch("data/map-names.json").then(r => r.json()).catch(() => ({}));
+  const topo = await fetch("data/world-50m.json").then(r => r.json());
+  world = topojson.feature(topo, topo.objects.countries).features
+    .filter(f => f.properties.name !== "Antarctica");
   for (const d of list.destinations) {
     els.destination.add(new Option(d.name, d.file));
   }
@@ -46,7 +56,62 @@ async function load(file) {
     li.append(a); els.sources.append(li);
   }
   renderFilters();
+  drawMap();
   render();
+}
+
+// ---------- Map ----------
+function passportFor(shapeName) {
+  const name = mapNames[shapeName] || shapeName;
+  return data.entries.find(e => e.passport === name ||
+    (aliases[e.passport] || []).includes(name));
+}
+
+function drawMap() {
+  const w = 960, h = 470;
+  const projection = d3.geoNaturalEarth1().fitSize([w, h], { type: "FeatureCollection", features: world });
+  const path = d3.geoPath(projection);
+  const svg = els.map;
+  svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+  svg.innerHTML = "";
+  for (const f of world) {
+    const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    p.setAttribute("d", path(f));
+    const entry = passportFor(f.properties.name);
+    p.entry = entry;
+    p.shapeName = f.properties.name;
+    if (!entry) p.classList.add("nodata");
+    else p.style.fill = data.statuses[entry.status].colour;
+    if (f.properties.name === data.destination) p.classList.add("dest");
+    p.addEventListener("mousemove", ev => showTip(ev, p));
+    p.addEventListener("mouseleave", () => els.tip.hidden = true);
+    p.addEventListener("click", () => {
+      if (!entry) return;
+      picked = picked === entry.passport ? null : entry.passport;
+      els.search.value = picked || "";
+      render();
+    });
+    svg.append(p);
+  }
+}
+
+function showTip(ev, p) {
+  const box = els.map.parentElement.getBoundingClientRect();
+  const e = p.entry;
+  const via = e && e.passport !== p.shapeName ? ` (${e.passport})` : "";
+  els.tip.textContent = e ? `${p.shapeName}${via}: ${data.statuses[e.status].label}` : `${p.shapeName}: no data`;
+  els.tip.style.left = (ev.clientX - box.left) + "px";
+  els.tip.style.top = (ev.clientY - box.top) + "px";
+  els.tip.hidden = false;
+}
+
+// Fade countries hidden by the search or the status buttons.
+function updateMap(shown) {
+  const visible = new Set(shown.map(e => e.passport));
+  for (const p of els.map.children) {
+    p.classList.toggle("faded", !!p.entry && !visible.has(p.entry.passport));
+    p.classList.toggle("picked", !!p.entry && p.entry.passport === picked);
+  }
 }
 
 function renderFilters() {
@@ -76,9 +141,12 @@ function render() {
   const exact = e => q && names(e).slice(1).some(n => norm(n) === q);
   const shown = data.entries
     .filter(e => (!activeStatus || e.status === activeStatus) &&
-                 (!q || names(e).some(n => wordStart(n, q))))
+                 (picked && els.search.value === picked ? e.passport === picked
+                   : !q || names(e).some(n => wordStart(n, q))))
     .sort((a, b) => exact(b) - exact(a));
 
+  if (picked && els.search.value !== picked) picked = null;
+  updateMap(shown);
   els.count.textContent = `Showing ${shown.length} of ${data.entries.length} passports`;
   els.results.innerHTML = "";
   if (!shown.length) {

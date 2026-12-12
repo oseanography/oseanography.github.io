@@ -35,6 +35,11 @@
 
     <p id="summary" class="summary"></p>
     <div id="filters" class="filters" role="group" aria-label="Filter by status"></div>
+    <figure class="map-wrap">
+      <svg id="map" role="img" aria-label="World map coloured by visa status"></svg>
+      <div id="tip" class="tip" hidden></div>
+      <figcaption>Click a country to see its details below. Click it again to clear. Dark outline: the destination.</figcaption>
+    </figure>
     <p id="count" class="count"></p>
     <ul id="results" class="results"></ul>
 
@@ -48,6 +53,9 @@
     </section>
   </main>
 
+  <script src="lib/d3-array.min.js"></script>
+  <script src="lib/d3-geo.min.js"></script>
+  <script src="lib/topojson-client.min.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

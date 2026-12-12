@@ -212,7 +212,7 @@ def norm(s):
     s = re.sub(r"[*^※#%]+", "", s)        # other footnote markers
     s = re.sub(r"^st\.? ", "saint ", s)
     s = re.sub(r"\s+", " ", s).strip(" .,;:")
-    return s
+    return s.replace("u.s.a.", "usa").replace("u.s.a", "usa")
 
 
 class Names:
@@ -234,9 +234,16 @@ class Names:
                 self.table[norm(k)] = v
         self.ignore = [norm(x) for x in config.get("ignore", [])]
 
+    def search(self, text):
+        """Returns the one passport name found inside a longer text, else None."""
+        n = norm(text)
+        hits = {p for k, p in self.table.items() if len(k) > 3 and re.search(r"(?<![a-z])" + re.escape(k) + r"(?![a-z])", n)}
+        return hits.pop() if len(hits) == 1 else None
+
     def find(self, name):
         n = norm(name)
-        if any(i in n for i in self.ignore):
+        base = re.sub(r"\s*\(.*?\)\s*", " ", n).strip()
+        if any(i in base for i in self.ignore):
             return "IGNORE"
         tries = [n, re.sub(r"\s*\(.*?\)\s*", " ", n).strip(), re.sub(r"^the ", "", n)]
         if "," in n:  # "Korea, Republic of" -> "Republic of Korea"
@@ -309,6 +316,10 @@ def read_uk_eta(page, names):
             t = text.strip()
             # skip group headers such as "(a) on or after 15 November 2023:"
             if re.match(r"^\(?[a-z]\)", t) or "on or after" in t.lower() or len(t) > 80:
+                # a group header can carry a country, e.g. "Qatar (on or after ...)"
+                hit = names.search(t)
+                if hit:
+                    items.append(hit)
                 continue
             items.append(re.sub(r"^\d+\.\s*", "", t))
     if not items:
@@ -379,8 +390,27 @@ def read_text(page, names):
     return {"items": lines, "status": {}, "unmatched": [], "updated": updated_date(lines)}
 
 
-def read_wiki_keywords(page, names, keywords):
+def wiki_section(page, pattern):
+    """Returns the wikitext of the first section whose heading matches pattern."""
+    out, level = [], None
+    for line in page.splitlines():
+        h = re.match(r"^(=+)\s*(.*?)\s*=+\s*$", line)
+        if h:
+            if level is not None and len(h.group(1)) <= level:
+                break
+            if level is None and re.search(pattern, h.group(2), re.I):
+                level = len(h.group(1))
+        if level is not None:
+            out.append(line)
+    return "\n".join(out) if out else None
+
+
+def read_wiki_keywords(page, names, keywords, section=None):
     # page is raw wikitext; keep only paragraphs and table rows about the keywords
+    if section:
+        part = wiki_section(page, section)
+        if part:
+            page = part
     keep = []
     for para in re.split(r"\n\s*\n|\n(?=\|-)", page):
         p = para.strip()
@@ -426,6 +456,12 @@ def read_wiki_policy(page, names, rules):
             label = ""
             continue
         flags = FLAG_RE.findall(line)
+        if not flags and rules.get("links_as_countries"):
+            m = re.match(r"^\*+\s*\[\[([^|\]]+)", line)
+            if m:
+                flags = [m.group(1)]
+        if flags and any(re.search(x, line.lower()) for x in rules.get("skip_line", [])):
+            continue
         if not flags:
             t = re.sub(r"<ref.*?(</ref>|/>)", "", line).strip()
             t2 = re.sub(r"[{}|'\[\]!;:*#=-]", "", t).strip()
@@ -445,17 +481,19 @@ def read_wiki_policy(page, names, rules):
             p = names.find(name.strip())
             if p and p != "IGNORE":
                 found.setdefault(p, set()).add(cat)
-                lines_seen.append(f"{cat}: {p}")
+                lines_seen.append(f"{cat} | {p} | under: {context.strip(' /')[:150]}")
     return {"items": sorted(set(lines_seen)), "found": found, "status": {}, "unmatched": [], "updated": None}
 
 
-def wiki_differences(data, found, compat, words):
+def wiki_differences(data, found, compat, words, manual):
     """Lists passports where Wikipedia and the guide disagree."""
     out = []
     statuses = data.get("statuses", {})
     transit_listed = sum(1 for cats in found.values() if "transit" in cats)
     for e in data["entries"]:
         p = e["passport"]
+        if p in manual:
+            continue  # special cases: rules too detailed to compare
         cats = found.get(p, set())
         main = {c for c in cats if c != "transit"}
         if main:
@@ -529,7 +567,8 @@ def compare_hk(data, results, manual):
             continue
         if p in immd["status"]:
             want[p] = (immd["status"][p][0], None)
-        elif e["status"] != "unknown":
+        elif e["status"] not in ("unknown", "free7"):
+            # not listed = "nationals of other countries", the 7-day rule
             want[p] = ("missing", None)
     return want
 
@@ -577,11 +616,15 @@ def main():
                     res = read_wiki_policy(page, names, src["rules"])
                     if len(res["found"]) < src.get("min_items", 50):
                         by_hand.append(f"**{dname}**: the bot could only read {len(res['found'])} countries from {src['page']}, so its Wikipedia comparison is incomplete. Wikipedia may have changed how the article is laid out.")
-                    diffs = wiki_differences(data, res["found"], src.get("compat", {}), src.get("words", {}))
+                    diffs = wiki_differences(data, res["found"], src.get("compat", {}), src.get("words", {}), manual)
+                    # What the bot read, to help fix it if Wikipedia changes layout.
+                    # Saved with the pull request; not used to spot changes.
+                    with open(os.path.join(SNAP, sid + "-readout.txt"), "w", encoding="utf-8") as f:
+                        f.write(f"{len(res['found'])} passports read from {src['page']}\n" + "\n".join(res["items"]) + "\n")
                     res["items"] = diffs or ["(no differences)"]
                     res["wiki_diffs"] = diffs
                 elif src["kind"] == "wiki-keywords":
-                    res = read_wiki_keywords(page, names, [k.lower() for k in src["keywords"]])
+                    res = read_wiki_keywords(page, names, [k.lower() for k in src["keywords"]], src.get("section"))
                 else:
                     res = READERS[src["kind"]](page, names)
                 if src["kind"] != "wiki-policy" and src.get("min_items") and len(res["items"]) < src["min_items"]:

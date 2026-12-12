@@ -201,7 +201,7 @@
    "passport": "China",
    "status": "visa",
    "transitVisa": true,
-   "note": "Diplomatic and service passport holders can transit airside without a visa."
+   "note": "Hong Kong SAR and Macao SAR passport holders do not need a visa, only an ETA (see their own entries). Chinese diplomatic and service passport holders can transit airside without a visa."
   },
   {
    "passport": "Colombia",

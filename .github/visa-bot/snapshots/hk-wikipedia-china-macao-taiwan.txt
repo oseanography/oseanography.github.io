@@ -1,0 +1,48 @@
+==Mainland China, Macau, and Taiwan==
+Special rules are in force for nationals of China and Taiwan who do not reside in Hong Kong.
+|-
+| rowspan="7" |{{flag|People's Republic of China}}
+| rowspan="4" |{{flagicon|China}} [[Mainland China]]
+| rowspan="2" |{{flagicon|China}} [[Mainland China]]
+| [[People's Republic of China Permit for Proceeding to Hong Kong and Macao|Permit for Proceeding to Hong Kong and Macao]] (One-way Permit)
+| 7 years
+|-
+|{{flagicon|China}} [[Mainland China]] or overseas
+| [[Exit-Entry Permit for Travelling to and from Hong Kong and Macau]] (Two-way Permit) with a valid endorsement
+|Varies, at least 7 days
+|-
+| rowspan="3"|{{flag|Macau}}
+| rowspan="3"|Anywhere
+| [[Macau Resident Identity Card|Macau Permanent Resident Identity Card]]
+| 180 days
+|-
+| [[Visit Permit for Residents of Macao to HKSAR]]
+| 180 days (for permanent residents)<br />30 days (for non-permanent residents)
+|-
+| [[Macao Special Administrative Region passport]] (for permanent residents)<br />[[Macao Special Administrative Region Travel Permit]] (for non-permanent residents)
+|7 days (for transit to and from another country or territory only)
+|-
+| rowspan="3"| {{flag|Republic of China}}
+| rowspan="2" |{{flag|Taiwan}}
+| rowspan="2"|{{flag|Taiwan}} or overseas
+| [[Mainland Travel Permit for Taiwan Residents]] (Taiwan Compatriot Permit)
+| 30 days
+|-
+| [[Taiwan passport]]
+| 30 days (with pre-arrival registration)
+===Mainland China===
+Chinese nationals with [[Hukou system|hukou]] in mainland China can obtain an entry permit from the [[Public security bureau (China)|Public Security Bureau]] for any type of visit to Hong Kong ([[Two-way Permit]] required for short visits and long visits), as well as an entry endorsement (similar to a visa) for the purpose of travel.
+Chinese nationals holding [[People's Republic of China Permit for Proceeding to Hong Kong and Macao|Permit for Proceeding to Hong Kong and Macao]] can only enter Hong Kong through [[Luohu Port]]. After entering, they can no longer return to the mainland. They can apply for [[Hong Kong Document of Identity for Visa Purposes]], which is valid for 7 years. After that, they may be eligible for permanent residency in Hong Kong and a [[Hong Kong Special Administrative Region passport|HKSAR Passport]].
+Holders of [[Chinese passport]]s are granted a stay of 7 days providing they are transiting to and from another country or territory .
+Chinese nationals residing overseas or having permanent residency in another country or territory residing in anywhere may apply for the digital entry permit issued by the [[Immigration Department (Hong Kong)|Immigration Department of Hong Kong]]. The duration of stay varies and is usually 7 to 90 days.
+===Macau===
+Permanent residents of Macao can enter Hong Kong visa-free for a maximum period of 180 days solely with their [[Macau Resident Identity Card|Macao permanent identity card]] and [[Visit Permit for Residents of Macao SAR to Hong Kong SAR]] together with proof of Macao permanent resident status. Non-permanent residents of Macao can enter for up to 30 days if they hold a Visit Permit for Residents of Macao SAR to Hong Kong SAR.
+Holders of MSAR passports or [[Macao Special Administrative Region Travel Permit|MSAR Travel Permit]]s are granted a stay of 7 days providing they are transiting to another country or territory .
+===Republic of China (Taiwan)===
+Since 27 April 2009, ROC nationals with right of abode in Taiwan ("right of abode" is defined as the eligibility of obtaining a [[National Identification Card (Republic of China)|Taiwanese National ID Card]]) holding a [[Mainland Travel Permit for Taiwan Residents]] may enter Hong Kong for up to 30 days without obtaining an entry permit in advance.
+Otherwise, a valid entry permit must be applied in advance. Previously only airlines and appointed travel agents are authorised to this application while a fee of HKD50 applies. Since 1 September 2012, ROC nationals with ROA in Taiwan may complete the application for Pre-arrival Registration (PAR) online, free of charge, if they fulfill the following criteria:  
+*were born in Taiwan ''or'' were born outside Taiwan but have been admitted to Hong Kong as a Taiwan resident before; and,
+*are not in possession of any travel document issued by other countries or regions (except [[Mainland Travel Permit for Taiwan Residents]], and Entry Permit issued by the Immigration Department of Hong Kong). Those who do are not allowed to use their Taiwan passports for entry and instead will have to visit Hong Kong on the strength of their other passports.
+After the applicant has successfully registered for PAR, he or she will have to print out the "Notification Slip for Pre-arrival Registration for Taiwan Residents" and carry it when boarding the flight to Hong Kong. The applicant's [[Taiwan passport]] is then inspected, along with the notification slip, by an immigration officer. Each PAR is valid for two months from the day of registration and good for two trips to Hong Kong. The duration of each stay is 30 days.
+ROC nationals without right of abode in Taiwan (commonly known as [[National without household registration|nationals without household registration]]) are not eligible for entry permits issued by the HKSAR government, nor are they allowed to enter with their ROC passport. Instead, they are required to obtain a passport-like [[Chinese Travel Document]] and a HKSAR Entry Permit issued by the Chinese diplomatic missions overseas.
+ROC nationals who are in transit to a third country are exempt from obtaining an entry permit provided that they do not leave the airport transit area, regardless of whether they have right of abode in Taiwan.

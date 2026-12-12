@@ -1,0 +1,48 @@
+47 passports read from https://en.wikipedia.org/wiki/Visa_policy_of_the_United_Kingdom
+eta | Andorra | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Antigua and Barbuda | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Argentina | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Australia | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Bahamas | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Barbados | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Belize | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Brazil | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Brunei | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Canada | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Chile | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Costa Rica | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Grenada | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Guatemala | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Guyana | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Hong Kong | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Israel | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Japan | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Kiribati | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Macao | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Malaysia | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Maldives | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Marshall Islands | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Mauritius | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Mexico | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Micronesia | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Monaco | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | New Zealand | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Palau | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Panama | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Papua New Guinea | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Paraguay | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Peru | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Saint Kitts and Nevis | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Saint Vincent and the Grenadines | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Samoa | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | San Marino | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Seychelles | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Singapore | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Solomon Islands | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | South Korea | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Taiwan | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Tonga | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Tuvalu | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | United States | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Uruguay | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+eta | Vatican City | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 

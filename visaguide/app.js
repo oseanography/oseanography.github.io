@@ -23,6 +23,7 @@ let picked = null;          // passport chosen by clicking the map
 let data = null;            // the currently loaded destination file
 let activeStatus = null;    // null = show all
 let aliases = {};           // other names for each passport, from data/aliases.json
+let codes = {};             // three-letter passport codes, from data/codes.json
 
 // Lower-case and strip accents, so "côte" matches "cote".
 const norm = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
@@ -32,6 +33,7 @@ const wordStart = (name, q) => (" " + norm(name).replace(/[()\-]/g, " ")).includ
 async function start() {
   const list = await fetch("data/destinations.json").then(r => r.json());
   aliases = await fetch("data/aliases.json").then(r => r.json()).catch(() => ({}));
+  codes = await fetch("data/codes.json").then(r => r.json()).catch(() => ({}));
   mapNames = await fetch("data/map-names.json").then(r => r.json()).catch(() => ({}));
   const topo = await fetch("data/world-50m.json").then(r => r.json());
   world = topojson.feature(topo, topo.objects.countries).features
@@ -171,11 +173,14 @@ function render() {
   const names = e => [e.passport, ...(aliases[e.passport] || [])];
   // Exact other-name hits (e.g. "USA", "UAE") go first, then any word starting with what was typed.
   const exact = e => q && names(e).slice(1).some(n => norm(n) === q);
+  // Typing a three-letter passport code ("GBR", "CHN") also finds every passport that uses it:
+  // its own first (rank 2), then ones that share it (rank 1).
+  const codeRank = e => { const i = codeList(e).indexOf(q); return i < 0 ? 0 : i === 0 ? 2 : 1; };
   const shown = data.entries
     .filter(e => (!activeStatus || e.status === activeStatus) &&
                  (picked && els.search.value === picked ? e.passport === picked
-                   : !q || names(e).some(n => wordStart(n, q))))
-    .sort((a, b) => exact(b) - exact(a));
+                   : !q || codeRank(e) || names(e).some(n => wordStart(n, q))))
+    .sort((a, b) => codeRank(b) - codeRank(a) || exact(b) - exact(a));
 
   if (picked && els.search.value !== picked) picked = null;
   // While searching, show the matching cards above the map and hide the status buttons.
@@ -204,8 +209,11 @@ function render() {
 // Name to display: a destination file can give an entry a "label" (e.g. "China (mainland)").
 function displayName(e) { return e.label || e.passport; }
 
-// If the search matched another name, show it small next to the main name.
+function codeList(e) { return (codes[e.passport] || []).map(c => c.toLowerCase()); }
+
+// If the search matched a passport code or another name, show it small next to the main name.
 function aliasHit(e, q) {
+  if (q && codeList(e).includes(q)) return ` <span class="alias">(${q.toUpperCase()})</span>`;
   if (!q || wordStart(e.passport, q)) return "";
   const hit = (aliases[e.passport] || []).find(n => wordStart(n, q));
   return hit ? ` <span class="alias">(${hit})</span>` : "";

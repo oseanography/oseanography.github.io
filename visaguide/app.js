@@ -98,6 +98,7 @@ function drawMap() {
   const dots = [
     { shape: "Hong Kong", dx: 2, dy: -0.5 },
     { shape: "Macao", dx: -2, dy: 1 },
+    { shape: "Singapore", dx: 0, dy: 0 },
   ];
   const ns = "http://www.w3.org/2000/svg";
   for (const d of dots) {

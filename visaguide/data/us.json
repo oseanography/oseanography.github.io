@@ -30,7 +30,7 @@
   "home": {
    "label": "US citizens",
    "colour": "#0f766e",
-   "description": "US citizens enter with their US passport."
+   "description": "US citizens must enter and leave with a US passport."
   },
   "cofa": {
    "label": "Free association",
@@ -1043,7 +1043,7 @@
   {
    "passport": "United States",
    "status": "home",
-   "note": "US citizens enter with a US passport."
+   "note": "US citizens must enter and leave with a US passport."
   },
   {
    "passport": "Uruguay",

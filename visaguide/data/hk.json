@@ -247,7 +247,8 @@
   {
    "passport": "China",
    "status": "special",
-   "note": "Mainland residents need an Exit-entry Permit for Travelling to and from Hong Kong and Macao (Two-way Permit) with the right endorsement. People's Republic of China passport holders passing through Hong Kong to another country can stay 7 days."
+   "note": "Mainland residents need an Exit-entry Permit for Travelling to and from Hong Kong and Macao (Two-way Permit) with the right endorsement. People's Republic of China passport holders passing through Hong Kong to another country can stay 7 days.",
+   "label": "China (mainland)"
   },
   {
    "passport": "Colombia",

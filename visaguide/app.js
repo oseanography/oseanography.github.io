@@ -129,8 +129,9 @@ function drawMap() {
 function showTip(ev, p) {
   const box = els.map.parentElement.getBoundingClientRect();
   const e = p.entry;
-  const via = e && e.passport !== p.shapeName ? ` (${e.passport})` : "";
-  els.tip.textContent = e ? `${p.shapeName}${via}: ${data.statuses[e.status].label}` : `${p.shapeName}: no data`;
+  const name = !e ? p.shapeName
+    : e.passport === p.shapeName ? displayName(e) : `${p.shapeName} (${displayName(e)})`;
+  els.tip.textContent = e ? `${name}: ${data.statuses[e.status].label}` : `${name}: no data`;
   els.tip.style.left = (ev.clientX - box.left) + "px";
   els.tip.style.top = (ev.clientY - box.top) + "px";
   els.tip.hidden = false;
@@ -192,13 +193,16 @@ function render() {
     li.style.setProperty("--c", s.colour);
     li.title = s.description;
     li.innerHTML = `
-      <div class="name"><span>${e.passport}${aliasHit(e, q)}</span><span class="status">${s.label}</span></div>
+      <div class="name"><span>${displayName(e)}${aliasHit(e, q)}</span><span class="status">${s.label}</span></div>
       ${e.note ? `<div class="note">${e.note}</div>` : ""}
       ${e.transitVisa ? `<span class="badge transit">${data.transitLabel || "Transit visa needed"}</span>` : ""}
       ${e.guess ? `<span class="badge guess" title="${e.guess}">? ${e.guess}</span>` : ""}`;
     els.results.append(li);
   }
 }
+
+// Name to display: a destination file can give an entry a "label" (e.g. "China (mainland)").
+function displayName(e) { return e.label || e.passport; }
 
 // If the search matched another name, show it small next to the main name.
 function aliasHit(e, q) {

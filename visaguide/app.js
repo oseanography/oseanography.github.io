@@ -95,8 +95,8 @@ function drawMap() {
   }
   // Places too small to click get a dot, nudged slightly (dx, dy in map pixels) so neighbours don't overlap.
   const dots = [
-    { shape: "Hong Kong", dx: 4, dy: -1 },
-    { shape: "Macao", dx: -4, dy: 2 },
+    { shape: "Hong Kong", dx: 2, dy: -0.5 },
+    { shape: "Macao", dx: -2, dy: 1 },
   ];
   const ns = "http://www.w3.org/2000/svg";
   for (const d of dots) {
@@ -106,7 +106,7 @@ function drawMap() {
     const [x, y] = projection(d3.geoCentroid(f));
     const g = document.createElementNS(ns, "g");
     g.setAttribute("class", "dot");
-    g.innerHTML = `<circle cx="${x + d.dx}" cy="${y + d.dy}" r="3.5"/>`;
+    g.innerHTML = `<circle cx="${x + d.dx}" cy="${y + d.dy}" r="3"/>`;
     const c = g.querySelector("circle");
     c.style.fill = data.statuses[entry.status].colour;
     g.entry = entry; g.shapeName = d.shape;

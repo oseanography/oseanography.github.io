@@ -44,6 +44,6 @@ select, input { font:inherit; padding:10px 12px; border:1px solid var(--line); b
 .tip { position:absolute; pointer-events:none; background:#1d2433; color:#fff; font-size:.8rem; padding:5px 8px; border-radius:6px; white-space:nowrap; transform:translate(-50%, -120%); }
 #map .dot { cursor:pointer; }
 #map .dot circle { stroke:#fff; stroke-width:1; }
-#map .dot:hover circle { r:5; }
+#map .dot:hover circle { r:4.5; }
 #map .dot.faded { opacity:.25; }
 #map .dot.picked circle { stroke:#1d2433; }

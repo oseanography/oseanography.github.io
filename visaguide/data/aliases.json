@@ -6,7 +6,7 @@
  "Macao": ["Macau", "Macao SAR", "Macau SAR"],
  "Hong Kong": ["HK", "HKSAR", "Hong Kong SAR"],
  "China": ["PRC", "Mainland China", "People's Republic of China"],
- "Taiwan": ["ROC", "Republic of China", "Chinese Taipei"],
+ "Taiwan": ["ROC"],
  "South Korea": ["ROK", "Republic of Korea"],
  "North Korea": ["DPRK"],
  "DR Congo": ["DRC", "Democratic Republic of the Congo", "Congo-Kinshasa"],

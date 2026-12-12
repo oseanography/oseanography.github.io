@@ -629,8 +629,7 @@
    "passport": "Northern Cyprus",
    "status": "visa",
    "transitVisa": true,
-   "note": "Passport not recognised by the UK. A separate form is issued to go with the e-Visa.",
-   "guess": "Not a recognised state; included because GOV.UK lists it."
+   "note": "Based on GOV.UK information. A separate form is issued to go with the e-Visa."
   },
   {
    "passport": "Norway",

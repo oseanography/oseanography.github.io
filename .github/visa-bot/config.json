@@ -430,6 +430,42 @@
      ]
     }
    ]
+  },
+  "th": {
+   "manual": [
+    "Thailand",
+    "Hong Kong",
+    "Macao",
+    "China",
+    "Myanmar",
+    "Pakistan",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Northern Cyprus"
+   ],
+   "sources": [
+    {
+     "id": "th-mfa-summary",
+     "kind": "text",
+     "url": "https://www.mfa.go.th/en/content/pb-summary-03092026-en",
+     "soft": true
+    },
+    {
+     "id": "th-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Thailand&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Thailand",
+     "keywords": [
+      "visa exemption",
+      "visa-free",
+      "visa on arrival",
+      "days",
+      "tdac",
+      "electronic travel",
+      "eta"
+     ]
+    }
+   ]
   }
  }
 }

@@ -19,6 +19,11 @@
    "id": "schengen",
    "name": "Schengen Area",
    "file": "data/schengen.json"
+  },
+  {
+   "id": "th",
+   "name": "Thailand",
+   "file": "data/thailand.json"
   }
  ]
 }

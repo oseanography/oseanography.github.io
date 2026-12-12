@@ -1,5 +1,5 @@
 {
- "_about": "Settings for the monthly visa bot (check.py). 'manual' passports are never changed by the bot: their rules have exceptions a person words by hand, so the bot only flags changes on the source page. 'names' maps names used on official pages to the passport names in visaguide/data. 'ignore' lists source rows that are not a passport in our data. 'wiki-policy' sources are only compared with the guide: differences are listed in the pull request, never applied.",
+ "_about": "Settings for the monthly visa bot (check.py). 'manual' passports are never changed by the bot: their rules have exceptions a person words by hand, so the bot only flags changes on the source page. 'names' maps names used on official pages to the passport names in visaguide/data. 'ignore' lists source rows that are not a passport in our data. 'wiki-policy' sources are only compared with the guide: differences are listed in the pull request, never applied. British overseas territories on the Hong Kong page count as 'British Overseas Territories citizen'.",
  "names": {
   "china (people's republic of)": "China",
   "people's republic of china": "China",
@@ -66,7 +66,35 @@
   "bosnia-herzegovina": "Bosnia and Herzegovina",
   "sao tome and principe": "Sao Tome and Principe",
   "timor leste": "Timor-Leste",
-  "guinea bissau": "Guinea-Bissau"
+  "guinea bissau": "Guinea-Bissau",
+  "korea (democratic people's republic of)": "North Korea",
+  "korea (republic of)": "South Korea",
+  "sao tome e principe": "Sao Tome and Principe",
+  "surinam": "Suriname",
+  "congo dem. republic": "DR Congo",
+  "congo dem republic": "DR Congo",
+  "naoero": "Nauru (Naoero)",
+  "slovak republic": "Slovakia",
+  "tongan national passports": "Tonga",
+  "anguilla": "British Overseas Territories citizen",
+  "bermuda": "British Overseas Territories citizen",
+  "british antarctic territory": "British Overseas Territories citizen",
+  "british indian ocean territory": "British Overseas Territories citizen",
+  "british virgin islands": "British Overseas Territories citizen",
+  "cayman islands": "British Overseas Territories citizen",
+  "falkland islands and dependencies": "British Overseas Territories citizen",
+  "gibraltar": "British Overseas Territories citizen",
+  "montserrat": "British Overseas Territories citizen",
+  "pitcairn, henderson, ducie and oeno islands": "British Overseas Territories citizen",
+  "st. helena": "British Overseas Territories citizen",
+  "saint helena": "British Overseas Territories citizen",
+  "st. helena dependencies (ascension, tristan da cunha)": "British Overseas Territories citizen",
+  "saint helena dependencies (ascension, tristan da cunha)": "British Overseas Territories citizen",
+  "the south georgia and the south sandwich islands": "British Overseas Territories citizen",
+  "south georgia and the south sandwich islands": "British Overseas Territories citizen",
+  "the sovereign base areas of akrotiri and dhekelia": "British Overseas Territories citizen",
+  "sovereign base areas of akrotiri and dhekelia": "British Overseas Territories citizen",
+  "turks and caicos islands": "British Overseas Territories citizen"
  },
  "ignore": [
   "stateless",
@@ -76,7 +104,20 @@
   "document of identity",
   "non-national",
   "alien's passport",
-  "aliens passport"
+  "aliens passport",
+  "diplomatic passport",
+  "service passport",
+  "provisional passport",
+  "special peruvian",
+  "decree",
+  "documento de identidad",
+  "protected persons",
+  "trust territory",
+  "faroe islands",
+  "greenland",
+  "laissez-passer",
+  "united nations",
+  "european union"
  ],
  "destinations": {
   "uk": {
@@ -142,7 +183,7 @@
       ],
       "sections": [
        [
-        "transit",
+        "direct airside transit|\\bdatv\\b|airside transit visa",
         "transit"
        ],
        [
@@ -157,7 +198,16 @@
         "visa required|required to (possess|obtain|hold) a visa|requires? a visa|need a visa|visa nationals",
         "visa"
        ]
-      ]
+      ],
+      "skip_line": [
+       "diplomatic",
+       "official passport",
+       "service passport",
+       "\\bformer\\b",
+       "until \\d{4}",
+       "\\babolished"
+      ],
+      "links_as_countries": true
      },
      "compat": {
       "exempt": [
@@ -207,7 +257,8 @@
       "taiwan",
       "hukou",
       "mainland travel permit"
-     ]
+     ],
+     "section": "mainland china.*(macau|macao).*taiwan"
     },
     {
      "id": "hk-wikipedia",
@@ -273,7 +324,16 @@
         "visa required|required to (possess|obtain|hold) a visa|requires? a visa|need a visa",
         "visa"
        ]
-      ]
+      ],
+      "skip_line": [
+       "diplomatic",
+       "official passport",
+       "service passport",
+       "\\bformer\\b",
+       "until \\d{4}",
+       "\\babolished"
+      ],
+      "links_as_countries": true
      },
      "compat": {}
     }

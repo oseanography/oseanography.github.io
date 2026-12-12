@@ -54,6 +54,11 @@
    "colour": "#2f6fd6",
    "description": "No visa, but register online before you travel."
   },
+  "idpermit": {
+   "label": "ID or travel permit",
+   "colour": "#b0337f",
+   "description": "Enter with a residents' ID card or a travel permit."
+  },
   "special": {
    "label": "Special permit",
    "colour": "#7b4fb8",
@@ -533,7 +538,7 @@
   },
   {
    "passport": "Macao",
-   "status": "special",
+   "status": "idpermit",
    "note": "Macao permanent residents can visit for up to 180 days with their Macao permanent ID card; non-permanent ID holders can visit up to 30 days with a Visit Permit to HKSAR. Macao SAR passport holders passing through to another country can stay 7 days."
   },
   {

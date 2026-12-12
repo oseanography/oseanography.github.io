@@ -1,7 +1,8 @@
 :root { --bg:#f6f7f9; --card:#fff; --text:#1d2433; --muted:#5d6575; --line:#e2e5ea; }
 * { box-sizing: border-box; }
 body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.45; }
-header { background:#1d2433; color:#fff; padding:28px 20px; text-align:center; }
+header { background:#1d2433; color:#fff; padding:24px max(20px, calc((100% - 960px) / 2)); display:flex; align-items:center; gap:18px; max-width:none; }
+header .logo { width:52px; height:65px; flex:none; transform:rotate(-8deg); filter:drop-shadow(2px 3px 4px rgba(0,0,0,.4)); }
 header h1 { margin:0; font-size:2rem; }
 .tagline { margin:6px 0 0; color:#c9cfdb; }
 main { max-width:1000px; margin:0 auto; padding:20px; }

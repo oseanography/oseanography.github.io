@@ -11,6 +11,7 @@ const els = {
   summary: document.getElementById("summary"),
   checked: document.getElementById("checked"),
   sources: document.getElementById("sources"),
+  transit: document.getElementById("transit"),
   map: document.getElementById("map"),
   tip: document.getElementById("tip"),
 };
@@ -48,6 +49,7 @@ async function load(file) {
   activeStatus = null;
   els.summary.textContent = data.summary;
   els.checked.textContent = `Last checked: ${data.lastChecked}.`;
+  els.transit.innerHTML = data.transitNote || "";   // written by us in the data file
   els.sources.innerHTML = "";
   for (const s of data.sources) {
     const li = document.createElement("li");
@@ -112,6 +114,7 @@ function drawMap() {
     const c = g.querySelector("circle");
     c.style.fill = data.statuses[entry.status].colour;
     g.entry = entry; g.shapeName = d.shape;
+    if (d.shape === data.destination) g.classList.add("dest");
     g.addEventListener("mousemove", ev => showTip(ev, g));
     g.addEventListener("mouseleave", () => els.tip.hidden = true);
     g.addEventListener("click", () => {
@@ -191,7 +194,7 @@ function render() {
     li.innerHTML = `
       <div class="name"><span>${e.passport}${aliasHit(e, q)}</span><span class="status">${s.label}</span></div>
       ${e.note ? `<div class="note">${e.note}</div>` : ""}
-      ${e.transitVisa ? `<span class="badge transit">Airside transit visa needed</span>` : ""}
+      ${e.transitVisa ? `<span class="badge transit">${data.transitLabel || "Transit visa needed"}</span>` : ""}
       ${e.guess ? `<span class="badge guess" title="${e.guess}">? ${e.guess}</span>` : ""}`;
     els.results.append(li);
   }

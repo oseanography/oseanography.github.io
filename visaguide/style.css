@@ -51,3 +51,4 @@ main { display:flex; flex-direction:column; }
 main.searching #filters { display:none; }
 main.searching .map-wrap { order:1; }
 main.searching .about { order:2; }
+#map .dot.dest circle { stroke:#1d2433; stroke-width:1.6; }

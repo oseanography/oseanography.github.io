@@ -1,0 +1,233 @@
+== Visa policy map ==
+[[File:Visa policy of the Schengen Area.svg|thumb|800px|none|Visa policy of the Schengen Area
+{{legend|#003399|The Schengen Area}}
+{{legend|#1191E5|Other EU members and territories of Schengen countries outside the Schengen Area with freedom of movement in the Schengen Area}}
+{{legend|#22B14C|Visa not required for short stays in the Schengen Area, usually 90 days within any 180-day period (EU 2018/1806 Annex II)}}
+{{legend|#C0C0C0|Visa required to enter the Schengen Area, and, in some cases, to transit through certain Schengen countries (EU 2018/1806 Annex I)}}
+{{legend|#999999|Visa required to enter or transit through any Schengen country (EC 810/2009 Annex IV)}}]]
+== Visa exemptions ==
+===Freedom of movement===
+{{Main|Directive 2004/38/EC on the right to move and reside freely}}
+{{Supranational European Bodies|size=332px|align=right}}
+* {{flag|European Union}} [[Citizenship of the European Union|citizens]]
+* {{flagdeco|EFTA}} Citizens of [[EFTA]] member states
+<!-- * {{flag|Andorra}} and {{flag|San Marino}} citizens ''(provisionally applied, pending ratification)'' The legislation has not been ratified in the EU parliament yet-->
+{| class="wikitable collapsible collapsed" style="text-align: left; font-size: smaller; table-layout: fixed;"
+===Nationals of 'Annex II' countries and territories (visa waiver countries)===
+Since 2001, the European Union has issued a list of countries whose nationals need visas (''Annex I'') and a list of those who do not (''Annex II''). The two lists are also adopted by [[Cyprus]], despite not being part of the [[Schengen Area]] yet.
+|-
+|
+{{Incomplete list|date=August 2017}}
+Nationalities exempt from visas in all EU member states at the time, for holders of ordinary passports for short stays not including study or work (additional nationalities were exempt for only some EU member states):
+*Before 1 July 1996: Austria, Belgium, Denmark, Finland, France, Germany, Greece, Ireland, Italy, Luxembourg, Netherlands, Portugal, Spain, Sweden, United Kingdom;{{efn|[[British citizen]]s, [[British subject]]s with [[right of abode (United Kingdom)|right of abode in the United Kingdom]], and [[British Overseas Territories citizen]]s of [[Gibraltar]].}} Andorra, Argentina, Canada, Chile, Cyprus, Czech Republic, Hungary, Iceland, Israel, Japan, Liechtenstein, Malta, Monaco, New Zealand, Norway, Poland, San Marino, Slovakia, Slovenia, South Korea, Switzerland, United States, Uruguay, Vatican City
+*1 July 1996 to 15 April 1997: Brazil, Mexico; removed Vatican City
+*5 February 1998 to 1 May 1999: Australia, Paraguay, Singapore; removed Slovakia
+*1 May 1999 to 1 August 2000: Costa Rica, Estonia, Latvia, Lithuania; removed Australia
+Nationalities exempt from visas in all EU member states at the time, except Ireland and the United Kingdom, and in non-EU states part of the Schengen Area (exemptions were harmonised):
+*1 August 2000 to 10 April 2001: Australia (resumed), Bolivia, Brunei, Bulgaria, Croatia, Ecuador, El Salvador, Guatemala, Honduras, Hong Kong, Macau, Malaysia, Nicaragua, Panama, Slovakia (resumed), Vatican City (resumed), Venezuela
+*1 January 2002: Romania
+*1 June 2003: removed Ecuador
+*19 January 2007: British Nationals (Overseas)
+*1 April 2007: removed Bolivia
+*28 May 2009: Antigua and Barbuda, Bahamas, Barbados, Mauritius, Saint Kitts and Nevis, Seychelles
+*19 December 2009: Republic of Macedonia (now North Macedonia), Montenegro, Serbia{{efn|Except for holders of passports issued by the [[Coordination Directorate for Kosovo and Metohija]].}}
+*15 December 2010: Albania, Bosnia and Herzegovina
+*11 January 2011: Taiwan
+*28 April 2014: Moldova
+*9 June 2014: all other British nationals{{efn|[[British subject]]s without [[right of abode (United Kingdom)|right of abode in the United Kingdom]], [[British Overseas Territories citizen]]s other than of [[Gibraltar]], [[British Overseas citizen]]s, and [[British protected person]]s.}}
+*6 May 2015: United Arab Emirates
+*26 May 2015: Timor-Leste
+*28 May 2015: Dominica, Grenada, Samoa, Saint Lucia, Saint Vincent and the Grenadines, Trinidad and Tobago, Vanuatu
+*21 November 2015: Tonga
+*3 December 2015: Colombia
+*8 December 2015: Palau
+*15 March 2016: Peru
+*24 June 2016: Kiribati
+*28 June 2016: Marshall Islands
+*2 July 2016: Tuvalu
+*20 September 2016: Micronesia
+*8 October 2016: Solomon Islands
+*28 March 2017: Georgia
+*11 June 2017: Ukraine
+*4 May 2022: removed Vanuatu{{efn|The visa waiver agreement with Vanuatu was suspended from 4 May 2022 for holders of ordinary passports issued from 25 May 2015. Although the visa waiver could still apply to passports issued before that date, such passports had a validity of five years so they had already expired. The suspension was extended to all passports from 4 February 2023, was renewed on 4 August 2024, and became permanent from 3 February 2025.}}
+*1 January 2024: Kosovo
+*13 October 2024: holders of Serbian passports issued by the [[Coordination Directorate for Kosovo and Metohija]]
+|}
+|-
+!style="width:100%;"|Rules for Annex II nationals
+|-
+|To be able to enter the Schengen Area or Cyprus, the above Annex II nationals are required to:
+* have a travel document which is valid for at least 3 months after the intended date of departure and which has been issued in the previous 10 years;
+* have sufficient funds for their stay and onward/return journey;
+* justify the purpose and conditions of their stay;
+* not be listed in the [[Schengen Information System]] as someone to be refused entry and not be considered as a threat to public policy, internal security, public health or the international relations of any Schengen country.
+The above Annex II nationals can enter the [[Schengen Area]] '''''as a whole''''' for pleasure or for business without the need to apply for a visa for a maximum of '''90 days''' in any 180-day period (which entails considering the 180-day period preceding each day of stay). Any time spent by an Annex II national in the Schengen Area on a long-stay visa or a residence permit does ''not'' count towards the visa exemption period limit of 90 days.
+Time spent in [[Gibraltar]] also counts as time spent in the Schengen Area for the purpose of visa-free stays.
+All Annex II nationals can also enter [[Cyprus]] without a visa for a maximum of '''90 days''' in a 180-day period. The visa-free time restriction for entering and staying in Cyprus is calculated separately from the one for the [[Schengen Area]].
+According to a table compiled by the European Commission, some Schengen countries permit certain nationals to work during their visa-free stay:
+*'''Austria, Bulgaria, Czech Republic, Denmark, Estonia, Finland, Germany, Iceland, Italy, Latvia, Portugal, Romania''': none
+*'''Belgium, Croatia, Cyprus, Hungary, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Slovakia, Slovenia, Sweden''': all visa-free nationals
+*'''France''': all visa-free nationals, except of Australia, Brazil, Japan, Mexico, Singapore, South Korea, United States and Venezuela
+*'''Greece''': all visa-free nationals not working as intellectual creators
+*'''Spain''': nationals of Andorra not working in an independent profession
+*'''Switzerland''': nationals of Andorra, Australia, Brunei, Japan, Malaysia, Monaco, New Zealand, San Marino, Singapore, United Kingdom and Vatican City
+|}
+===School pupils resident in the EU single market or Annex II countries and territories===
+{| class="wikitable collapsible collapsed" style="text-align: left; font-size: smaller; table-layout: fixed;"
+|-
+!style="width:100%;"|Rules for school pupils resident in Annex II countries and territories
+|-
+|School pupils travelling in the context of a school excursion as members of a group of school pupils accompanied by a teacher from the school in question who reside in an Annex II country/territory, but hold the nationality of an Annex I country/territory, are granted visa-free entry to Cyprus (a national collective visa is required), Germany, Malta, Poland and Slovakia. In addition, those who reside in the United Kingdom are also granted visa-free entry to Belgium, Denmark, France, Italy, Liechtenstein, Luxembourg and the Netherlands.
+===Refugees and stateless people resident in Ireland or Annex II countries and territories===
+{| class="wikitable collapsible collapsed" style="text-align: left; font-size: smaller"
+|-
+|According to a table compiled by the European Commission, some Schengen countries grant visa-free entry to refugees or stateless people who reside in Ireland or in an Annex II country/territory:
+*'''Austria, Bulgaria, Cyprus, Estonia, Greece, Latvia''': none
+*'''Belgium''': refugees in Ireland, United States
+*'''Germany, Italy''': Ireland, all Annex II
+*'''Croatia''': Andorra, Canada, Ireland, Japan, Monaco, San Marino, United Kingdom, United States, Vatican City
+*'''Czech Republic, Malta, Poland''': refugees in Ireland
+*'''Denmark, France, Iceland, Norway, Portugal, Romania, Sweden''': Ireland
+*'''Finland, Liechtenstein, Lithuania, Switzerland''': Ireland, United Kingdom
+*'''Hungary''': all Annex II; refugees in Ireland
+*'''Luxembourg, Netherlands''': United Kingdom; refugees in Ireland, United States
+*'''Slovakia''': refugees in Andorra, Argentina, Australia, Brazil, Brunei, Canada, Chile, Costa Rica, El Salvador, Guatemala, Honduras, Hong Kong, Israel, Macau, Malaysia, Mexico, Monaco, New Zealand, Nicaragua, Palau, Panama, Paraguay, Singapore, United States, Uruguay, Vatican City, Venezuela
+*'''Slovenia''': Andorra, Argentina, Australia, Bosnia and Herzegovina, Brazil, Brunei, Canada, Chile, Colombia, Guatemala, Hong Kong, Ireland, Israel, Japan, Macau, Mexico, Moldova, Monaco, Montenegro, New Zealand, North Macedonia, Peru, San Marino, Serbia, Singapore, South Korea, United Arab Emirates, United Kingdom, United States, Uruguay, Vatican City, Venezuela
+*'''Spain''': refugees in Ireland; stateless people in the United Arab Emirates
+|}
+===Holders of local border traffic permits===
+Currently the local border traffic regulation agreements exist with [[Belarus]] (with Latvia since 2011), [[Moldova]] (with Romania since 2010), [[Russia]] (with Norway since 2012, with Latvia since 2013 and Poland 2012-2016{{ref|PL|1}}) and [[Ukraine]] (with Hungary and Slovakia since 2008, Poland since 2009 and Romania since 2015). Agreement between [[Croatia]] and Bosnia and Herzegovina is pending ratification but is applied on provisional basis.
+{{smalldiv|
+#{{Note|1}} Poland has suspended the border traffic agreements with Russia indefinitely from 4 July 2016.}}
+|-
+|
+Holders of diplomatic and official passports of ''Annex II'' countries (listed above) do not need a visa for a short stay of 90 days, except for:
+*'''Austria, Belgium, Croatia, Cyprus, Czechia, Denmark, Estonia, Germany, Hungary, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Sweden, Switzerland''': Georgia
+*'''Bulgaria''': Australia, Costa Rica, Georgia, United States
+*'''France, Greece, Spain''': Georgia, United States
+*'''Iceland''': Georgia, Mexico
+In addition, holders of diplomatic and official passports of the following countries do not need a visa for:
+*'''Austria''': Azerbaijan, Bolivia, Cape Verde, Ecuador, Egypt, Indonesia, Ivory Coast, Jamaica, Maldives, Morocco, Pakistan, Philippines, South Africa, Thailand, Tunisia, Turkey; and only diplomatic passports of Armenia, Belarus, Belize, China, India, Order of Malta
+*'''Belgium, Luxembourg, Netherlands''': Bolivia, Cape Verde, Ecuador, Indonesia, Jamaica, Malawi, Morocco, South Africa, Thailand, Tunisia, Turkey; and only diplomatic passports of Armenia, Azerbaijan, Belarus, Chad, India, China, Kazakhstan, Pakistan, Senegal
+*'''Bulgaria''': Algeria, Azerbaijan, Cape Verde, China, Ecuador, India, Indonesia, Iran, Jordan, Kazakhstan, Mongolia, Morocco, North Korea, South Africa, Thailand, Tunisia, Turkey, Turkmenistan, Vietnam; and only diplomatic passports of Armenia, Belarus, Kuwait, Qatar
+*'''Croatia''': Armenia, Azerbaijan, Bolivia, Cape Verde, China, Cuba, Ecuador, Egypt, India, Indonesia, Iran, Jordan, Kazakhstan, Mongolia, Morocco, Oman, Philippines, Qatar, South Africa, Thailand, Tunisia, Turkey, Vietnam; and only diplomatic passports of Algeria, Belarus, Fiji, Kuwait
+*'''Cyprus''': Armenia, Bahrain, Cape Verde, China, Cuba, Egypt, India, Iran, Jordan, Kazakhstan, Kuwait, Lebanon, Mongolia, Morocco, Oman, Pakistan, Saudi Arabia, Syria, Vietnam; and only diplomatic passports of Azerbaijan, Belarus (biometric only), Qatar
+*'''Czech Republic''': Bolivia, Cape Verde, Egypt, Indonesia, Jordan, Laos, Mongolia, Morocco, Pakistan, Philippines, South Africa, Thailand, Turkey; and only diplomatic passports of Armenia, Azerbaijan, Belarus (biometric only), China, Ecuador, India, Kazakhstan, Kuwait, Order of Malta, Tunisia, Uzbekistan, Vietnam
+*'''Denmark''': Bolivia, Egypt, India, Indonesia, Morocco, Pakistan, Philippines, Thailand, Turkey; and only diplomatic passports of Armenia, China, Kazakhstan, Tunisia
+*'''Estonia''': Bolivia, Cape Verde, Morocco, Philippines, Thailand, Turkey; and only diplomatic passports of Armenia, Azerbaijan, Belarus (biometric only), Belize, China, Egypt, India, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Mongolia (biometric only), Suriname, Tajikistan, Tunisia, Turkmenistan, Uzbekistan, Vietnam
+*'''Finland''': Bolivia, Cape Verde, Indonesia, Pakistan, Philippines, Thailand, Turkey; and only diplomatic passports of Algeria, Armenia, Azerbaijan, Belarus (biometric only), China, India, Kazakhstan, Morocco, Tunisia
+*'''France''': Algeria, Angola, Benin, Bolivia, Cape Verde, Dominican Republic, Ecuador, Gabon, Indonesia, Morocco, Oman, Saudi Arabia, South Africa, Thailand, Tunisia, Turkey; and only diplomatic passports of Armenia, Azerbaijan, Bahrain, Belarus (biometric only), Belize, China, Congo (secured only), India, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Mongolia, Namibia, Qatar, Senegal, Vietnam
+*'''Germany''': Bolivia, Cape Verde, Chad, Ecuador, Ghana, Oman (biometric only), Philippines, Qatar (biometric only), Thailand, Turkey; and only diplomatic passports of Algeria, Armenia, Azerbaijan, Belarus (biometric only), China, Gabon (biometric only), India, Jamaica, Kazakhstan, Kuwait (biometric only), Malawi, Mongolia (biometric only), Morocco, Namibia, Pakistan, South Africa, Tunisia
+*'''Greece''': Algeria, Bahrain, Bolivia, Cape Verde, Egypt, Indonesia, Kuwait, Mongolia, Morocco, Oman, Philippines, Qatar, Saudi Arabia, South Africa, Tunisia, Turkey, Zimbabwe; and only diplomatic passports of Armenia, Azerbaijan, Belarus (biometric only), China, India, Iran, Jordan, Kazakhstan, Kyrgyzstan, Thailand, Uzbekistan, Vietnam
+*'''Hungary''': Angola, Armenia, Azerbaijan, Bahrain, Belarus (biometric only), Belize, Cambodia, Cape Verde, China, Cuba, Ecuador, Ghana, India, Indonesia, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Laos, Mongolia, Morocco, Oman, Philippines, Saudi Arabia, South Africa, Tajikistan, Thailand, Tunisia, Turkey, Turkmenistan, Vietnam; and only diplomatic passports of Algeria, Egypt, Eswatini, Iran, Lebanon, Qatar, Uzbekistan
+*'''Iceland''': India, Pakistan, South Africa, Turkey; and only diplomatic passports of China
+*'''Italy''': Algeria, Angola, Azerbaijan, Benin, Bolivia, Botswana, Burkina Faso, Cameroon, Cape Verde, Dominican Republic, Ecuador, Egypt, Eswatini, Gambia, Guyana, Indonesia, Lesotho, Libya, Mauritania, Morocco, Niger, Oman, Order of Malta, Philippines, Qatar, Saudi Arabia, South Africa, Thailand, Togo, Tunisia, Turkey, Uganda; and only diplomatic passports of Armenia, Bahrain, Belarus (biometric only), China, India, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Mongolia, Mozambique, Senegal, Tajikistan, Uzbekistan, Vietnam
+*'''Latvia''': Armenia, Azerbaijan, Cape Verde, Kuwait, Mongolia, Turkey; and only diplomatic passports of Belarus (biometric only), China, India, Kazakhstan, Uzbekistan
+*'''Lithuania''': Azerbaijan, Cape Verde, China, Indonesia, Mongolia, Oman, Philippines, South Africa, Turkey; and only diplomatic passports of Armenia, Belarus (biometric only), Egypt, India, Jordan, Kazakhstan, Kyrgyzstan, Morocco, Vietnam
+*'''Malta''': Algeria, Cape Verde, China, Egypt, Ghana, Iran, Kuwait, Libya, Mongolia, Morocco, Oman, Order of Malta, Pakistan, Saudi Arabia, South Africa, Tunisia, Turkey; and only diplomatic passports of Armenia, Azerbaijan, Belarus (biometric only), Belize, Cambodia, Cuba, Ecuador, Eswatini, Gambia, Guyana, India, Indonesia, Jamaica, Jordan, Kazakhstan, Kenya, Kyrgyzstan, Lebanon, Lesotho, Maldives, Mauritania, Namibia, Nepal, Nigeria, Palestine, Philippines, Qatar, Sierra Leone, Sri Lanka, Thailand, Turkmenistan, Uganda, Uzbekistan, Vietnam, Zambia
+*'''Norway''': Bolivia, Indonesia, Morocco, Pakistan, Philippines, South Africa, Thailand, Turkey; and only diplomatic passports of Armenia, Azerbaijan, China, India, Jordan, Kazakhstan, Laos, Tunisia
+*'''Poland''': Algeria, Cape Verde, China, Ecuador, Indonesia, Laos, Mongolia, Morocco, Order of Malta, Philippines, Saudi Arabia, South Africa, Thailand, Tunisia, Turkey; and only diplomatic passports of Angola, Armenia, Azerbaijan, Belarus (biometric only), Egypt, India, Iran, Kazakhstan, Kuwait, Kyrgyzstan, Qatar, Uzbekistan, Vietnam
+*'''Portugal''': Algeria, Angola, Azerbaijan, Bolivia, Cape Verde, Ecuador, Egypt, Equatorial Guinea, Guinea-Bissau, Indonesia, Iran, Kuwait, Morocco, Mozambique, Oman, São Tomé and Príncipe, Saudi Arabia, South Africa, Tunisia, Turkey; and only diplomatic passports of Armenia, Belarus (biometric only), China, Congo, India, Kazakhstan, Qatar, Senegal
+*'''Romania''': Armenia, Azerbaijan, Belarus (biometric only), Bolivia, Cambodia, Cape Verde, Central African Republic, China, Congo, Cuba, Ecuador, Egypt, Ghana, Guinea, Indonesia, Iran, Kuwait, Kyrgyzstan, Mauritania, Mongolia, Morocco, Oman, Pakistan, Philippines, Qatar, São Tomé and Príncipe, Senegal, Sierra Leone, South Africa, Tajikistan, Tanzania, Thailand, Tunisia, Turkey, Turkmenistan, Vietnam, Zambia; and only diplomatic passports of India, Jordan, Kazakhstan, Uzbekistan
+*'''Slovakia''': Algeria, Azerbaijan, Belarus (biometric only), Bolivia, Cambodia, Cape Verde, China, Egypt, Indonesia, Jordan, Kazakhstan, Laos, Mongolia, Morocco, Pakistan, Philippines, South Africa, Thailand, Tunisia, Turkey, Turkmenistan, Uzbekistan; and only diplomatic passports of Armenia, Cuba, Kyrgyzstan, Vietnam
+*'''Slovenia''': Azerbaijan, Bolivia, Cape Verde, China, Cuba, Egypt, Indonesia, Libya, Mongolia, Morocco, Order of Malta, Philippines, Thailand, Tunisia, Turkey, Vietnam; and only diplomatic passports of Armenia, Belarus (biometric only), Ecuador, India, Jamaica, Kazakhstan, Maldives
+*'''Spain''': Algeria, Bolivia, Cape Verde, Ecuador, Egypt, Morocco, Order of Malta, Philippines, Saudi Arabia, Tunisia, Turkey; and only diplomatic passports of Angola, Armenia, Azerbaijan, Belarus (biometric only), China, Dominican Republic, Guyana, India, Jordan, Kazakhstan, Kuwait, Mauritania, Qatar, Senegal, South Africa, Thailand, Vietnam
+*'''Sweden''': Bolivia, Cape Verde, Philippines, Thailand, Turkey; and only diplomatic passports of Armenia, Azerbaijan, Belarus (biometric only), China, India, Morocco, Tunisia
+*'''Switzerland, Liechtenstein''': Algeria, Angola, Azerbaijan (biometric only), Benin, Bhutan, Bolivia, Botswana, Cameroon, Cuba, Dominican Republic, Ecuador, Guyana, Indonesia, Ivory Coast, Jamaica, Kazakhstan, Kuwait, Laos, Mongolia, Morocco, Namibia, Oman, Philippines, Qatar, South Africa, Thailand, Turkey; and only diplomatic passports of Armenia, China, India, Iran, Kyrgyzstan, Lebanon, Tunisia, Vietnam
+|}
+===Airport transit===
+In general, a passenger who transits through one single airport in the [[Schengen Area]] and [[Cyprus]] while remaining airside in the international transit area less than one day will not require a visa (''transit privilege''). This only applies if the transfer is possible without leaving the international transit area, which depends on the connecting flight and airport layout.
+However, on 5 April 2010, common visa requirements for airport transit were introduced by the European Union. Nationals of the following 12 countries are required to hold an airport transit visa (ATV) when transiting through any airport in the Schengen Area or Cyprus, even if they remain airside:
+{|style=" border-radius:1em; box-shadow: 0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color: white; border: 1px solid white; padding: 5px;"
+|
+*{{flag|Afghanistan}}
+*{{flag|Bangladesh}}
+*{{flag|DR Congo}}
+|valign=top|
+*{{flag|Eritrea}}
+*{{flag|Ethiopia}}
+*{{flag|Ghana}}
+|valign=top|
+*{{flag|Iran}}
+*{{flag|Iraq}}
+*{{flag|Nigeria}}
+|valign=top|
+*{{flag|Pakistan}}
+*{{flag|Somalia}}
+*{{flag|Sri Lanka}}
+|}
+Additionally, individual Schengen countries can impose airport transit visa requirements for nationals of other countries ''in urgent cases of mass influx of illegal immigrants''. For example, nationals of [[Syria]] need ATVs for many but not all Schengen countries.
+However, nationals of all these countries are exempt from airport transit visas if they hold a visa or residence permit for an EU single market country, Canada, Japan, United States or the Caribbean part of the Kingdom of the Netherlands, a residence permit for Andorra, Gibraltar, Monaco, San Marino or the United Kingdom, a diplomatic passport, are family members of an EU single market national, or are flight crew members.
+{| class="wikitable collapsible collapsed" style="font-size: smaller; table-layout: fixed;"
+! Additional nationalities (with ordinary passports) required to have an ATV in some Schengen countries
+|-
+| {{flag|Belarus}} || 1 July 2020 || Suspended for Belarusian government officials from 12 November 2021
+|-bgcolor=#CCCCCC
+| {{flag|Russia}} || 1 June 2007 || Fully suspended from 9 September 2022
+==Proposed changes==
+===Freedom of movement===
+*{{flag|Andorra}} {{flag|San Marino}} – In 2024, the EU proposed [[European Union association agreement|association agreements]] with Andorra and San Marino, which would extend to nationals of these countries and their family members the [[Citizens' Rights Directive|right to reside and work in all EU member states]]. The EU also proposed separate agreements which would grant a visa exemption for short stays in the Schengen Area to holders of residence permits issued by Andorra and San Marino. The EU Council authorized the signature and provisional application of the Association Agreement with San Marino and Andorra, on 16 July 2026.
+===Visa exemptions===
+*{{flag|Armenia}} – In November 2025, the EU Commission presented to Armenian officials an action plan on visa liberalisation, establishing the conditions to be met before visa-free travel can be implemented.
+*{{flag|Bahrain}} {{flag|Kuwait}} {{flag|Oman}} {{flag|Qatar}} {{flag|Saudi Arabia}} – In 2022, the EU Council proposed a visa exemption for nationals of all countries of the [[Gulf Cooperation Council]] that were not yet exempt. In 2026, the EU Council adopted resolutions for each country, launching the formal process of visa waiver for them.
+*{{flag|Belize}} – In 2024, EU and Belizean officials continued meeting to discuss a Schengen visa waiver.
+*{{flag|Ecuador}} – In 2022, the EU Parliament proposed a visa exemption for nationals of Ecuador.
+*{{flag|Fiji}} – In 2023, EU and Fijian officials met to discuss potential visa-free travel for nationals of Fiji to the Schengen Area.
+*{{flag|Guyana}} – In July 2023, Guyanese President [[Irfaan Ali]] stated that at least five EU countries had agreed to sponsor a proposal for a visa exemption for nationals of Guyana.
+*{{flag|Indonesia}} – In 2020, Indonesian Minister of Law and Human Rights [[Yasonna Laoly]] met with ambassadors from 20 EU member states to discuss a reciprocal visa-free scheme.
+*{{flag|Kazakhstan}} – In October 2024, officials of the EU and Kazakhstan expressed their readiness to begin negotiations for a visa facilitation agreement.
+*{{flag|Maldives}} – In December 2022, Maldivian Foreign Minister [[Abdulla Shahid]] discussed with EU diplomats the possibility of securing a visa waiver for Maldivian nationals wishing to enter the Schengen Area.
+*{{flag|Nauru}} – In 2014, the EU approved a visa waiver for nationals of several countries, including Nauru, contingent on a reciprocal agreement to be signed with each country. All of these countries, except Nauru, concluded such agreements by 2016.
+*{{flag|Russia}} – In 2014, the EU suspended talks for visa-free travel with Russia as a result of the [[War in Donbas]]. In 2019, German officials suggested a visa-free regime for young Russians. In 2022, the EU fully suspended its visa facilitation agreement with Russia as a result of the [[Russian invasion of Ukraine]].
+*{{flag|Thailand}} – In 2024, Thai Prime Minister [[Srettha Thavisin]] met with French President [[Emmanuel Macron]] and gained his support for a visa-free agreement with the EU.
+*{{flag|Turkey}} – In 2023, EU and Turkish officials met to discuss progress in the conditions for visa liberalisation.
+The EU requires that all Annex II countries and territories provide visa-free access for 90 days or longer to nationals of all Schengen states and other EU countries implementing the common visa rules (Cyprus, but not Ireland). If an Annex II country is found to not provide full reciprocity, the EU may decide to suspend the visa exemption for certain categories or later all nationals of that country.
+Since the adoption of this policy, full reciprocity has been achieved with all Annex II countries except the [[United States]], which, {{As of|2026|lc=y}}, requires visas from nationals of Bulgaria, Cyprus and Romania. In November 2014, the Bulgarian government announced that it would not ratify the [[Transatlantic Trade and Investment Partnership]] unless the United States lifted visa requirements for its nationals. Since the United States failed to lift the requirements, on 3 March 2017 the European Parliament approved a non-binding resolution calling on the European Commission to revoke the visa-free travel for US nationals to the Schengen Area.
+Some Annex II countries and territories also impose minor restrictions on nationals of certain or all EU/Schengen states that are not considered a breach of reciprocity by the EU. [[Australia]], [[Canada]], [[Israel]], [[New Zealand]], [[Saint Kitts and Nevis]], [[Seychelles]], [[South Korea]], the [[United Kingdom]] and the United States require an electronic authorisation before travel, similar to the EU's own planned [[ETIAS]]. As of 2025, approval rates for the Australian electronic authorisation [[eVisitor]] were lower than 91% for nationals of Croatia and Lithuania, and lower than 77% for nationals of Romania. Canada requires a visa from nationals of Romania with non-electronic passports. [[Israel]] requires nationals of Germany born before 1928 to apply for a visa, which is issued free of charge if they were not involved with the [[Nazi Party]]. [[Montserrat]] requires an electronic visa from nationals of Croatia. [[Niue]] requires visas from nationals of Bulgaria, Croatia, Czech Republic, Estonia, Hungary, Latvia, Lithuania, Poland, Slovakia, Slovenia, and Romania. [[Nicaragua]] reimposed a visa requirement for nationals of Iceland and Liechtenstein in February 2026.
+Nationals of some 'Annex II' countries (such as [[Australia]], [[Canada]], [[Malaysia]], [[New Zealand]], [[Singapore]] and the [[United States]]) that had entered into visa waiver agreements with individual Schengen states before they implemented the [[Schengen agreement]] are permitted to stay for an ''additional'' period of time, above and beyond the typical maximum stay limit of 90 days within 180 days imposed on visa-free 'Annex II' nationals. In such instances, the period of additional stay depends on the specific visa waiver agreement, and only applies if the 'Annex II' national has used up their maximum stay limit as provided for under the Schengen Area.
+|-
+!style="width:100%;"|Legacy visa waiver agreements for Annex II nationals
+Other passport holders mentioned below also enjoy extended visa-free stays in certain countries, above the framework of the Schengen visa exemption of 90 days in any 180-day period:
+[[Argentine passport|Argentine]], [[Chilean passport|Chilean]], [[Costa Rican passport|Costa Rican]], [[Israeli passport|Israeli]], [[Malaysian passport|Malaysian]], [[South Korean passport|South Korean]] and [[Uruguayan passport|Uruguayan]] nationals are permitted to spend an extra 3 months per 6-month period visa-free in the '''[[Czech Republic]]''', regardless of time spent in other Schengen countries. Separately, [[Singaporean passport|Singaporean]] nationals are permitted to spend an additional 30 days visa-free in the Czech Republic. Further, the old method of calculating the length of the visa-free stay (i.e. 3 months within 6 months instead of 90 days in any 180-day period) still applies to nationals of Guatemala, Honduras, Mexico, Panama and Paraguay in the Czech Republic.
+[[Canadian passport|Canadian]], [[Chilean passport|Chilean]], [[Israeli passport|Israeli]], [[Japanese passport|Japanese]], [[Malaysian passport|Malaysian]], [[Singaporean passport|Singaporean]], [[South Korean passport|South Korean]] and [[United States passport|United States]] nationals are permitted to spend an extra period of 3 months visa-free in '''[[Denmark]]'''.
+[[Argentine passport|Argentine]], [[Costa Rican passport|Costa Rican]], [[Israeli passport|Israeli]], [[Japanese passport|Japanese]], [[Panamanian passport|Panamanian]], [[South Korean passport|South Korean]], [[United States passport|United States]] and [[Uruguayan passport|Uruguayan]] nationals are permitted to spend an extra 90 days visa-free in '''[[Latvia]]'''.
+[[Argentine passport|Argentine]], [[Australian passport|Australian]], [[Brazilian passport|Brazilian]], [[Bruneian passport|Bruneian]], [[Canadian passport|Canadian]], [[Chilean passport|Chilean]], [[Costa Rican passport|Costa Rican]], [[Salvadorean passport|El Salvador]], [[Guatemalan passport|Guatemala]], [[Honduran passport|Honduran]], [[Israeli passport|Israeli]], [[Japanese passport|Japanese]], [[Malaysian passport|Malaysian]], [[Mexican passport|Mexican]], [[Nicaraguan passport|Nicaraguan]], [[Panamanian passport|Panamanian]], [[Paraguayan passport|Paraguayan]], [[Singaporean passport|Singaporean]], [[South Korean passport|South Korean]], [[United States passport|United States]], [[Uruguayan passport|Uruguayan]] and [[Venezuelan passport|Venezuelan]] nationals are permitted to spend an extra period of 3 months visa-free in '''[[Norway]]'''.
+[[Argentine passport|Argentine]], [[Chilean passport|Chilean]], [[Costa Rican passport|Costa Rican]], [[Honduran passport|Honduran]], [[Israeli passport|Israeli]], [[Japanese passport|Japanese]], [[Malaysian passport|Malaysian]], [[Mexican passport|Mexican]], [[Nicaraguan passport|Nicaraguan]], [[Panamanian passport|Panamanian]], [[Singaporean passport|Singaporean]], [[South Korean passport|South Korean]], [[United States passport|United States]] and [[Uruguayan passport|Uruguayan]] nationals are permitted to spend an extra period of 3 months visa-free in '''[[Poland]]'''.
+|}
+[[Republic of Ireland|Ireland]] has an independent visa policy. It grants visa-free entry to all Schengen Annex II nationalities, except for Albania, Bosnia and Herzegovina, Colombia, Dominica, Georgia, Honduras, Kosovo, Marshall Islands, Mauritius, Micronesia, Moldova, Montenegro, Nicaragua, North Macedonia, Palau, Peru, Saint Kitts and Nevis, Saint Lucia, Serbia, Timor-Leste, Trinidad and Tobago, and Venezuela. It also grants visa-free entry to some additional countries{{snd}} Belize, Fiji, Guyana, and Maldives. Visas for Ireland and for the Schengen Area are not valid for each other. Ireland is part of the [[Common Travel Area]] and maintains freedom of movement with the [[United Kingdom]] in addition to with EU and Schengen countries.
+[[Svalbard]] is an entirely [[Visa policy of Svalbard|visa-free zone]]. Travellers to and from Svalbard must present a passport or national ID card. Travellers who need a visa for the Schengen Area must have such visa if they travel to Svalbard via mainland Norway, and this must be a double-entry visa if they also return from Svalbard via mainland Norway.
+==Visa policies of candidate and applicant states==
+{{see also|Potential enlargement of the European Union}}
+[[File:EU-candidate countries map.svg|350px|thumb|{{legend|#003399|EU member states}} {{legend|#2782bb|EU candidates: [[Accession of Albania to the European Union|Albania]], [[Accession of Bosnia and Herzegovina to the European Union|Bosnia and Herzegovina]], [[Accession of Georgia to the European Union|Georgia]], [[Accession of Moldova to the European Union|Moldova]], [[Accession of Montenegro to the European Union|Montenegro]], [[Accession of North Macedonia to the European Union|North Macedonia]], [[Accession of Serbia to the European Union|Serbia]], [[Accession of Turkey to the European Union|Turkey]] and [[Accession of Ukraine to the European Union|Ukraine]]}}{{legend|#77bbbc|Recognised by the EU as a potential candidate which has applied for membership: [[Kosovo–European Union relations|Kosovo]] (''[[International recognition of Kosovo|status disputed]]'').}}]]
+[[Potential enlargement of the European Union|Countries applying to join the European Union]] are obliged to adopt the EU's visa policy no later than three months before they formally join the Union. Schengen countries give visa-free access to nationals of all EU candidate and applicant states except [[Turkey]]. Candidate states [[Visa policy of Albania|Albania]], [[Visa policy of Bosnia and Herzegovina|Bosnia and Herzegovina]], [[Visa policy of Moldova|Moldova]], [[Visa policy of Montenegro|Montenegro]] and [[Visa policy of North Macedonia|North Macedonia]], and applicant state [[Visa policy of Kosovo|Kosovo]] maintain similar visa policies as the Schengen Area, with some notable exceptions regarding countries that were added to the Schengen Annex II more recently and additional nationalities not listed in Annex II. Candidate states [[Visa policy of Georgia|Georgia]], [[Visa policy of Serbia|Serbia]], [[Visa policy of Turkey|Turkey]] and [[Visa policy of Ukraine|Ukraine]] require visas from some nationalities that have always been in Annex II and also maintain visa exemptions for some additional nationalities not in Annex II. Turkey also requires electronic visas from nationals of EU member state [[Cyprus]].
+|-
+|
+*{{flag|Albania}}{{snd}} 90 days; must hold a multiple entry C visa or D visa used to enter the Schengen Area at least once.
+*{{flag|Andorra}}{{snd}} should hold a multiple entry visa, relaxed checks.
+*{{flag|Antigua and Barbuda}}{{snd}} 30 days; US$100 visa waiver fee applies.
+*{{flag|Belarus}}{{snd}} 5 days; for nationals of Gambia, Haiti, Honduras, India, Lebanon, Namibia, Samoa and Vietnam only.
+*{{flag|Bosnia and Herzegovina}}{{snd}} 30 days; must hold a multiple entry visa.
+*{{flag|Colombia}}{{snd}} 90 days; for nationals of Cambodia, China, India, Myanmar, Nicaragua, Taiwan, Thailand and Vietnam only. Schengen visa must be valid for 180 days at the time of entry to Colombia.
+*{{flag|Cyprus}}{{snd}} 90 days; must hold a double or multiple entry C visa valid for the period of stay. Not applicable to Azerbaijani and Turkish citizens.
+*{{flag|Dominican Republic}}{{snd}} 90 days.
+*{{flag|Dutch Caribbean}}{{snd}} Nationals of any country who are not otherwise visa exempted can enter the Caribbean parts of the Kingdom of the Netherlands for a maximum of 90 days provided holding a valid visa or residence permit for a Schengen country. 
+*{{flag|El Salvador}}{{snd}} 90 days; not applicable to all nationalities.
+*{{flag|Georgia}}{{snd}} 90 days within any 180-day period.
+*{{flag|Gibraltar}}{{snd}} 90 days within any 180-day period.
+*{{flag|Guatemala}}{{snd}} 90 days; not applicable to all nationalities.
+*{{flag|Honduras}}{{snd}} 90 days; not applicable to all nationalities.
+*{{flag|Jamaica}}{{snd}} 30 days; not applicable to all nationalities.
+*{{flag|Mexico}}{{snd}} 180 days.
+*{{flag|Moldova}}{{snd}} 90 days within any 180-day period; applicable to nationals of China, Kuwait, and Qatar only.
+*{{flag|Montenegro}}{{snd}} 30 days.
+*{{flag|Morocco}}{{snd}} certain nationalities can obtain an electronic Moroccan visa if holding a valid Schengen visa.
+*{{flag|Nicaragua}}{{snd}} 90 days; not applicable to all nationalities.
+*{{flag|North Macedonia}}{{snd}} 15 days; must hold a C visa valid for at least 5 days beyond the period of stay and must be valid for re-entry to any of the Schengen Area member states.
+*{{flag|Oman}}{{snd}} certain nationalities can obtain an electronic Omani visa if holding a valid Schengen visa.
+*{{flag|Philippines}}{{snd}} 7 days for nationals of China; 14 days for nationals of India.
+*{{flag|Qatar}}{{snd}} Non-visa-free nationals can obtain an electronic travel authorization for 30 days if holding a valid Schengen visa.
+*{{flag|São Tomé and Príncipe}}{{snd}} 15 days.
+*{{flag|Saudi Arabia}}{{snd}} Nationals of most countries can obtain a visa on arrival or electronic Saudi visa provided holding a valid Schengen visa or residence permit for a Schengen country.
+*{{flag|Serbia}}{{snd}} 90 days.
+*{{flag|Turkey}}{{snd}} certain nationalities can obtain an electronic Turkish visa if holding a valid Schengen visa.
+|}

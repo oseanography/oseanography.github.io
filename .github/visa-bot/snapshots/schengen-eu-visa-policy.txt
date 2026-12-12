@@ -1,0 +1,57 @@
+The European Union has a common visa policy for short stays in the Schengen Area. It sets out who needs a visa, who can travel visa‑free, how visas are issued, and how visas may be suspended or restricted.
+The main elements are:
+Visa Code
+Visa Digitalisation
+Visa requirement/Visa free regime
+Visa Facilitation agreements
+Visa reciprocity
+Legal documents related to Schengen visas.
+Visa Code
+The EU Visa Code is the main legal instrument establishing common procedures and conditions for issuing short-stay visas in the Schengen Area. It covers the main stages of the visa application process, including rules on:
+Submitting applications: where and how to apply, and which supporting documents are required.
+Examining applications and issuing or refusing visas: the criteria for decisions, visa validity, multiple-entry visas, fees, and the requirement to provide reasons when a visa is refused.
+Consular cooperation: how Member States’ consulates work together and with external service providers.
+Appeals and procedural safeguards: how applicants are informed of visa refusals and their right to appeal.
+Airport transit visas: rules for transiting through international airport transit areas.
+Operational instructions for applying the Code are set out in:
+Handbook for processing visa applications
+Handbook for managing visa processing
+The Visa Code also helps improve cooperation with non-EU countries on readmissions of irregular migrants through the 'visa leverage mechanism'. If a non-EU country does not cooperate sufficiently on readmissions, the EU may apply stricter visa rules and higher visa fees for nationals of that country.
+Visa digitalisation
+In addition to the Visa information system, the EU’s visa digitalisation aims to make the Schengen visa application process more accessible, efficient and secure by moving from paper-based procedures to digital solutions.
+Regulation 2023/2685 and Regulation 2023/2667 introduce two main changes:
+A standard EU online platform for visa applications: Applicants will be able to submit applications, upload supporting documents and pay fees online, regardless of which Schengen country they plan to visit.
+Digital visas: The physical visa sticker in a passport will be replaced by a secure digital visa, which is easier to verify visa and harder to forge or steal. Member States have up to 7 years to put these changes in place.
+Visa required/Visa free regime
+Regulation (EU) 2018/1806 sets out the list of non-EU countries whose nationals must have a visa when crossing the external borders and those who are exempt.
+Nationals of non-EU countries, entities or territorial authorities on Annex I of Regulation (EU) 2018/1806 currently need a Schengen visa for short stays, while nationals of countries on Annex II of the Regulation (EU) 2018/1806 benefit from visa-free travel.
+The EU’s visa-free travel regime allows nationals of certain non-EU countries to enter the Schengen Area for short stays without obtaining a visa in advance.
+27 of these countries have visa waiver agreements with the EU. In addition of being on the list of visa free countries, the EU’s visa-free agreements facilitate people-to-people contacts and strengthen diplomatic, economic and cultural relations between the EU and its partner countries. These agreements reduce administrative burdens, encourage tourism and business exchanges, and promote cooperation and mutual understanding. They also reflect a commitment to reciprocal mobility.
+Visa exemption process
+The process is governed by Regulation (EU) 2018/1806. The assessment is conducted on a country-by-country basis by the EU institutions.
+The decision to grant visa-free status considers several criteria, including irregular migration, public policy and security, economic benefits (particularly tourism and trade), the EU’s external relations with the country concerned, respect for human rights and fundamental freedoms, regional coherence and reciprocity.
+Individual Member States can grant exceptions or impose specific conditions on short stay visa requirements.for certain specific categories.
+Visa free suspension mechanism
+The Visa suspension mechanism is set out in Article 8 of Regulation 2018/1806. It allows the temporary suspension of visa-free travel to the Schengen area for non-EU nationals when visa-free travel is abused or works against EU interests.
+The mechanism may be triggered by a Member State notification or by the European Commission. Grounds include substantial increases in irregular migration, refused entries, unfounded asylum applications, lack of alignment with EU visa policy, investor citizenship schemes, or a deterioration in the EU's external relations with a Visa free non-EU country, including human rights violations.
+Suspension can initially last up to 12 months and may be extended for another 24 months. During this period, the EU engages with the non-EU country to address the issues and may apply the suspension in a targeted way, for example to government officials or diplomats.
+Currently, the visa waiver agreement with Vanuatu is suspended under this mechanism.
+Visa-free travel for Georgian holders of diplomatic, service, and official passports, has also been suspended from 6 March 2026 to 6 March 2027.
+Since 2017, the Commission has published annual reports on the use of the mechanism that are available on: Legal documents related to Schengen visas - Migration and Home Affairs
+Visa Facilitation agreements
+The EU has signed 13 Visa facilitation agreements with non-EU countries. These agreements make it easier for certain categories of non-EU citizens to obtain a Schengen visa, for example by lowering visa fees or simplifying procedures.
+Visa facilitation agreements are linked to readmission agreements, which establish procedures for returning irregular migrants to the EU or non-EU country they came from (EU, non-EU nationals or stateless persons).
+EU countries may also individually negotiate agreements on local border traffic with neighbouring non-EU countries. These agreements allow residents of specific border areas to cross the EU's external borders, under certain conditions, without a visa.
+Visa facilitation agreements can be suspended if a country no longer fulfils the conditions of the agreement. Suspensions can be triggered by an EU country or by the European Commission. Currently, 3 agreements are suspended, those with:
+Russia (full suspension of facilitation agreement)
+Belarus (partial suspension of facilitation agreement)
+Georgia (partial suspension of facilitation agreement).
+Visa reciprocity
+Visa reciprocity means that EU citizens can travel to a non-EU country without a visa when citizens of that country can also travel visa-free to the EU.
+The EU aims to ensure that non-EU countries whose nationals are exempt from the EU visa requirement also allow visa-free travel for EU citizens.
+In case of non-reciprocity, the process set out in Article 7 of Regulation (EU) 2018/1806 works as follows:
+Notification: The affected EU Member State informs the European Commission that its citizens need to obtain visas.
+Dialogue: The Commission contacts the non-EU country concerned and seeks to restore visa-free travel for EU citizens.
+Further action: If the issue remains unresolved, the EU may take further measures under its rules, potentially including the temporary suspension of visa-free access for nationals of that country.
+The aim is to encourage the country to remove the visa requirement while ensuring that the EU responds collectively rather than leaving each Member State to act alone.
+To date, the EU has achieved visa reciprocity with all visa-free non-EU countries, except the United States. Citizens of Bulgaria, Cyprus, and Romania still need a visa to visit the United States.

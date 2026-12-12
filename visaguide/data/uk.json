@@ -938,5 +938,7 @@
    "status": "visa",
    "transitVisa": true
   }
- ]
+ ],
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: everyone marked <strong>Visa required</strong> needs a visa to transit <em>landside</em> (passing through UK border control, e.g. to change airports or collect bags). <span class=\"badge transit\">Airside transit visa needed</span> means a Direct Airside Transit Visa is needed even to change planes without leaving the airport."
 }

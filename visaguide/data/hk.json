@@ -1,0 +1,968 @@
+{
+ "destination": "Hong Kong",
+ "lastChecked": "2026-12-12",
+ "summary": "Rules for visits to Hong Kong. Visitors also need enough money for their stay and an onward or return ticket (unless going on to mainland China or Macao). Working or studying needs a different visa.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: <span class=\"badge transit\">Airside transit visa needed</span> means you need a Hong Kong visa even to change planes without leaving the airport.",
+ "sources": [
+  {
+   "title": "Hong Kong Immigration Department: Visit Visa / Entry Permit Requirements, Part II (updated August 2026)",
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Hong Kong (mainland China, Macao and Taiwan residents)",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Hong_Kong"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "hkid": {
+   "label": "HKID",
+   "colour": "#0f766e",
+   "description": "Hong Kong residents enter with their Hong Kong ID card."
+  },
+  "free180": {
+   "label": "Visa-free 180 days",
+   "colour": "#0b5d2e",
+   "description": "No visa needed for visits of up to 180 days."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa needed for visits of up to 90 days."
+  },
+  "free30": {
+   "label": "Visa-free 30 days",
+   "colour": "#5a9e1f",
+   "description": "No visa needed for visits of up to 30 days."
+  },
+  "free14": {
+   "label": "Visa-free 14 days",
+   "colour": "#a08400",
+   "description": "No visa needed for visits of up to 14 days."
+  },
+  "free7": {
+   "label": "Visa-free 7 days",
+   "colour": "#c96a00",
+   "description": "No visa needed for visits of up to 7 days (nationals not listed elsewhere)."
+  },
+  "par": {
+   "label": "Pre-arrival registration",
+   "colour": "#2f6fd6",
+   "description": "No visa, but register online before you travel."
+  },
+  "idpermit": {
+   "label": "ID or travel permit",
+   "colour": "#b0337f",
+   "description": "Enter with a residents' ID card or a travel permit."
+  },
+  "special": {
+   "label": "Special permit",
+   "colour": "#7b4fb8",
+   "description": "Special documents or permits apply."
+  },
+  "notrecog": {
+   "label": "Document not recognised",
+   "colour": "#5d6575",
+   "description": "This passport is not accepted for entering Hong Kong."
+  },
+  "unknown": {
+   "label": "Unknown",
+   "colour": "#8a919c",
+   "description": "Status unknown. Check with the Hong Kong Immigration Department."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a Hong Kong visa before you travel."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Albania",
+   "status": "free14",
+   "note": "Biometric passports only. Non-biometric passports need a visa."
+  },
+  {
+   "passport": "Algeria",
+   "status": "free14"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free90"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free90"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free90"
+  },
+  {
+   "passport": "Armenia",
+   "status": "free30"
+  },
+  {
+   "passport": "Australia",
+   "status": "free90"
+  },
+  {
+   "passport": "Austria",
+   "status": "free90"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free90"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "free30"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Barbados",
+   "status": "free90"
+  },
+  {
+   "passport": "Belarus",
+   "status": "free30"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free90"
+  },
+  {
+   "passport": "Belize",
+   "status": "free90"
+  },
+  {
+   "passport": "Benin",
+   "status": "free14"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "free14"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free30"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free14"
+  },
+  {
+   "passport": "Botswana",
+   "status": "free90"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free90"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "notrecog",
+   "note": "BN(O) passports are not accepted for entering Hong Kong since 31 January 2021. A Hong Kong ID card with the right of abode (or right to land) is required instead."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free90",
+   "note": "Also British Overseas citizens, British subjects and British Protected Persons."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free90"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free90"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "free14"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Canada",
+   "status": "free90"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "free30"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Chad",
+   "status": "free14"
+  },
+  {
+   "passport": "Chile",
+   "status": "free90"
+  },
+  {
+   "passport": "China",
+   "status": "special",
+   "note": "Mainland residents need an Exit-entry Permit for Travelling to and from Hong Kong and Macao (Two-way Permit) with the right endorsement. People's Republic of China passport holders passing through Hong Kong to another country can stay 7 days.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free90"
+  },
+  {
+   "passport": "Comoros",
+   "status": "free14"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free30",
+   "note": "Provisional passports and 'Documento de Identidad y Viaje' need a visa."
+  },
+  {
+   "passport": "Croatia",
+   "status": "free90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free90"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free90"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Denmark",
+   "status": "free90"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "free14"
+  },
+  {
+   "passport": "Dominica",
+   "status": "free90"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "free30"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free90"
+  },
+  {
+   "passport": "Egypt",
+   "status": "free90"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free30"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "free14"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Estonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Fiji",
+   "status": "free90"
+  },
+  {
+   "passport": "Finland",
+   "status": "free90"
+  },
+  {
+   "passport": "France",
+   "status": "free90"
+  },
+  {
+   "passport": "Gabon",
+   "status": "free14"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Georgia",
+   "status": "free30",
+   "note": "Visa-free since 30 September 2024."
+  },
+  {
+   "passport": "Germany",
+   "status": "free90"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Greece",
+   "status": "free90"
+  },
+  {
+   "passport": "Grenada",
+   "status": "free90"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free30"
+  },
+  {
+   "passport": "Guinea",
+   "status": "free14"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guyana",
+   "status": "free90"
+  },
+  {
+   "passport": "Haiti",
+   "status": "free14"
+  },
+  {
+   "passport": "Honduras",
+   "status": "free30"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "hkid",
+   "note": "Hong Kong residents with right of abode (holders of HK permanent identity card) or right to land (HKID with 'R' mark) can return with only HKID."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free90"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free90"
+  },
+  {
+   "passport": "India",
+   "status": "par",
+   "note": "Visa-free for 14 days, but you must complete pre-arrival registration online before travelling."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free30"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ireland",
+   "status": "free90"
+  },
+  {
+   "passport": "Israel",
+   "status": "free90"
+  },
+  {
+   "passport": "Italy",
+   "status": "free90"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Jamaica",
+   "status": "free90"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "free30"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free14"
+  },
+  {
+   "passport": "Kenya",
+   "status": "free90"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "free90"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "unknown",
+   "note": "Status unknown. Travellers are advised to consult the Hong Kong Immigration Department."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "free30"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Laos",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Latvia",
+   "status": "free90"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "free14"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Libya",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free90"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free90"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free90"
+  },
+  {
+   "passport": "Macao",
+   "status": "idpermit",
+   "note": "Macao permanent residents can visit for up to 180 days with their Macao permanent ID card; non-permanent ID holders can visit up to 30 days with a Visit Permit to HKSAR. Macao SAR passport holders passing through to another country can stay 7 days."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "free14"
+  },
+  {
+   "passport": "Malawi",
+   "status": "free90"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free90"
+  },
+  {
+   "passport": "Maldives",
+   "status": "free90"
+  },
+  {
+   "passport": "Mali",
+   "status": "free14"
+  },
+  {
+   "passport": "Malta",
+   "status": "free90"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "free14"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "free14"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "free90"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free90"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "free14"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Monaco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free14"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "free14"
+  },
+  {
+   "passport": "Morocco",
+   "status": "free30"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "free14"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Namibia",
+   "status": "free90"
+  },
+  {
+   "passport": "Nauru (Naoero)",
+   "status": "free90"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free90"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "free30"
+  },
+  {
+   "passport": "Niger",
+   "status": "free14"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free14"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "unknown",
+   "note": "Status unknown. Travellers are advised to consult the Hong Kong Immigration Department."
+  },
+  {
+   "passport": "Norway",
+   "status": "free90"
+  },
+  {
+   "passport": "Oman",
+   "status": "free30"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 30 days."
+  },
+  {
+   "passport": "Palau",
+   "status": "free14"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "free30"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "free90"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free30"
+  },
+  {
+   "passport": "Peru",
+   "status": "free30",
+   "note": "Special passports need a visa."
+  },
+  {
+   "passport": "Philippines",
+   "status": "free14"
+  },
+  {
+   "passport": "Poland",
+   "status": "free90"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free90"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free30"
+  },
+  {
+   "passport": "Romania",
+   "status": "free90"
+  },
+  {
+   "passport": "Russia",
+   "status": "free14"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free90"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "free90"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "free90"
+  },
+  {
+   "passport": "Samoa",
+   "status": "free30"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "free14"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "free90"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free14",
+   "note": "Biometric passports only. Non-biometric passports need a visa."
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free90"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Singapore",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "free30"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "South Africa",
+   "status": "free30"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Spain",
+   "status": "free90"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Suriname",
+   "status": "free14"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free90"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free90"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Taiwan",
+   "status": "par",
+   "note": "Taiwan residents (holders of Taiwan passport) complete pre-arrival registration online (free). Each registration is valid for 2 months and 2 trips, up to 30 days per trip. Holders of a Mainland Travel Permit for Taiwan Residents can enter for up to 30 days without registering."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Tanzania",
+   "status": "free90"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free30"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "free7",
+   "note": "Not listed by the Immigration Department, so the 7-day rule for other nationals applies."
+  },
+  {
+   "passport": "Togo",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Tonga",
+   "status": "free90",
+   "note": "Tongan National and Protected Persons passports need a visa."
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free90"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "free30"
+  },
+  {
+   "passport": "Turkey",
+   "status": "free90"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "free90",
+   "note": "Holders with national status 'I-TUVALU' need a visa."
+  },
+  {
+   "passport": "Uganda",
+   "status": "free30"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free14"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free30"
+  },
+  {
+   "passport": "United Kingdom",
+   "status": "free180",
+   "note": "British citizens with a British passport."
+  },
+  {
+   "passport": "United States",
+   "status": "free90",
+   "note": "Diplomatic passport holders need a visa."
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free90",
+   "note": "Passports issued under Decree 289/90 need a visa."
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "free90"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free14",
+   "note": "Service passports need a visa."
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free90"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa",
+   "note": "Diplomatic and official passport holders can visit visa-free for up to 14 days."
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Zambia",
+   "status": "free90"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "free90"
+  }
+ ]
+}

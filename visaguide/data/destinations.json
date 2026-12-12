@@ -4,6 +4,11 @@
    "id": "uk",
    "name": "United Kingdom",
    "file": "data/uk.json"
+  },
+  {
+   "id": "hk",
+   "name": "Hong Kong",
+   "file": "data/hk.json"
   }
  ]
 }

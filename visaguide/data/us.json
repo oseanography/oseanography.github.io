@@ -1,0 +1,1098 @@
+{
+ "destination": "United States",
+ "lastChecked": "2026-12-12",
+ "summary": "Rules for short visits (tourism, business) to the United States. ESTA travellers can stay up to 90 days; people who have been to Cuba, Iran, Iraq, Libya, North Korea, Somalia, Sudan, Syria or Yemen since 2011 (Cuba since 2021) need a visa instead. Studying or working needs a different visa.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: the US has no airside transit. Anyone who needs a visa to visit also needs one (a C-1 transit visa or visitor visa) to change planes in the US. ESTA travellers can transit with their ESTA.",
+ "sources": [
+  {
+   "title": "US Department of State: Visa Waiver Program",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html"
+  },
+  {
+   "title": "Proclamation 10998 travel restrictions, effective 1 January 2026 (summary by NAFSA)",
+   "url": "https://www.nafsa.org/regulatory-information/proclamation-december-16-2025-travel-ban-effective-january-1-2026"
+  },
+  {
+   "title": "Visa bond countries (State Department list, as reported in news coverage, August 2026)",
+   "url": "https://www.hirecade.com/blog/us-makes-visa-bond-program-permanent-for-people-from-dozens-of-countries-full-list-and-what-travelers-need-to-know"
+  },
+  {
+   "title": "Wikipedia: Visa policy of the United States",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_the_United_States"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "US citizens",
+   "colour": "#0f766e",
+   "description": "US citizens enter with their US passport."
+  },
+  "cofa": {
+   "label": "Free association",
+   "colour": "#0b5d2e",
+   "description": "Compact of Free Association: no visa needed to live and work."
+  },
+  "free": {
+   "label": "No visa or ESTA",
+   "colour": "#1a8a45",
+   "description": "No visa or ESTA needed for most visits."
+  },
+  "esta": {
+   "label": "ESTA needed",
+   "colour": "#2f6fd6",
+   "description": "Visa Waiver Program: apply online for an ESTA before you travel. Stays of up to 90 days."
+  },
+  "special": {
+   "label": "Special rules",
+   "colour": "#7b4fb8",
+   "description": "Rules depend on the territory that issued the passport."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visitor (B-1/B-2) visa before you travel."
+  },
+  "banpartial": {
+   "label": "Visitor visas suspended",
+   "colour": "#8b1e1e",
+   "description": "Under the 2026 travel restrictions, new visitor, student and exchange visas are suspended (with some exceptions)."
+  },
+  "banfull": {
+   "label": "All visas suspended",
+   "colour": "#3d0b0b",
+   "description": "Under the 2026 travel restrictions, new visas of all kinds are suspended (with some exceptions)."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Albania",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Andorra",
+   "status": "esta"
+  },
+  {
+   "passport": "Angola",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Argentina",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Australia",
+   "status": "esta"
+  },
+  {
+   "passport": "Austria",
+   "status": "esta"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bahamas",
+   "status": "visa",
+   "note": "Visa required, except travellers cleared at a US preclearance facility in the Bahamas with a police certificate (ages 14+).",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Barbados",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Belgium",
+   "status": "esta"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Benin",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Brazil",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "visa",
+   "note": "BN(O) passports are not eligible for ESTA.",
+   "transitVisa": true
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "special",
+   "note": "Bermuda passport holders: visa-free up to 180 days. Cayman Islands and Turks and Caicos: visa-free with a police certificate when flying direct (Cayman also needs a Cayman visa waiver). British Virgin Islands: visa-free to the US Virgin Islands only. Others need a visa."
+  },
+  {
+   "passport": "Brunei",
+   "status": "esta"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Burundi",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Canada",
+   "status": "free",
+   "note": "Canadian citizens do not need a visa or ESTA for most visits."
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Chad",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Chile",
+   "status": "esta"
+  },
+  {
+   "passport": "China",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Colombia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Congo",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Croatia",
+   "status": "esta"
+  },
+  {
+   "passport": "Cuba",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Cyprus",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Czechia",
+   "status": "esta"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Denmark",
+   "status": "esta"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Dominica",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Eritrea",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Estonia",
+   "status": "esta"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Finland",
+   "status": "esta"
+  },
+  {
+   "passport": "France",
+   "status": "esta"
+  },
+  {
+   "passport": "Gabon",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Gambia",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Germany",
+   "status": "esta"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Greece",
+   "status": "esta"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guatemala",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Haiti",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Hungary",
+   "status": "esta"
+  },
+  {
+   "passport": "Iceland",
+   "status": "esta"
+  },
+  {
+   "passport": "India",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Iran",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ireland",
+   "status": "esta"
+  },
+  {
+   "passport": "Israel",
+   "status": "esta",
+   "note": "Biometric passports with full validity only."
+  },
+  {
+   "passport": "Italy",
+   "status": "esta"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Japan",
+   "status": "esta"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kuwait",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Laos",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Latvia",
+   "status": "esta"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Libya",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "esta"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "esta"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "esta"
+  },
+  {
+   "passport": "Macao",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Malawi",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Malaysia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Mali",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Malta",
+   "status": "esta"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "cofa",
+   "note": "Compact of Free Association: live and work in the US without a visa."
+  },
+  {
+   "passport": "Mauritania",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Mexico",
+   "status": "visa",
+   "note": "Visa required, but a Border Crossing Card works as a visa for visits near the border.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Micronesia",
+   "status": "cofa",
+   "note": "Compact of Free Association: live and work in the US without a visa."
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Monaco",
+   "status": "esta"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Myanmar",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Nauru (Naoero)",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Netherlands",
+   "status": "esta"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "esta"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Niger",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Nigeria",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Norway",
+   "status": "esta"
+  },
+  {
+   "passport": "Oman",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Palau",
+   "status": "cofa",
+   "note": "Compact of Free Association: live and work in the US without a visa."
+  },
+  {
+   "passport": "Palestine",
+   "status": "banfull",
+   "note": "Travel documents issued or endorsed by the Palestinian Authority are fully suspended.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Panama",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Paraguay",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Peru",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Poland",
+   "status": "esta"
+  },
+  {
+   "passport": "Portugal",
+   "status": "esta"
+  },
+  {
+   "passport": "Qatar",
+   "status": "esta"
+  },
+  {
+   "passport": "Romania",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Russia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "San Marino",
+   "status": "esta"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Senegal",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Serbia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Seychelles",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Singapore",
+   "status": "esta"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "esta"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "esta"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Somalia",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "South Korea",
+   "status": "esta"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Spain",
+   "status": "esta"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Sudan",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Sweden",
+   "status": "esta"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "esta"
+  },
+  {
+   "passport": "Syria",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Taiwan",
+   "status": "esta",
+   "note": "Passport must show the holder's personal ID number."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Tanzania",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Thailand",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Togo",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Tonga",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Turkey",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa",
+   "note": "Visitor and student visas are no longer suspended; immigrant visas still are. May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ukraine",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "United Kingdom",
+   "status": "esta",
+   "note": "British citizens with the unrestricted right of abode in the UK, Channel Islands or Isle of Man."
+  },
+  {
+   "passport": "United States",
+   "status": "home",
+   "note": "US citizens enter with a US passport."
+  },
+  {
+   "passport": "Uruguay",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Vatican City",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Venezuela",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Yemen",
+   "status": "banfull",
+   "transitVisa": true
+  },
+  {
+   "passport": "Zambia",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "banpartial",
+   "note": "May have to pay a visa bond of up to $20,000 when getting a visitor visa.",
+   "transitVisa": true
+  }
+ ]
+}

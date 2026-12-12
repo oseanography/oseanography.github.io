@@ -9,6 +9,11 @@
    "id": "hk",
    "name": "Hong Kong",
    "file": "data/hk.json"
+  },
+  {
+   "id": "us",
+   "name": "United States",
+   "file": "data/us.json"
   }
  ]
 }

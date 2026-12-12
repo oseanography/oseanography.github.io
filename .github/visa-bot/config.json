@@ -338,6 +338,46 @@
      "compat": {}
     }
    ]
+  },
+  "us": {
+   "manual": [
+    "United States",
+    "Canada",
+    "Mexico",
+    "Bahamas",
+    "British Overseas Territories citizen",
+    "British National (Overseas)",
+    "Palau",
+    "Marshall Islands",
+    "Micronesia",
+    "Palestine",
+    "Turkmenistan",
+    "Taiwan",
+    "Israel",
+    "United Kingdom"
+   ],
+   "sources": [
+    {
+     "id": "us-vwp",
+     "kind": "text",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html"
+    },
+    {
+     "id": "us-wikipedia-vwp-bans-bonds",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_the_United_States&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_the_United_States",
+     "keywords": [
+      "visa waiver program",
+      "esta",
+      "proclamation",
+      "suspend",
+      "bond",
+      "compact of free association",
+      "border crossing card"
+     ]
+    }
+   ]
   }
  }
 }

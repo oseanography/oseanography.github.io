@@ -99,6 +99,11 @@
    "id": "br",
    "name": "Brazil",
    "file": "data/brazil.json"
+  },
+  {
+   "id": "vn",
+   "name": "Vietnam",
+   "file": "data/vietnam.json"
   }
  ]
 }

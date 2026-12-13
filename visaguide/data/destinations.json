@@ -84,6 +84,11 @@
    "id": "my",
    "name": "Malaysia",
    "file": "data/malaysia.json"
+  },
+  {
+   "id": "sg",
+   "name": "Singapore",
+   "file": "data/singapore.json"
   }
  ]
 }

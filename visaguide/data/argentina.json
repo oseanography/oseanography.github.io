@@ -1,0 +1,885 @@
+{
+ "destination": "Argentina",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Argentina. Visa-free visitors can normally stay up to 90 days for tourism, extendable once at an office of the Dirección Nacional de Migraciones. Travellers who need a visa but hold a valid US visa or ESTA can apply online for an Electronic Travel Authorization (AVE) instead. Citizens of Mercosur and associated countries can enter with a national ID card.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: changing planes in Argentina without leaving the international transit area does not normally need a visa.",
+ "sources": [
+  {
+   "title": "Argentina.travel: who needs a tourist visa (official tourism board, lists from Migraciones)",
+   "url": "https://www.argentina.travel/novedades/argentina-visa-who-needs-to-apply-for-tourism-travel-what-are-the-requirements-and-how-to-apply"
+  },
+  {
+   "title": "Argentina.gob.ar: tourist visa",
+   "url": "https://www.argentina.gob.ar/node/37050"
+  },
+  {
+   "title": "Consulate General of Argentina in New York: visas (US green card rule from 15 Jan 2026)",
+   "url": "https://cnyor.cancilleria.gob.ar/en/visas-2"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Argentina",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Argentina"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Argentine citizens",
+   "colour": "#0f766e",
+   "description": "Argentine citizens enter freely."
+  },
+  "free": {
+   "label": "Visa-free",
+   "colour": "#1a8a45",
+   "description": "No visa for tourist stays, normally up to 90 days."
+  },
+  "uscond": {
+   "label": "Visa, or US visa holders",
+   "colour": "#c98a12",
+   "description": "Visa required, unless you hold a valid US visa or green card."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa at an Argentine consulate before travelling, or an AVE if you hold a valid US visa (see the summary)."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "visa"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "visa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "home",
+   "note": "Argentine citizens enter freely with a passport or national ID card."
+  },
+  {
+   "passport": "Armenia",
+   "status": "free"
+  },
+  {
+   "passport": "Australia",
+   "status": "free"
+  },
+  {
+   "passport": "Austria",
+   "status": "free"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "free"
+  },
+  {
+   "passport": "Belarus",
+   "status": "free"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free",
+   "note": "Visa-free; a national ID card is accepted when arriving from a Mercosur country."
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free",
+   "note": "Visa-free; a national ID card is accepted when arriving from a Mercosur country."
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free",
+   "note": "Visa-free. Wikipedia's Argentina page gives 90 days for BN(O) passports; the BN(O) page gives 30 days."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free",
+   "note": "Visa-free (British passports other than British subject and British protected person passports)."
+  },
+  {
+   "passport": "Brunei",
+   "status": "visa"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free",
+   "note": "Visa-free; a national ID card is accepted when arriving from a Mercosur country."
+  },
+  {
+   "passport": "China",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a valid US visa (such as B1/B2) or a US green card, which lets you enter for up to 90 days without an Argentine visa.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free",
+   "note": "Visa-free; a national ID card is accepted when arriving from a Mercosur country."
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "free"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a valid US visa (such as B1/B2) or a US green card, which lets you enter for up to 90 days without an Argentine visa."
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free",
+   "note": "Visa-free; a national ID card is accepted when arriving from a Mercosur country."
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "free"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "free"
+  },
+  {
+   "passport": "Finland",
+   "status": "free"
+  },
+  {
+   "passport": "France",
+   "status": "free"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free"
+  },
+  {
+   "passport": "Germany",
+   "status": "free"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "free"
+  },
+  {
+   "passport": "Grenada",
+   "status": "free"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "free"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "free"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free",
+   "note": "Visa-free (HKSAR passports)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free"
+  },
+  {
+   "passport": "India",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a valid US visa (such as B1/B2) or a US green card, which lets you enter for up to 90 days without an Argentine visa."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free"
+  },
+  {
+   "passport": "Israel",
+   "status": "free"
+  },
+  {
+   "passport": "Italy",
+   "status": "free"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "free"
+  },
+  {
+   "passport": "Japan",
+   "status": "free"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "visa"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free"
+  },
+  {
+   "passport": "Macao",
+   "status": "free",
+   "note": "Visa-free (Macao SAR passports). Wikipedia gives 30 days."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "free"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "free"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "free"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "free"
+  },
+  {
+   "passport": "Oman",
+   "status": "visa"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "free"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free",
+   "note": "Visa-free; a national ID card is accepted when arriving from a Mercosur country."
+  },
+  {
+   "passport": "Peru",
+   "status": "free",
+   "note": "Visa-free; a national ID card is accepted when arriving from a Mercosur country."
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa"
+  },
+  {
+   "passport": "Poland",
+   "status": "free"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free"
+  },
+  {
+   "passport": "Romania",
+   "status": "free"
+  },
+  {
+   "passport": "Russia",
+   "status": "free"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "free"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "free"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "free",
+   "note": "Appears on both the visa-free and visa-required lists published by Argentina; check with a consulate before travelling."
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "visa"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "free"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "free"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "visa",
+   "note": "Visa required (listed by Argentina as \"Territorio Chino de Taiwán\")."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "free"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free"
+  },
+  {
+   "passport": "United States",
+   "status": "free"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free",
+   "note": "Visa-free as a Mercosur member; a national ID card is accepted."
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free",
+   "note": "Visa-free for up to 90 days since 20 September 2024."
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

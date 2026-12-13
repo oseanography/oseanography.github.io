@@ -129,6 +129,11 @@
    "id": "sa",
    "name": "Saudi Arabia",
    "file": "data/saudiarabia.json"
+  },
+  {
+   "id": "ar",
+   "name": "Argentina",
+   "file": "data/argentina.json"
   }
  ]
 }

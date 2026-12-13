@@ -1,0 +1,876 @@
+{
+ "destination": "Oman",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Oman. Visa-free visits last up to 14 days and cannot be extended or turned into a residence visa. Visitors need a passport valid for at least 6 months, a return ticket, a hotel booking, health insurance and enough money for the stay. A spouse and children travelling with an eligible visitor are covered too, whatever their nationality. For longer stays, or if you are not eligible, apply online for an eVisa (evisa.rop.gov.om). A free 14-day tourist visa was added in August 2026 (Royal Oman Police Decision 109/2026); its list of eligible nationalities has not been published yet.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: changing planes in Oman without leaving the international transit area does not normally need a visa.",
+ "sources": [
+  {
+   "title": "Oman Ministry of Foreign Affairs: entry visa exemption lists",
+   "url": "https://www.fm.gov.om/?p=948"
+  },
+  {
+   "title": "Royal Oman Police eVisa portal",
+   "url": "https://evisa.rop.gov.om/"
+  },
+  {
+   "title": "Gulf News: free two-week tourist visa (Decision 109/2026, Aug 2026)",
+   "url": "https://gulfnews.com/world/gulf/oman/oman-launches-free-two-week-tourist-visa-under-new-entry-rules-1.500628222"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Oman",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Oman"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Omani citizens",
+   "colour": "#0f766e",
+   "description": "Omani citizens enter freely."
+  },
+  "gcc": {
+   "label": "GCC citizens",
+   "colour": "#2f5fb3",
+   "description": "Citizens of other Gulf Cooperation Council countries need no visa."
+  },
+  "free14": {
+   "label": "Visa-free 14 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 14 days."
+  },
+  "cond14": {
+   "label": "Visa-free 14 days if eligible",
+   "colour": "#c98a12",
+   "description": "No visa for up to 14 days if you hold a valid visa or residence permit from the US, Canada, Australia, the UK, a Schengen country or Japan, or GCC residence in an eligible profession. Otherwise apply for an eVisa."
+  },
+  "visa": {
+   "label": "eVisa or visa required",
+   "colour": "#c4352b",
+   "description": "Apply online for an eVisa, or for a visa, before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "cond14"
+  },
+  {
+   "passport": "Algeria",
+   "status": "cond14"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free14"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "visa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free14"
+  },
+  {
+   "passport": "Armenia",
+   "status": "cond14"
+  },
+  {
+   "passport": "Australia",
+   "status": "free14"
+  },
+  {
+   "passport": "Austria",
+   "status": "free14"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "cond14"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "gcc"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "visa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "cond14"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free14"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "cond14"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free14"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "cond14"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free14"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free14"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free14",
+   "note": "Visa-free for up to 14 days (Wikipedia). For longer stays, get a 30-day eVisa."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "visa",
+   "note": "Not on Oman's visa-free list, which names the United Kingdom only. Apply for an eVisa before travelling."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free14"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free14"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free14"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free14"
+  },
+  {
+   "passport": "China",
+   "status": "free14",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free14"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "cond14"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free14"
+  },
+  {
+   "passport": "Cuba",
+   "status": "cond14"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free14"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free14"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free14"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free14"
+  },
+  {
+   "passport": "Egypt",
+   "status": "cond14"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "cond14"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "free14"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa"
+  },
+  {
+   "passport": "Finland",
+   "status": "free14"
+  },
+  {
+   "passport": "France",
+   "status": "free14"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free14"
+  },
+  {
+   "passport": "Germany",
+   "status": "free14"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "free14"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "cond14"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "cond14"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free14",
+   "note": "Visa-free for up to 14 days (Oman's list covers China including Hong Kong and Macao)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free14"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free14"
+  },
+  {
+   "passport": "India",
+   "status": "cond14"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free14"
+  },
+  {
+   "passport": "Iran",
+   "status": "free14"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free14"
+  },
+  {
+   "passport": "Israel",
+   "status": "visa"
+  },
+  {
+   "passport": "Italy",
+   "status": "free14"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free14"
+  },
+  {
+   "passport": "Jordan",
+   "status": "cond14"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "cond14"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "gcc"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "cond14"
+  },
+  {
+   "passport": "Laos",
+   "status": "cond14"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free14"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "free14"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free14"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free14"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free14"
+  },
+  {
+   "passport": "Macao",
+   "status": "free14",
+   "note": "Visa-free for up to 14 days (Oman's list covers China including Hong Kong and Macao)."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free14"
+  },
+  {
+   "passport": "Maldives",
+   "status": "cond14"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "free14"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "cond14"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "cond14"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free14"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free14"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "cond14"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free14"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free14"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "cond14"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free14"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "free14"
+  },
+  {
+   "passport": "Oman",
+   "status": "home",
+   "note": "Omani citizens enter freely."
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "cond14"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free14"
+  },
+  {
+   "passport": "Peru",
+   "status": "cond14"
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa"
+  },
+  {
+   "passport": "Poland",
+   "status": "free14"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free14"
+  },
+  {
+   "passport": "Qatar",
+   "status": "gcc"
+  },
+  {
+   "passport": "Romania",
+   "status": "free14"
+  },
+  {
+   "passport": "Russia",
+   "status": "free14"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free14"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "gcc"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free14"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free14"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free14"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free14"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free14"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "free14"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free14"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free14"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "free14"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free14"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free14"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "cond14"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free14"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "cond14"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "free14"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "cond14"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free14"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "gcc"
+  },
+  {
+   "passport": "United States",
+   "status": "free14"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free14"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "cond14"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free14"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free14"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "cond14"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

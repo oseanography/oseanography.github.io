@@ -1,0 +1,894 @@
+{
+ "destination": "Egypt",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Egypt. Your passport must be valid for at least 6 months from arrival. The e-Visa (visa2egypt.gov.eg) and visa on arrival allow up to 30 days for tourism; a digital visa on arrival with a QR code is being introduced at Cairo airport. Many travellers who otherwise need a visa can get a 30-day visa on arrival if they hold a valid, used visa or residence permit from the US, UK, Canada, Australia, Japan, New Zealand or a Schengen country, or a GCC residence permit (not available to citizens of Afghanistan, Ethiopia, Iran, Israel, Mali, Niger, Palestine, Sudan or Syria). Citizens of the EU, UK and US staying only at Sharm El Sheikh, Dahab, Nuweiba or Taba can get a free entry stamp for up to 15 days instead of a visa.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: changing planes in Egypt within 48 hours without leaving the airport does not normally need a visa. Afghan, Lebanese, Palestinian and Filipino travellers must stay airside and take the same or the first connecting flight. Iranian citizens need a transit visa.",
+ "sources": [
+  {
+   "title": "Egypt e-Visa portal (visa2egypt.gov.eg)",
+   "url": "https://www.visa2egypt.gov.eg/"
+  },
+  {
+   "title": "Ahram Online: 118 nationalities qualify for visas on arrival (21 July 2026)",
+   "url": "https://english.ahram.org.eg/News/573203.aspx"
+  },
+  {
+   "title": "Pakistan Observer: Egypt e-Visa list of 78 countries (May 2025)",
+   "url": "https://pakobserver.net/egypt-set-to-launch-on-arrival-e-visa-heres-list-of-eligible-countries/"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Egypt"
+  },
+  {
+   "title": "Macao Government Information Bureau: visa-free entry to Egypt for Macao SAR passports",
+   "url": "https://www.gcs.gov.mo/detail/en/N00KORG4oV"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Egyptian citizens",
+   "colour": "#0f766e",
+   "description": "Egyptian citizens enter freely."
+  },
+  "free90": {
+   "label": "Visa-free 3 months",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 3 months."
+  },
+  "free14": {
+   "label": "Visa-free 14 days",
+   "colour": "#7a9a1f",
+   "description": "No visa for up to 14 days."
+  },
+  "evisa": {
+   "label": "e-Visa or visa on arrival",
+   "colour": "#2f5fb3",
+   "description": "Get an e-Visa online before travelling, or a visa on arrival, for up to 30 days."
+  },
+  "security": {
+   "label": "Visa with security clearance",
+   "colour": "#7c2d12",
+   "description": "Apply for a visa at an Egyptian consulate. A security clearance is needed first, which can take weeks or months."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa at an Egyptian consulate before travelling, unless you qualify for visa on arrival with another country's visa (see the summary)."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "security"
+  },
+  {
+   "passport": "Albania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "visa"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "visa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "evisa"
+  },
+  {
+   "passport": "Armenia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Australia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Austria",
+   "status": "evisa"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "free90"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "visa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "evisa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "evisa"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "evisa"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "evisa"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "evisa"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "evisa",
+   "note": "e-Visa or visa on arrival for up to 30 days."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "visa",
+   "note": "Not on the e-Visa list, which covers British citizens only. Apply for a visa at an Egyptian consulate."
+  },
+  {
+   "passport": "Brunei",
+   "status": "visa"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "evisa"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "evisa"
+  },
+  {
+   "passport": "China",
+   "status": "evisa",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "visa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "evisa"
+  },
+  {
+   "passport": "Czechia",
+   "status": "evisa"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "evisa"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "evisa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "home",
+   "note": "Egyptian citizens enter freely."
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "security"
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa"
+  },
+  {
+   "passport": "Finland",
+   "status": "evisa"
+  },
+  {
+   "passport": "France",
+   "status": "evisa"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Germany",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "evisa"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free90",
+   "note": "Visa-free for up to 3 months (HKSAR passports)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "evisa"
+  },
+  {
+   "passport": "Iceland",
+   "status": "evisa"
+  },
+  {
+   "passport": "India",
+   "status": "evisa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Iran",
+   "status": "security",
+   "note": "Iranian citizens also need a transit visa to change planes in Egypt.",
+   "transitVisa": true
+  },
+  {
+   "passport": "Iraq",
+   "status": "evisa",
+   "note": "e-Visa for tourists aged 16 to 60. Others need a visa from a consulate."
+  },
+  {
+   "passport": "Ireland",
+   "status": "evisa"
+  },
+  {
+   "passport": "Israel",
+   "status": "security",
+   "note": "Visa needed for mainland Egypt. A free entry stamp for up to 14 days is available for Sinai resorts when entering via Taba."
+  },
+  {
+   "passport": "Italy",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "free90"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa",
+   "note": "Visa required, except visa-free arrivals at some airports on charter flights (Borg El Arab, Hurghada, Sharm El Sheikh)."
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "visa"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "evisa"
+  },
+  {
+   "passport": "Macao",
+   "status": "free90",
+   "note": "Visa-free (Macao SAR passports). Wikipedia gives 3 months, and a Macao government notice gives 30 days per visit."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free14"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa"
+  },
+  {
+   "passport": "Mali",
+   "status": "security"
+  },
+  {
+   "passport": "Malta",
+   "status": "evisa"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "evisa"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "evisa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "evisa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "evisa"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "evisa"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa"
+  },
+  {
+   "passport": "Niger",
+   "status": "security"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "evisa"
+  },
+  {
+   "passport": "Oman",
+   "status": "free90"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "security"
+  },
+  {
+   "passport": "Panama",
+   "status": "visa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "evisa"
+  },
+  {
+   "passport": "Peru",
+   "status": "evisa"
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa"
+  },
+  {
+   "passport": "Poland",
+   "status": "evisa"
+  },
+  {
+   "passport": "Portugal",
+   "status": "evisa"
+  },
+  {
+   "passport": "Qatar",
+   "status": "evisa",
+   "note": "On the e-Visa list. Qatari citizens have needed prior approval from Egypt's Ministry of Interior, so check before travelling."
+  },
+  {
+   "passport": "Romania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Russia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "free90"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "visa"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "evisa"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "evisa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "evisa"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "security",
+   "note": "Visas issued from 24 September 2024 need security clearance before arrival."
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "evisa"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "evisa"
+  },
+  {
+   "passport": "Syria",
+   "status": "security"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "evisa",
+   "note": "e-Visa or visa on arrival for up to 30 days."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "visa"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "evisa"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free90"
+  },
+  {
+   "passport": "United States",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "evisa"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "evisa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "security",
+   "note": "Travellers over 16 need security clearance before arrival, except some holders of US, Schengen or GCC visas."
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

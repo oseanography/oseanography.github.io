@@ -1,7 +1,7 @@
 {
  "destination": "India",
  "lastChecked": "2026-12-13",
- "summary": "Rules for short visits to India (tourism, business, medical, conferences). Most visitors apply online for an e-Visa (e-Tourist, e-Business and others) at least 4 days before arrival and enter at a designated airport or seaport; e-Tourist visas come as 30 days, 1 year or 5 years. Others need a regular visa from an Indian mission. Protected or restricted areas (e.g. parts of the north-east, Ladakh, Andaman and Nicobar Islands) may need extra permits. The e-Visa is not available to people of Pakistani origin.",
+ "summary": "Rules for short visits to India (tourism, business, medical, conferences). Most visitors apply online for an e-Visa (e-Tourist, e-Business and others) at least 4 days before arrival and enter at a designated airport or seaport; e-Tourist visas come as 30 days, 1 year or 5 years. Others need a regular visa from an Indian mission. Protected or restricted areas (e.g. parts of the north-east, Ladakh, Andaman and Nicobar Islands) may need extra permits. The e-Visa is not available to people of Pakistani origin. Overseas Citizen of India (OCI) cardholders do not need a visa: travel with your foreign passport and OCI card (a lifelong multiple-entry visa).",
  "transitLabel": "Airside transit visa needed",
  "transitNote": "Transit: changing planes in India without leaving the international transit area normally does not need a visa.",
  "sources": [
@@ -12,6 +12,10 @@
   {
    "title": "Bureau of Immigration, India: Visa information",
    "url": "https://boi.gov.in/"
+  },
+  {
+   "title": "Government of India: OCI card services (Overseas Citizenship of India)",
+   "url": "https://ociservices.gov.in/"
   },
   {
    "title": "Wikipedia: Visa policy of India",

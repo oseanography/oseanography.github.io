@@ -134,6 +134,11 @@
    "id": "ar",
    "name": "Argentina",
    "file": "data/argentina.json"
+  },
+  {
+   "id": "cl",
+   "name": "Chile",
+   "file": "data/chile.json"
   }
  ]
 }

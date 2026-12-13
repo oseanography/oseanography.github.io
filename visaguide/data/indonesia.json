@@ -39,7 +39,7 @@
   "free30": {
    "label": "Visa-free 30 days",
    "colour": "#1a8a45",
-   "description": "No visa for up to 30 days."
+   "description": "No visa for up to 30 days (not extendable); an e-VOA allows one extension."
   },
   "voa": {
    "label": "Visa on arrival / e-VOA",
@@ -115,7 +115,8 @@
   },
   {
    "passport": "Belarus",
-   "status": "voa"
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Belgium",
@@ -147,7 +148,8 @@
   },
   {
    "passport": "Brazil",
-   "status": "voa"
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "British citizens / United Kingdom",
@@ -166,7 +168,7 @@
   {
    "passport": "Brunei",
    "status": "free30",
-   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Bulgaria",
@@ -183,7 +185,7 @@
   {
    "passport": "Cambodia",
    "status": "free30",
-   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Cameroon",
@@ -217,7 +219,8 @@
   },
   {
    "passport": "Colombia",
-   "status": "voa"
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Comoros",
@@ -365,8 +368,8 @@
   },
   {
    "passport": "Hong Kong",
-   "status": "voa",
-   "note": "e-VOA or visa on arrival, 30 days (HKSAR passports)."
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable (HKSAR passports). Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Hungary",
@@ -424,7 +427,8 @@
   },
   {
    "passport": "Kazakhstan",
-   "status": "voa"
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Kenya",
@@ -449,7 +453,7 @@
   {
    "passport": "Laos",
    "status": "free30",
-   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Latvia",
@@ -485,8 +489,8 @@
   },
   {
    "passport": "Macao",
-   "status": "voa",
-   "note": "e-VOA or visa on arrival, 30 days (Macao SAR passports)."
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable (Macao SAR passports). Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Madagascar",
@@ -499,7 +503,7 @@
   {
    "passport": "Malaysia",
    "status": "free30",
-   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Maldives",
@@ -560,7 +564,7 @@
   {
    "passport": "Myanmar",
    "status": "free30",
-   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Namibia",
@@ -640,12 +644,13 @@
   },
   {
    "passport": "Peru",
-   "status": "voa"
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Philippines",
    "status": "free30",
-   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Poland",
@@ -718,7 +723,7 @@
   {
    "passport": "Singapore",
    "status": "free30",
-   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Slovakia",
@@ -763,7 +768,8 @@
   },
   {
    "passport": "Suriname",
-   "status": "voa"
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Sweden",
@@ -793,11 +799,12 @@
   {
    "passport": "Thailand",
    "status": "free30",
-   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Timor-Leste",
-   "status": "voa"
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Togo",
@@ -817,7 +824,8 @@
   },
   {
    "passport": "Turkey",
-   "status": "voa"
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Turkmenistan",
@@ -866,7 +874,7 @@
   {
    "passport": "Vietnam",
    "status": "free30",
-   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Yemen",

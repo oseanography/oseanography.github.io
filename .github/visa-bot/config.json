@@ -536,6 +536,12 @@
      "soft": true
     },
     {
+     "id": "jp-embassy-uk",
+     "kind": "text",
+     "url": "https://www.uk.emb-japan.go.jp/itpr_en/index_000025.html",
+     "soft": true
+    },
+    {
      "id": "jp-wikipedia-changes",
      "kind": "wiki-keywords",
      "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Japan&action=raw",

@@ -10,6 +10,10 @@
    "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
   },
   {
+   "title": "Embassy of Japan in the UK: Visa general information (British Overseas Territories citizens need a visa)",
+   "url": "https://www.uk.emb-japan.go.jp/itpr_en/index_000025.html"
+  },
+  {
    "title": "Immigration Services Agency of Japan: 2026 amendment of the Immigration Control Act (JESTA)",
    "url": "https://www.moj.go.jp/isa/01_00643.html"
   },
@@ -170,8 +174,8 @@
   },
   {
    "passport": "British Overseas Territories citizen",
-   "status": "unknown",
-   "note": "Status unknown. Travellers are advised to consult an Embassy or Consulate of Japan."
+   "status": "visa",
+   "note": "The visa exemption for British citizens does not cover British Overseas Territories citizens; a visa is needed before travel (Embassy of Japan in the UK)."
   },
   {
    "passport": "Brunei",

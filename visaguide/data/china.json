@@ -1,7 +1,7 @@
 {
  "destination": "China (mainland)",
  "lastChecked": "2026-12-13",
- "summary": "Rules for short visits to mainland China (tourism, business, visiting family and friends, exchanges, transit). Hong Kong and Macao have their own rules. Visa-free stays count from 00:00 the day after arrival. Transit: most passport holders can stay up to 24 hours without a visa if they stay at the airport and fly on within 24 hours; 55 nationalities can stay up to 240 hours (10 days) visa-free in transit to a third country through designated ports. Hainan Island: 59 nationalities can visit Hainan for up to 30 days visa-free.",
+ "summary": "Rules for short visits to mainland China (tourism, business, visiting family and friends, exchanges, transit). Hong Kong and Macao have their own rules. Visa-free stays count from 00:00 the day after arrival. Transit: most passport holders can stay up to 24 hours without a visa if they stay at the airport and fly on within 24 hours; 55 nationalities can stay up to 240 hours (10 days) visa-free in transit to a third country through designated ports of entry. Hainan Island: 59 nationalities can visit Hainan for up to 30 days visa-free.",
  "transitLabel": "Airside transit visa needed",
  "transitNote": "24-hour transit: most passport holders can change planes in mainland China within 24 hours without a visa, with a confirmed onward ticket. 240-hour transit visa-free (55 countries) covers stays of up to 10 days on the way to a third country or region.",
  "sources": [
@@ -296,7 +296,7 @@
   {
    "passport": "Czechia",
    "status": "transit240",
-   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports."
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
   },
   {
    "passport": "DR Congo",
@@ -447,7 +447,7 @@
   {
    "passport": "Indonesia",
    "status": "transit240",
-   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports."
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
   },
   {
    "passport": "Iran",
@@ -548,7 +548,7 @@
   {
    "passport": "Lithuania",
    "status": "transit240",
-   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports."
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
   },
   {
    "passport": "Luxembourg",
@@ -603,7 +603,7 @@
   {
    "passport": "Mexico",
    "status": "transit240",
-   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports."
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
   },
   {
    "passport": "Micronesia",
@@ -935,7 +935,7 @@
   {
    "passport": "Ukraine",
    "status": "transit240",
-   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports."
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
   },
   {
    "passport": "United Arab Emirates",
@@ -945,7 +945,7 @@
   {
    "passport": "United States",
    "status": "transit240",
-   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports."
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
   },
   {
    "passport": "Uruguay",

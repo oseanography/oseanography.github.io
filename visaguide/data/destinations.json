@@ -124,6 +124,11 @@
    "id": "eg",
    "name": "Egypt",
    "file": "data/egypt.json"
+  },
+  {
+   "id": "sa",
+   "name": "Saudi Arabia",
+   "file": "data/saudiarabia.json"
   }
  ]
 }

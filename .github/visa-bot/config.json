@@ -1314,6 +1314,48 @@
      ]
     }
    ]
+  },
+  "za": {
+   "manual": [
+    "South Africa",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "China",
+    "India",
+    "Indonesia",
+    "Mexico",
+    "Palestine"
+   ],
+   "sources": [
+    {
+     "id": "za-official-1",
+     "kind": "text",
+     "url": "https://dirco.gov.za/uk/?p=1541",
+     "soft": true
+    },
+    {
+     "id": "za-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_South_Africa&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_South_Africa",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "e-Visa",
+      "suspend"
+     ]
+    },
+    {
+     "id": "za-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "south africa"
+     ]
+    }
+   ]
   }
  }
 }

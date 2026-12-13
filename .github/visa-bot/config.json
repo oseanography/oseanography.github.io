@@ -954,6 +954,54 @@
      ]
     }
    ]
+  },
+  "tr": {
+   "manual": [
+    "Turkey",
+    "Northern Cyprus",
+    "Cyprus",
+    "Hong Kong",
+    "Macao",
+    "China",
+    "Taiwan",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Montenegro",
+    "Egypt",
+    "Algeria",
+    "Iraq",
+    "Libya"
+   ],
+   "sources": [
+    {
+     "id": "tr-official-1",
+     "kind": "text",
+     "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+     "soft": true
+    },
+    {
+     "id": "tr-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Turkey&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Turkey",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "e-Visa",
+      "suspend"
+     ]
+    },
+    {
+     "id": "tr-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "turkey"
+     ]
+    }
+   ]
   }
  }
 }

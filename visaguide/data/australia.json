@@ -1,0 +1,881 @@
+{
+ "destination": "Australia",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Australia (tourism or business visitor activities). Both the eVisitor and the ETA allow visits of up to 3 months at a time over 12 months. The eVisitor is free and applied for online; the ETA is applied for in the AustralianETA app, with a AUD 20 service charge. Everyone else needs a Visitor visa (subclass 600).",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: many travellers can change planes in Australia without a visa if they stay in the airport and leave within 8 hours, but some nationalities need a Transit visa (subclass 771). Check the Department of Home Affairs before booking.",
+ "sources": [
+  {
+   "title": "Australian Department of Home Affairs: Electronic Travel Authority (subclass 601)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+  },
+  {
+   "title": "Australian Department of Home Affairs: eVisitor (subclass 651)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651"
+  },
+  {
+   "title": "Australian.com: ETA and eVisitor eligible passport lists (copied from Home Affairs, checked September 2026)",
+   "url": "https://www.australian.com/visas/subclass-601-electronic-travel-authority"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Australia",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Australia"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Australian citizens",
+   "colour": "#0f766e",
+   "description": "Australian citizens enter with an Australian passport."
+  },
+  "nz": {
+   "label": "Visa on arrival (NZ citizens)",
+   "colour": "#0b5d2e",
+   "description": "New Zealand citizens get a Special Category Visa on arrival."
+  },
+  "both": {
+   "label": "eVisitor or ETA",
+   "colour": "#1a8a45",
+   "description": "Apply online for a free eVisitor, or for an ETA in the AustralianETA app. Stays of up to 3 months at a time."
+  },
+  "evisitor": {
+   "label": "eVisitor (free)",
+   "colour": "#5f9e2f",
+   "description": "Apply online for a free eVisitor before travelling. Stays of up to 3 months at a time."
+  },
+  "eta": {
+   "label": "ETA (app)",
+   "colour": "#2f6fd6",
+   "description": "Apply for an ETA in the AustralianETA app (AUD 20 service charge). Stays of up to 3 months at a time."
+  },
+  "visa": {
+   "label": "Visitor visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a Visitor visa (subclass 600) before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "visa"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "both"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "visa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "visa"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "home",
+   "note": "Australian citizens enter with an Australian passport."
+  },
+  {
+   "passport": "Austria",
+   "status": "both"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "visa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "both"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "visa"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "visa"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "eta",
+   "note": "ETA only. The eVisitor is for British citizens."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "visa"
+  },
+  {
+   "passport": "Brunei",
+   "status": "eta"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "eta"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "visa"
+  },
+  {
+   "passport": "China",
+   "status": "visa",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "visa"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "visa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Czechia",
+   "status": "evisitor"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "both"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa"
+  },
+  {
+   "passport": "Finland",
+   "status": "both"
+  },
+  {
+   "passport": "France",
+   "status": "both"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa"
+  },
+  {
+   "passport": "Germany",
+   "status": "both"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "both"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "eta",
+   "note": "ETA with a Hong Kong SAR passport."
+  },
+  {
+   "passport": "Hungary",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Iceland",
+   "status": "both"
+  },
+  {
+   "passport": "India",
+   "status": "visa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "both"
+  },
+  {
+   "passport": "Israel",
+   "status": "visa"
+  },
+  {
+   "passport": "Italy",
+   "status": "both"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "eta"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "visa"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "both"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "both"
+  },
+  {
+   "passport": "Macao",
+   "status": "visa"
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "eta"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "both"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "visa"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "both"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Nauru (Naoero)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "both"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "nz",
+   "note": "New Zealand citizens get a Special Category Visa on arrival, which lets them live and work in Australia."
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "visa"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "both"
+  },
+  {
+   "passport": "Oman",
+   "status": "visa"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "visa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Peru",
+   "status": "visa"
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa"
+  },
+  {
+   "passport": "Poland",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Portugal",
+   "status": "both"
+  },
+  {
+   "passport": "Qatar",
+   "status": "visa"
+  },
+  {
+   "passport": "Romania",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Russia",
+   "status": "visa"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "both"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "visa"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "visa"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "eta"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "evisitor"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "eta"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "both"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "both"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "both"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "eta",
+   "note": "ETA with an ordinary Taiwan passport (not official or diplomatic passports)."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "visa"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "visa"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "visa"
+  },
+  {
+   "passport": "United Kingdom",
+   "status": "both"
+  },
+  {
+   "passport": "United States",
+   "status": "eta"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "both"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

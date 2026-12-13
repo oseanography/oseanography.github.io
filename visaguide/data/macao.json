@@ -805,8 +805,8 @@
   },
   {
    "passport": "Taiwan",
-   "status": "free30",
-   "note": "Taiwan residents can enter with a Taiwan passport or a Mainland Travel Permit for Taiwan Residents (台灣居民來往大陸通行證) for up to 30 days, without a visa. (Stay length from secondary sources.)"
+   "status": "idpermit",
+   "note": "Taiwan residents can enter without a visa using a Mainland Travel Permit for Taiwan Residents (台灣居民來往大陸通行證), for up to 30 days. Taiwan passports are not on the visa-exempt list, so with a Taiwan passport you need a visa on arrival."
   },
   {
    "passport": "Tajikistan",

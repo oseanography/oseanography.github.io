@@ -144,6 +144,11 @@
    "id": "om",
    "name": "Oman",
    "file": "data/oman.json"
+  },
+  {
+   "id": "pf",
+   "name": "French Polynesia",
+   "file": "data/frenchpolynesia.json"
   }
  ]
 }

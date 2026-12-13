@@ -160,8 +160,8 @@
   },
   {
    "passport": "British National (Overseas)",
-   "status": "free14",
-   "note": "Visa-free for up to 14 days (Wikipedia). For longer stays, get a 30-day eVisa."
+   "status": "visa",
+   "note": "eVisa or visa required. Wikipedia lists BN(O) as visa-free for 14 days, but Oman's exemption list names the United Kingdom only. Check with an Omani embassy or consulate before travelling."
   },
   {
    "passport": "British Overseas Territories citizen",

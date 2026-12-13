@@ -67,7 +67,7 @@
    "description": "No visa for up to 15 days."
   },
   "transit240": {
-   "label": "Visa required; 240-hour transit visa-free",
+   "label": "Visa; 240h transit visa-free",
    "colour": "#c98a12",
    "description": "A visa is needed to visit, but you can stay up to 240 hours (10 days) without a visa when transiting to a third country or region."
   },

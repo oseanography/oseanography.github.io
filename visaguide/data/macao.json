@@ -1,0 +1,909 @@
+{
+ "destination": "Macao",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for visits to Macao. Visitors whose passport is not on the visa-exempt list can get a visa on arrival (an Entry Permit, up to 30 days; MOP 200 single entry, MOP 300 multiple entry). Working or studying needs a different authorisation.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: travellers who normally need a visa can enter without one for 48 hours if they arrive and depart through Macau International Airport.",
+ "sources": [
+  {
+   "title": "Macao SAR Government Portal: Immigration control (entry requirements, visa exemptions, limits of stay)",
+   "url": "https://www.gov.mo/en/services/ps-1474/ps-1474b/"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Macau",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Macau"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Macao residents",
+   "colour": "#0f766e",
+   "description": "Macao residents enter with their resident identity card."
+  },
+  "idpermit": {
+   "label": "ID or travel permit",
+   "colour": "#b0337f",
+   "description": "Enter with a residents' ID card or a travel permit."
+  },
+  "special": {
+   "label": "Special permit",
+   "colour": "#7b4fb8",
+   "description": "Special documents or permits apply."
+  },
+  "free180": {
+   "label": "Visa-free 6 months",
+   "colour": "#0b5d2e",
+   "description": "No visa needed for visits of up to 6 months."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa needed for visits of up to 90 days."
+  },
+  "free30": {
+   "label": "Visa-free 30 days",
+   "colour": "#5a9e1f",
+   "description": "No visa needed for visits of up to 30 days."
+  },
+  "free14": {
+   "label": "Visa-free 14 days",
+   "colour": "#a08400",
+   "description": "No visa needed for visits of up to 14 days."
+  },
+  "voa": {
+   "label": "Visa on arrival",
+   "colour": "#2f5fb3",
+   "description": "Get an Entry Permit (visa) on arrival, up to 30 days."
+  },
+  "notrecog": {
+   "label": "Passport not recognised",
+   "colour": "#5d6575",
+   "description": "This passport is not accepted for entering Macao."
+  },
+  "unknown": {
+   "label": "Unknown",
+   "colour": "#8a919c",
+   "description": "Status unknown. Check with the Macao Public Security Police Force."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply in advance through a Chinese embassy or consulate."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "voa"
+  },
+  {
+   "passport": "Albania",
+   "status": "free90"
+  },
+  {
+   "passport": "Algeria",
+   "status": "voa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free90"
+  },
+  {
+   "passport": "Angola",
+   "status": "voa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "voa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free30"
+  },
+  {
+   "passport": "Armenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Australia",
+   "status": "free30"
+  },
+  {
+   "passport": "Austria",
+   "status": "free90"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "voa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "voa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "free30"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa",
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
+  },
+  {
+   "passport": "Barbados",
+   "status": "voa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "free30"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free90"
+  },
+  {
+   "passport": "Belize",
+   "status": "voa"
+  },
+  {
+   "passport": "Benin",
+   "status": "voa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "voa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "voa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free90"
+  },
+  {
+   "passport": "Botswana",
+   "status": "voa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free90"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free180",
+   "note": "Visa-exempt for up to 6 months (British citizens holding a British passport)."
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "notrecog",
+   "note": "BN(O) passports are not recognised and cannot be used to enter Macao. Hong Kong permanent residents can visit for up to 1 year with their Hong Kong Permanent Identity Card instead."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free180",
+   "note": "Visa-free for up to 6 months. The exemption applies to all classes of British nationality except BN(O) (per Wikipedia)."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free14",
+   "note": "Visa-exempt for 14 days."
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free90"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "voa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "voa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "voa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "voa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free30"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "free90"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "voa"
+  },
+  {
+   "passport": "Chad",
+   "status": "voa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free30"
+  },
+  {
+   "passport": "China",
+   "status": "special",
+   "note": "Mainland residents need an Exit-entry Permit for Travelling to and from Hong Kong and Macao (Two-way Permit) with a valid exit endorsement; the stay follows the endorsement. Chinese passport holders passing through Macao to another country can stay 7 days.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "voa"
+  },
+  {
+   "passport": "Comoros",
+   "status": "voa"
+  },
+  {
+   "passport": "Congo",
+   "status": "voa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "voa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "voa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free90"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free90"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "voa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free90"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "voa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "free90"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "voa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free30"
+  },
+  {
+   "passport": "Egypt",
+   "status": "free90"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "voa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "voa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "voa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "voa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "voa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "free30"
+  },
+  {
+   "passport": "Finland",
+   "status": "free90"
+  },
+  {
+   "passport": "France",
+   "status": "free90"
+  },
+  {
+   "passport": "Gabon",
+   "status": "voa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "voa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "voa"
+  },
+  {
+   "passport": "Germany",
+   "status": "free90"
+  },
+  {
+   "passport": "Ghana",
+   "status": "voa"
+  },
+  {
+   "passport": "Greece",
+   "status": "free90"
+  },
+  {
+   "passport": "Grenada",
+   "status": "free90"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "voa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "voa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "voa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "voa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "voa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "voa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "idpermit",
+   "note": "Hong Kong permanent residents (Hong Kong Permanent Identity Card or Re-entry Permit) can stay up to 1 year. Non-permanent residents can stay up to 30 days with a Hong Kong Document of Identity for Visa Purposes. HKSAR passport holders passing through to another country can stay 7 days."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free90"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free90"
+  },
+  {
+   "passport": "India",
+   "status": "free30"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free30"
+  },
+  {
+   "passport": "Iran",
+   "status": "voa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "voa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free90"
+  },
+  {
+   "passport": "Israel",
+   "status": "free90"
+  },
+  {
+   "passport": "Italy",
+   "status": "free90"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "voa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "voa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "voa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free14",
+   "note": "Visa-exempt for 14 days."
+  },
+  {
+   "passport": "Kenya",
+   "status": "voa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "free30"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "voa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "free30"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "voa"
+  },
+  {
+   "passport": "Laos",
+   "status": "voa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free90"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "free90"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "voa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "voa"
+  },
+  {
+   "passport": "Libya",
+   "status": "voa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free90"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free90"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free90"
+  },
+  {
+   "passport": "Macao",
+   "status": "home",
+   "note": "Macao residents enter with their Macao resident identity card."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "voa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "voa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free30"
+  },
+  {
+   "passport": "Maldives",
+   "status": "voa"
+  },
+  {
+   "passport": "Mali",
+   "status": "free90"
+  },
+  {
+   "passport": "Malta",
+   "status": "free90"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "voa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "voa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "free90"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free90"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "voa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free90"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free90"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "free90"
+  },
+  {
+   "passport": "Morocco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "voa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "voa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "free30"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "voa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa",
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free90"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "voa"
+  },
+  {
+   "passport": "Niger",
+   "status": "voa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa",
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
+  },
+  {
+   "passport": "North Korea",
+   "status": "voa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "unknown",
+   "note": "Status unknown. Check with the Macao Public Security Police Force before travelling."
+  },
+  {
+   "passport": "Norway",
+   "status": "free90"
+  },
+  {
+   "passport": "Oman",
+   "status": "free30"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
+  },
+  {
+   "passport": "Palau",
+   "status": "voa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "voa"
+  },
+  {
+   "passport": "Panama",
+   "status": "voa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "voa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "voa"
+  },
+  {
+   "passport": "Peru",
+   "status": "voa"
+  },
+  {
+   "passport": "Philippines",
+   "status": "free30"
+  },
+  {
+   "passport": "Poland",
+   "status": "free90"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free90"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free30"
+  },
+  {
+   "passport": "Romania",
+   "status": "free90"
+  },
+  {
+   "passport": "Russia",
+   "status": "free30"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "voa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "voa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "voa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "voa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "free30"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free30"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "voa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "free30"
+  },
+  {
+   "passport": "Senegal",
+   "status": "voa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free90"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free30"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "voa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free30"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "voa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "voa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "free30"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "voa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free90"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa",
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
+  },
+  {
+   "passport": "Sudan",
+   "status": "voa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "voa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free90"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free90"
+  },
+  {
+   "passport": "Syria",
+   "status": "voa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "free30",
+   "note": "Taiwan residents can enter without a visa using a Mainland Travel Permit for Taiwan Residents (台灣居民來往大陸通行證), for up to 30 days. In practice, Taiwan passport holders can also visit visa-free for up to 30 days."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "voa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "free90"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free30"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "voa"
+  },
+  {
+   "passport": "Togo",
+   "status": "voa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "voa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "voa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "voa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "free30"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "voa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "voa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "voa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "voa"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free30"
+  },
+  {
+   "passport": "United States",
+   "status": "free30"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free90"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "voa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "voa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "voa"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "voa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa",
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
+  },
+  {
+   "passport": "Yemen",
+   "status": "voa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "voa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "voa"
+  }
+ ]
+}

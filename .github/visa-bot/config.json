@@ -1143,6 +1143,47 @@
      ]
     }
    ]
+  },
+  "mo": {
+   "manual": [
+    "Macao",
+    "Hong Kong",
+    "China",
+    "Taiwan",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Northern Cyprus"
+   ],
+   "sources": [
+    {
+     "id": "mo-official-1",
+     "kind": "text",
+     "url": "https://www.gov.mo/en/services/ps-1474/ps-1474b/",
+     "soft": true
+    },
+    {
+     "id": "mo-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Macau&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Macau",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "e-Visa",
+      "suspend"
+     ]
+    },
+    {
+     "id": "mo-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "macau"
+     ]
+    }
+   ]
   }
  }
 }

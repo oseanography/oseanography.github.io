@@ -1,7 +1,7 @@
 {
  "destination": "Canada",
  "lastChecked": "2026-12-13",
- "summary": "Rules for short visits to Canada (usually up to 6 months). An eTA (electronic travel authorization) is only needed when flying to or through a Canadian airport; it is not needed when arriving by land or sea. People who need a visitor visa need it however they arrive.",
+ "summary": "Rules for short visits to Canada (usually up to 6 months). An eTA (electronic travel authorization) is only needed when flying to or through a Canadian airport; it is not needed when arriving by land or sea. People who need a visitor visa need it however they arrive. US permanent residents (green card holders), whatever passport they hold, need no visa or eTA: bring your passport and green card when flying, or just the green card by land or sea from the US.",
  "transitLabel": "Transit visa needed",
  "transitNote": "Transit: travellers who need a visitor visa also need a transit visa to change planes in Canada, unless they qualify for the Transit Without Visa Program or the China Transit Program. eTA travellers can transit with their eTA.",
  "sources": [
@@ -12,6 +12,10 @@
   {
    "title": "Government of Canada (IRCC): eTA for citizens of some visa-required countries",
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html"
+  },
+  {
+   "title": "Government of Canada (IRCC): Do US permanent residents need an eTA?",
+   "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1053"
   },
   {
    "title": "Wikipedia: Visa policy of Canada",
@@ -80,11 +84,13 @@
   },
   {
    "passport": "Antigua and Barbuda",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Argentina",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Armenia",
@@ -163,7 +169,8 @@
   },
   {
    "passport": "Brazil",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "British citizens / United Kingdom",
@@ -253,7 +260,8 @@
   },
   {
    "passport": "Costa Rica",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Croatia",
@@ -431,7 +439,8 @@
   },
   {
    "passport": "Indonesia",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Iran",
@@ -564,7 +573,8 @@
   },
   {
    "passport": "Malaysia",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Maldives",
@@ -597,7 +607,8 @@
   },
   {
    "passport": "Mexico",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Micronesia",
@@ -625,7 +636,8 @@
   },
   {
    "passport": "Morocco",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Mozambique",
@@ -716,7 +728,8 @@
   },
   {
    "passport": "Panama",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Papua New Guinea",
@@ -734,7 +747,8 @@
   },
   {
    "passport": "Philippines",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Poland",
@@ -765,15 +779,18 @@
   },
   {
    "passport": "Saint Kitts and Nevis",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Saint Lucia",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Saint Vincent and the Grenadines",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Samoa",
@@ -805,7 +822,8 @@
   },
   {
    "passport": "Seychelles",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Sierra Leone",
@@ -896,7 +914,8 @@
   },
   {
    "passport": "Thailand",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Timor-Leste",
@@ -915,7 +934,8 @@
   },
   {
    "passport": "Trinidad and Tobago",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Tunisia",
@@ -954,11 +974,12 @@
   {
    "passport": "United States",
    "status": "us",
-   "note": "US citizens need neither a visa nor an eTA. A passport is recommended; other ID works when not flying."
+   "note": "US citizens need neither a visa nor an eTA. A passport is recommended; other ID that proves US citizenship, such as an enhanced driver's licence, US passport card or NEXUS card, works when arriving by land or sea."
   },
   {
    "passport": "Uruguay",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Uzbekistan",

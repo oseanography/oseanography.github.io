@@ -812,6 +812,56 @@
      ]
     }
    ]
+  },
+  "ae": {
+   "manual": [
+    "United Arab Emirates",
+    "Bahrain",
+    "Kuwait",
+    "Oman",
+    "Qatar",
+    "Saudi Arabia",
+    "Mexico",
+    "India",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Iran"
+   ],
+   "sources": [
+    {
+     "id": "ae-emirates",
+     "kind": "text",
+     "url": "https://www.emirates.com/co/english/before-you-fly/visa-passport-information/uae-visa-information/",
+     "soft": true
+    },
+    {
+     "id": "ae-moet",
+     "kind": "text",
+     "url": "https://www.moet.gov.ae/en/entry-requirements",
+     "soft": true
+    },
+    {
+     "id": "ae-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_the_United_Arab_Emirates&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_the_United_Arab_Emirates",
+     "keywords": [
+      "visa on arrival",
+      "exempt",
+      "suspend",
+      "refused"
+     ]
+    },
+    {
+     "id": "ae-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "united arab emirates"
+     ]
+    }
+   ]
   }
  }
 }

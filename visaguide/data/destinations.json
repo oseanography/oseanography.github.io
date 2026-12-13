@@ -54,6 +54,11 @@
    "id": "cn",
    "name": "China (mainland)",
    "file": "data/china.json"
+  },
+  {
+   "id": "ae",
+   "name": "United Arab Emirates",
+   "file": "data/uae.json"
   }
  ]
 }

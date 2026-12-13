@@ -1,0 +1,884 @@
+{
+ "destination": "Indonesia",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Indonesia (tourism, business meetings, family visits, transit). Your passport must be valid for at least 6 months, with an onward or return ticket. Visa on arrival (also as an e-VOA online before travel at evisa.imigrasi.go.id) costs Rp 500,000 and gives 30 days, extendable once by 30 days. Travellers not on the visa-free or visa-on-arrival lists must apply for a visit visa online with a sponsor in Indonesia. Visitors to Bali also pay a tourist levy of Rp 150,000.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: changing planes in Indonesia without leaving the international transit area does not normally need a visa.",
+ "sources": [
+  {
+   "title": "Directorate General of Immigration (Indonesia): Visa FAQ, including the e-VOA country list",
+   "url": "https://www.imigrasi.go.id/faq/visa?lang=en-US"
+  },
+  {
+   "title": "Official Indonesian e-Visa / e-VOA portal",
+   "url": "https://evisa.imigrasi.go.id/"
+  },
+  {
+   "title": "detikNews: 97 countries eligible for visa on arrival (24 Jan 2026)",
+   "url": "https://news.detik.com/berita/d-8322745/daftar-97-negara-penerima-visa-on-arrival-indonesia"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Indonesia",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Indonesia"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Indonesian citizens",
+   "colour": "#0f766e",
+   "description": "Indonesian citizens enter freely."
+  },
+  "free30": {
+   "label": "Visa-free 30 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 30 days."
+  },
+  "voa": {
+   "label": "Visa on arrival / e-VOA",
+   "colour": "#2f5fb3",
+   "description": "Get a 30-day visa on arrival, or apply online for an e-VOA before travelling."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visit visa online (with a sponsor in Indonesia) before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "voa"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "voa"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "visa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "voa"
+  },
+  {
+   "passport": "Armenia",
+   "status": "voa"
+  },
+  {
+   "passport": "Australia",
+   "status": "voa"
+  },
+  {
+   "passport": "Austria",
+   "status": "voa"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "voa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "voa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "visa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "voa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "voa"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "voa"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "voa"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "voa"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "voa",
+   "note": "e-VOA or visa on arrival, 30 days (BN(O) coverage from Wikipedia; the official list says \"United Kingdom\")."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "voa",
+   "note": "The official list says \"United Kingdom\"; that it covers BOTC passports is an assumption, so check with an Indonesian mission before travelling."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free30",
+   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "voa"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "free30",
+   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "voa"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "voa"
+  },
+  {
+   "passport": "China",
+   "status": "voa",
+   "note": "e-VOA or visa on arrival, 30 days.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "voa"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "visa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "voa"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "voa"
+  },
+  {
+   "passport": "Czechia",
+   "status": "voa"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "voa"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "voa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "voa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "voa"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa"
+  },
+  {
+   "passport": "Finland",
+   "status": "voa"
+  },
+  {
+   "passport": "France",
+   "status": "voa"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa"
+  },
+  {
+   "passport": "Germany",
+   "status": "voa"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "voa"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "voa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "voa",
+   "note": "e-VOA or visa on arrival, 30 days (HKSAR passports)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "voa"
+  },
+  {
+   "passport": "Iceland",
+   "status": "voa"
+  },
+  {
+   "passport": "India",
+   "status": "voa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "home",
+   "note": "Indonesian citizens enter freely."
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "voa"
+  },
+  {
+   "passport": "Israel",
+   "status": "visa",
+   "note": "Visa needed, through the calling visa process (sponsor in Indonesia and approval by the Directorate General of Immigration)."
+  },
+  {
+   "passport": "Italy",
+   "status": "voa"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "voa"
+  },
+  {
+   "passport": "Jordan",
+   "status": "voa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "voa"
+  },
+  {
+   "passport": "Kenya",
+   "status": "voa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "voa"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "free30",
+   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+  },
+  {
+   "passport": "Latvia",
+   "status": "voa"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "voa"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "voa"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "voa"
+  },
+  {
+   "passport": "Macao",
+   "status": "voa",
+   "note": "e-VOA or visa on arrival, 30 days (Macao SAR passports)."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free30",
+   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+  },
+  {
+   "passport": "Maldives",
+   "status": "voa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "voa"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "voa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "voa"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "voa"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "voa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "voa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "voa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "free30",
+   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "voa"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "voa"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "visa"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "voa"
+  },
+  {
+   "passport": "Oman",
+   "status": "voa"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "voa"
+  },
+  {
+   "passport": "Panama",
+   "status": "visa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "voa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Peru",
+   "status": "voa"
+  },
+  {
+   "passport": "Philippines",
+   "status": "free30",
+   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+  },
+  {
+   "passport": "Poland",
+   "status": "voa"
+  },
+  {
+   "passport": "Portugal",
+   "status": "voa"
+  },
+  {
+   "passport": "Qatar",
+   "status": "voa"
+  },
+  {
+   "passport": "Romania",
+   "status": "voa"
+  },
+  {
+   "passport": "Russia",
+   "status": "voa"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "voa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "visa"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "voa"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "voa"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "voa"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free30",
+   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+  },
+  {
+   "passport": "Slovakia",
+   "status": "voa"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "voa"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "free30",
+   "note": "Visa-free under the mutual visa exemption announced in late 2025 (stay length not yet published officially; 30 days assumed). A visa on arrival is also available."
+  },
+  {
+   "passport": "South Korea",
+   "status": "voa"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "voa"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "voa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "voa"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "voa"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "voa",
+   "note": "e-VOA or visa on arrival, 30 days."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "voa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free30",
+   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "voa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "voa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "voa"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "voa"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "voa"
+  },
+  {
+   "passport": "United States",
+   "status": "voa"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "voa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "voa"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "voa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "free30",
+   "note": "Visa-free for 30 days (ASEAN agreement). Cannot be extended."
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

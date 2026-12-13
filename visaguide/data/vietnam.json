@@ -1,0 +1,917 @@
+{
+ "destination": "Vietnam",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Vietnam. Travellers who are not visa-exempt can apply online for an e-visa (up to 90 days, single or multiple entry) on the official site evisa.gov.vn only. Phu Quoc island: any nationality can visit visa-free for up to 30 days if arriving directly and staying only on the island. Your passport should be valid for at least 6 months.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: changing planes in Vietnam without leaving the international transit area does not need a visa.",
+ "sources": [
+  {
+   "title": "Vietnam Immigration Department: official e-visa portal",
+   "url": "https://evisa.gov.vn/"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Vietnam",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Vietnam"
+  },
+  {
+   "title": "Visa agency summary of current exemptions (secondary)",
+   "url": "https://vietnamvisaeasy.com/vietnam-visa-exemption"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Vietnamese citizens",
+   "colour": "#0f766e",
+   "description": "Vietnamese citizens enter freely."
+  },
+  "free90": {
+   "label": "Visa-exempt 90 days",
+   "colour": "#0b5d2e",
+   "description": "No visa for up to 90 days."
+  },
+  "free45": {
+   "label": "Visa-exempt 45 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 45 days (some for tourism only)."
+  },
+  "free30": {
+   "label": "Visa-exempt 30 days",
+   "colour": "#5f9e2f",
+   "description": "No visa for up to 30 days."
+  },
+  "free21": {
+   "label": "Visa-exempt 21 days",
+   "colour": "#7a9a1f",
+   "description": "No visa for up to 21 days."
+  },
+  "free14": {
+   "label": "Visa-exempt 14 days",
+   "colour": "#a08400",
+   "description": "No visa for up to 14 days."
+  },
+  "evisa": {
+   "label": "e-Visa",
+   "colour": "#2f5fb3",
+   "description": "Apply online for an e-visa (up to 90 days) before travelling."
+  },
+  "unknown": {
+   "label": "Unknown",
+   "colour": "#8a919c",
+   "description": "Status unknown. Check with a Vietnamese mission."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Albania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Algeria",
+   "status": "evisa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "evisa"
+  },
+  {
+   "passport": "Angola",
+   "status": "evisa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "evisa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "evisa"
+  },
+  {
+   "passport": "Armenia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Australia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Austria",
+   "status": "evisa"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "evisa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "evisa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days per entry, up to 90 days a year."
+  },
+  {
+   "passport": "Belgium",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "Belize",
+   "status": "evisa"
+  },
+  {
+   "passport": "Benin",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "evisa"
+  },
+  {
+   "passport": "Botswana",
+   "status": "evisa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "evisa"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028). Full British citizen passports only."
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "evisa",
+   "note": "Not covered by the UK exemption. Apply for an e-visa (up to 90 days)."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "evisa",
+   "note": "Not covered by the UK exemption (British citizen passports only). Apply for an e-visa (up to 90 days)."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free14"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "evisa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "free30"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "evisa"
+  },
+  {
+   "passport": "Canada",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "evisa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "evisa"
+  },
+  {
+   "passport": "Chad",
+   "status": "evisa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free90"
+  },
+  {
+   "passport": "China",
+   "status": "evisa",
+   "note": "e-visa needed. Ordinary passport holders on organised package tours to Khanh Hoa (Nha Trang) can enter visa-free for up to 30 days until the end of 2027 (Resolution 325/NQ-CP).",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Comoros",
+   "status": "evisa"
+  },
+  {
+   "passport": "Congo",
+   "status": "evisa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "evisa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "Cuba",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "evisa"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "DR Congo",
+   "status": "evisa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "Djibouti",
+   "status": "evisa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "evisa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "evisa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "evisa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "evisa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "evisa"
+  },
+  {
+   "passport": "Finland",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "France",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "Gabon",
+   "status": "evisa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Germany",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "Ghana",
+   "status": "evisa"
+  },
+  {
+   "passport": "Greece",
+   "status": "evisa"
+  },
+  {
+   "passport": "Grenada",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "evisa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "evisa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "evisa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "evisa",
+   "note": "Apply for an e-visa (up to 90 days)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "Iceland",
+   "status": "evisa"
+  },
+  {
+   "passport": "India",
+   "status": "evisa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free14",
+   "note": "Visa-exempt for 14 days (reduced from 30 days on 15 July 2026), tourism and family visits."
+  },
+  {
+   "passport": "Iran",
+   "status": "evisa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "evisa"
+  },
+  {
+   "passport": "Israel",
+   "status": "evisa"
+  },
+  {
+   "passport": "Italy",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "evisa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "evisa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "Jordan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free30"
+  },
+  {
+   "passport": "Kenya",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "unknown",
+   "note": "Vietnam does not recognise Kosovo. Check with a Vietnamese mission before travelling."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "free30"
+  },
+  {
+   "passport": "Laos",
+   "status": "free30"
+  },
+  {
+   "passport": "Latvia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "evisa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "evisa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Libya",
+   "status": "evisa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "evisa"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "Macao",
+   "status": "evisa",
+   "note": "Apply for an e-visa (up to 90 days)."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "evisa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "evisa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free30"
+  },
+  {
+   "passport": "Maldives",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mali",
+   "status": "evisa"
+  },
+  {
+   "passport": "Malta",
+   "status": "evisa"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "evisa"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "evisa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free30"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "evisa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "evisa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "free30"
+  },
+  {
+   "passport": "Namibia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "evisa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "evisa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "New Zealand",
+   "status": "evisa"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "evisa"
+  },
+  {
+   "passport": "Niger",
+   "status": "evisa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "evisa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "evisa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "unknown",
+   "note": "Not recognised by Vietnam. Check with a Vietnamese mission before travelling."
+  },
+  {
+   "passport": "Norway",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "Oman",
+   "status": "evisa"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Palau",
+   "status": "evisa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "evisa"
+  },
+  {
+   "passport": "Panama",
+   "status": "free90"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "evisa"
+  },
+  {
+   "passport": "Peru",
+   "status": "evisa"
+  },
+  {
+   "passport": "Philippines",
+   "status": "free21"
+  },
+  {
+   "passport": "Poland",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "Portugal",
+   "status": "evisa"
+  },
+  {
+   "passport": "Qatar",
+   "status": "evisa"
+  },
+  {
+   "passport": "Romania",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "Russia",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "Rwanda",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "evisa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "evisa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Senegal",
+   "status": "evisa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "evisa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free30"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "evisa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "evisa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "evisa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "South Sudan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days, any purpose (Resolution 44/NQ-CP, until 14 March 2028)."
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free45",
+   "note": "Visa-exempt for 45 days for tourism (Resolution 229/NQ-CP, 15 August 2025 to 14 August 2028). For other purposes, get an e-visa."
+  },
+  {
+   "passport": "Syria",
+   "status": "evisa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "evisa",
+   "note": "Apply for an e-visa (up to 90 days)."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free30"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "evisa"
+  },
+  {
+   "passport": "Togo",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "evisa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "evisa"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "evisa"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "evisa"
+  },
+  {
+   "passport": "United States",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "evisa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "evisa"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "evisa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "home",
+   "note": "Vietnamese citizens enter freely."
+  },
+  {
+   "passport": "Yemen",
+   "status": "evisa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "evisa"
+  }
+ ]
+}

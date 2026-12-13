@@ -137,8 +137,12 @@ function drawMap() {
 function showTip(ev, p) {
   const box = els.map.parentElement.getBoundingClientRect();
   const e = p.entry;
-  const name = !e ? p.shapeName
-    : e.passport === p.shapeName ? displayName(e) : `${p.shapeName} (${displayName(e)})`;
+  // Show "Shape (Passport)" only for territories (e.g. "Greenland (Denmark)"). When the shape is the
+  // same country under a short or older map name (e.g. "Turkey", "Bosnia and Herz."), show the passport name alone.
+  const shown = e && displayName(e);
+  const sameCountry = e && (e.passport === p.shapeName || shown.includes(p.shapeName) ||
+    (mapNames._sameCountry || []).includes(p.shapeName));
+  const name = !e ? p.shapeName : sameCountry ? shown : `${p.shapeName} (${shown})`;
   els.tip.textContent = e ? `${name}: ${data.statuses[e.status].label}` : `${name}: no data`;
   els.tip.style.left = (ev.clientX - box.left) + "px";
   els.tip.style.top = (ev.clientY - box.top) + "px";

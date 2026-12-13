@@ -824,7 +824,8 @@
   },
   {
    "passport": "Türkiye (Turkey)",
-   "status": "voa"
+   "status": "free30",
+   "note": "Visa-free for 30 days, not extendable. Get an e-VOA instead if you may need to extend."
   },
   {
    "passport": "Turkmenistan",

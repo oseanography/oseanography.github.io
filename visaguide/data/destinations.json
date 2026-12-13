@@ -24,6 +24,11 @@
    "id": "th",
    "name": "Thailand",
    "file": "data/thailand.json"
+  },
+  {
+   "id": "jp",
+   "name": "Japan",
+   "file": "data/japan.json"
   }
  ]
 }

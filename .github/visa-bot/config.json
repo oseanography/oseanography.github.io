@@ -513,6 +513,57 @@
      ]
     }
    ]
+  },
+  "jp": {
+   "manual": [
+    "Japan",
+    "Hong Kong",
+    "Macao",
+    "Taiwan",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Northern Cyprus",
+    "Indonesia",
+    "Qatar",
+    "Uruguay",
+    "Colombia"
+   ],
+   "sources": [
+    {
+     "id": "jp-mofa-exemptions",
+     "kind": "text",
+     "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+     "soft": true
+    },
+    {
+     "id": "jp-embassy-uk",
+     "kind": "text",
+     "url": "https://www.uk.emb-japan.go.jp/itpr_en/index_000025.html",
+     "soft": true
+    },
+    {
+     "id": "jp-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Japan&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Japan",
+     "keywords": [
+      "visa exemption",
+      "visa-free",
+      "jesta",
+      "suspend",
+      "days"
+     ]
+    },
+    {
+     "id": "jp-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "japan"
+     ]
+    }
+   ]
   }
  }
 }

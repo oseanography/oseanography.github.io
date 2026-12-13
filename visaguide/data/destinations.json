@@ -94,6 +94,11 @@
    "id": "mo",
    "name": "Macao",
    "file": "data/macao.json"
+  },
+  {
+   "id": "br",
+   "name": "Brazil",
+   "file": "data/brazil.json"
   }
  ]
 }

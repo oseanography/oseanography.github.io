@@ -1601,6 +1601,42 @@
      ]
     }
    ]
+  },
+  "pf": {
+   "manual": [
+    "arrete-2011-list",
+    "china-groups"
+   ],
+   "sources": [
+    {
+     "id": "pf-official-1",
+     "kind": "text",
+     "url": "https://www.gov.uk/foreign-travel-advice/french-polynesia/entry-requirements",
+     "soft": true
+    },
+    {
+     "id": "pf-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policies_of_Overseas_France&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policies_of_Overseas_France",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "e-Visa",
+      "suspend"
+     ]
+    },
+    {
+     "id": "pf-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "French Polynesia"
+     ]
+    }
+   ]
   }
  }
 }

@@ -1,0 +1,874 @@
+{
+ "destination": "French Polynesia",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to French Polynesia (Tahiti and its islands). French Polynesia is part of France but outside the Schengen area, so it has its own entry rules: a Schengen visa is not valid there unless it is specifically marked for French Polynesia, and the Schengen ETIAS will not apply. Visa-free visitors can stay up to 90 days in any 6 months. Your passport must be valid for at least 3 months after you leave, and you need a return or onward ticket. Visas are issued by French embassies and consulates.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: changing planes at Tahiti-Faa'a airport without leaving the international transit area does not normally need a visa.",
+ "sources": [
+  {
+   "title": "High Commission of the Republic in French Polynesia: Arrêté of 29 December 2011 (consolidated) on documents and visas required",
+   "url": "https://www.polynesie-francaise.pref.gouv.fr/index.php/contenu/telechargement/47815/288349/file/Arr%C3%AAt%C3%A9%20du%2029%20d%C3%A9cembre%202011%20consolid%C3%A9%20documents%20et%20visas%20exig%C3%A9s%20pour%20PF.pdf"
+  },
+  {
+   "title": "GOV.UK: French Polynesia entry requirements",
+   "url": "https://www.gov.uk/foreign-travel-advice/french-polynesia/entry-requirements"
+  },
+  {
+   "title": "Wikipedia: Visa policies of Overseas France",
+   "url": "https://en.wikipedia.org/wiki/Visa_policies_of_Overseas_France"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "French citizens",
+   "colour": "#0f766e",
+   "description": "French citizens enter freely."
+  },
+  "eu": {
+   "label": "EU/EEA/Swiss citizens",
+   "colour": "#2f5fb3",
+   "description": "No visa. A national ID card is accepted instead of a passport when travelling from Europe or another French territory."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days in any 6 months."
+  },
+  "group": {
+   "label": "Visa-free on group tours",
+   "colour": "#c98a12",
+   "description": "No visa when travelling on an organised group tour; otherwise a visa is required."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa valid for French Polynesia at a French embassy or consulate before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "free90"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free90"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free90"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free90"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "free90"
+  },
+  {
+   "passport": "Austria",
+   "status": "eu"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free90"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "free90"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "eu"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in French Polynesia (not in the Schengen area)."
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free90"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free90"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free90"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free90"
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free90"
+  },
+  {
+   "passport": "Brunei",
+   "status": "free90"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "eu"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free90"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free90"
+  },
+  {
+   "passport": "China",
+   "status": "group",
+   "note": "Visa-free only on an organised group tour. Otherwise apply for a visa valid for French Polynesia.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free90"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free90"
+  },
+  {
+   "passport": "Croatia",
+   "status": "eu"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "eu"
+  },
+  {
+   "passport": "Czechia",
+   "status": "eu"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "eu"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "free90"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free90"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "eu"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in French Polynesia (not in the Schengen area)."
+  },
+  {
+   "passport": "Finland",
+   "status": "eu"
+  },
+  {
+   "passport": "France",
+   "status": "home",
+   "note": "French citizens enter freely with a passport or national ID card."
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa",
+   "note": "Visa required for French Polynesia, although Georgian citizens are visa-free in the Schengen area."
+  },
+  {
+   "passport": "Germany",
+   "status": "eu"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "eu"
+  },
+  {
+   "passport": "Grenada",
+   "status": "free90"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free90"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "free90"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free90"
+  },
+  {
+   "passport": "Hungary",
+   "status": "eu"
+  },
+  {
+   "passport": "Iceland",
+   "status": "eu"
+  },
+  {
+   "passport": "India",
+   "status": "visa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "eu"
+  },
+  {
+   "passport": "Israel",
+   "status": "free90"
+  },
+  {
+   "passport": "Italy",
+   "status": "eu"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "free90"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa",
+   "note": "Visa required for French Polynesia, although Kosovo citizens are visa-free in the Schengen area."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "visa"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "eu"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "eu"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "eu"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "eu"
+  },
+  {
+   "passport": "Macao",
+   "status": "free90"
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free90"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "eu"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "free90"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "free90"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free90"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "free90"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free90"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "free90"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "free90"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "eu"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "free90"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "eu"
+  },
+  {
+   "passport": "Oman",
+   "status": "visa"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "free90"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "free90"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in French Polynesia (not in the Schengen area)."
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free90"
+  },
+  {
+   "passport": "Peru",
+   "status": "free90"
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa"
+  },
+  {
+   "passport": "Poland",
+   "status": "eu"
+  },
+  {
+   "passport": "Portugal",
+   "status": "eu"
+  },
+  {
+   "passport": "Qatar",
+   "status": "visa"
+  },
+  {
+   "passport": "Romania",
+   "status": "eu"
+  },
+  {
+   "passport": "Russia",
+   "status": "visa"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free90"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "free90"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "free90"
+  },
+  {
+   "passport": "Samoa",
+   "status": "free90"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free90"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free90"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "eu"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "eu"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "free90"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "eu"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "eu"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "eu"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "free90"
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "visa"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "free90"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "free90"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free90"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "free90"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free90"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free90"
+  },
+  {
+   "passport": "United States",
+   "status": "free90"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free90"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free90"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free90"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

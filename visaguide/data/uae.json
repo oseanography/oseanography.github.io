@@ -1,0 +1,907 @@
+{
+ "destination": "United Arab Emirates",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to the United Arab Emirates (Dubai, Abu Dhabi and the other emirates). Visas on arrival are free and stamped at the airport; the passport must be valid for at least 6 months. Everyone else needs a visit visa arranged before travel, e.g. online through ICP/GDRFA, a UAE airline, hotel or travel agent.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: staying airside does not need a visa. Passengers with more than 8 hours between flights can get a 48-hour (free) or 96-hour transit visa at the airport.",
+ "sources": [
+  {
+   "title": "Emirates: UAE visa information (visa on arrival lists)",
+   "url": "https://www.emirates.com/co/english/before-you-fly/visa-passport-information/uae-visa-information/"
+  },
+  {
+   "title": "UAE Ministry of Economy and Tourism: Entry requirements",
+   "url": "https://www.moet.gov.ae/en/entry-requirements"
+  },
+  {
+   "title": "UAE government portal (u.ae): Visa on arrival",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/visit-visas/visa-on-arrival"
+  },
+  {
+   "title": "Wikipedia: Visa policy of the United Arab Emirates",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_the_United_Arab_Emirates"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "UAE citizens",
+   "colour": "#0f766e",
+   "description": "UAE citizens enter with a UAE passport or Emirates ID."
+  },
+  "gcc": {
+   "label": "GCC citizens",
+   "colour": "#2f5fb3",
+   "description": "Citizens of the Gulf Cooperation Council countries need no visa and can enter with a national ID card."
+  },
+  "voa180": {
+   "label": "Visa on arrival, 180 days",
+   "colour": "#0b5d2e",
+   "description": "Free visa on arrival for up to 180 days."
+  },
+  "voa90": {
+   "label": "Visa on arrival, 90 days",
+   "colour": "#1a8a45",
+   "description": "Free multiple-entry visa on arrival for up to 90 days in any 180 days."
+  },
+  "voa30": {
+   "label": "Visa on arrival, 30 days",
+   "colour": "#5f9e2f",
+   "description": "Free visa on arrival for up to 30 days."
+  },
+  "cond": {
+   "label": "Visa, or on arrival if eligible",
+   "colour": "#c98a12",
+   "description": "Visa needed, but a visa on arrival is possible with a US, UK or EU visa or residence permit, or another listed residence permit."
+  },
+  "refused": {
+   "label": "Entry refused",
+   "colour": "#5b2333",
+   "description": "Currently refused entry and transit."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Arrange a UAE visit visa before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "voa90"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "voa30"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "visa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "voa90"
+  },
+  {
+   "passport": "Armenia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Australia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Austria",
+   "status": "voa90"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "voa90"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "voa90"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "gcc",
+   "note": "GCC citizens need no visa and can enter with a passport or national ID card."
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "voa90"
+  },
+  {
+   "passport": "Belarus",
+   "status": "voa90"
+  },
+  {
+   "passport": "Belgium",
+   "status": "voa90"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "voa90"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "voa90"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "voa90",
+   "note": "Visa on arrival for British citizen passports only (90 days in 180)."
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "visa",
+   "note": "BN(O) passport holders are not on the visa-on-arrival list; arrange a visa before travel, e.g. online through an airline (Wikipedia: Visa requirements for BN(O)). Hong Kong SAR passport holders get a visa on arrival."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "visa",
+   "note": "Visa on arrival covers British citizen passports only; BOTC passport holders need a visa before travel."
+  },
+  {
+   "passport": "Brunei",
+   "status": "voa30"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "voa90"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "voa90"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "voa90"
+  },
+  {
+   "passport": "China",
+   "status": "voa90",
+   "note": "Visa on arrival with a PRC passport (90 days in 180).",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "voa90"
+  },
+  {
+   "passport": "Croatia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "voa90"
+  },
+  {
+   "passport": "Czechia",
+   "status": "voa90"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "voa90"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "voa90"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "voa90"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "voa90"
+  },
+  {
+   "passport": "Finland",
+   "status": "voa90"
+  },
+  {
+   "passport": "France",
+   "status": "voa90"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Germany",
+   "status": "voa90"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "voa90"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "voa90"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "voa90"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "voa30",
+   "note": "Visa on arrival with a Hong Kong SAR passport."
+  },
+  {
+   "passport": "Hungary",
+   "status": "voa90"
+  },
+  {
+   "passport": "Iceland",
+   "status": "voa90"
+  },
+  {
+   "passport": "India",
+   "status": "cond",
+   "note": "Visa needed, but a visa on arrival is possible with a passport valid 6 months plus one of: a US green card or US visa; a UK residence permit or UK visa; an EU residence permit or EU visa; or a residence permit from Australia, Canada, Japan, New Zealand, South Korea or Singapore (residence permits and visas valid at least 6 months)."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "cond",
+   "note": "Visa needed, but a visa on arrival is possible with a passport valid 6 months plus one of: a US green card or US visa; a UK residence permit or UK visa; an EU residence permit or EU visa; or a residence permit from Australia, Canada, Japan, New Zealand, South Korea or Singapore (residence permits and visas valid at least 6 months)."
+  },
+  {
+   "passport": "Iran",
+   "status": "refused",
+   "note": "Iranian citizens are currently refused entry and transit (Wikipedia)."
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "voa30"
+  },
+  {
+   "passport": "Israel",
+   "status": "voa90"
+  },
+  {
+   "passport": "Italy",
+   "status": "voa90"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "voa90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "voa30"
+  },
+  {
+   "passport": "Kenya",
+   "status": "cond",
+   "note": "Visa needed, but a visa on arrival is possible with a passport valid 6 months plus one of: a US green card or US visa; a UK residence permit or UK visa; an EU residence permit or EU visa; or a residence permit from Australia, Canada, Japan, New Zealand, South Korea or Singapore (residence permits and visas valid at least 6 months)."
+  },
+  {
+   "passport": "Kiribati",
+   "status": "voa90"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "voa90"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "gcc",
+   "note": "GCC citizens need no visa and can enter with a passport or national ID card."
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "voa90"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "voa90"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "voa90"
+  },
+  {
+   "passport": "Macao",
+   "status": "voa30",
+   "note": "Visa on arrival with a Macao SAR passport."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "voa30"
+  },
+  {
+   "passport": "Maldives",
+   "status": "voa90"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "voa90"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "voa30"
+  },
+  {
+   "passport": "Mexico",
+   "status": "voa180",
+   "note": "Visa on arrival: multiple-entry visit visa valid 6 months, for up to 180 days in total."
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "voa90"
+  },
+  {
+   "passport": "Monaco",
+   "status": "voa30"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "voa30"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "voa90"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "voa90"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "voa90"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "voa90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "voa90"
+  },
+  {
+   "passport": "Oman",
+   "status": "gcc",
+   "note": "GCC citizens need no visa and can enter with a passport or national ID card."
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "visa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "voa90"
+  },
+  {
+   "passport": "Peru",
+   "status": "voa90"
+  },
+  {
+   "passport": "Philippines",
+   "status": "cond",
+   "note": "Visa needed, but a visa on arrival is possible with a passport valid 6 months plus one of: a US green card or US visa; a UK residence permit or UK visa; an EU residence permit or EU visa; or a residence permit from Australia, Canada, Japan, New Zealand, South Korea or Singapore (residence permits and visas valid at least 6 months)."
+  },
+  {
+   "passport": "Poland",
+   "status": "voa90"
+  },
+  {
+   "passport": "Portugal",
+   "status": "voa90"
+  },
+  {
+   "passport": "Qatar",
+   "status": "gcc",
+   "note": "GCC citizens need no visa and can enter with a passport or national ID card."
+  },
+  {
+   "passport": "Romania",
+   "status": "voa90"
+  },
+  {
+   "passport": "Russia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "voa90"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "voa90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "gcc",
+   "note": "GCC citizens need no visa and can enter with a passport or national ID card."
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "voa90"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "voa90"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "voa90"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "voa90"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "cond",
+   "note": "Visa needed, but a visa on arrival is possible with a passport valid 6 months plus one of: a US green card or US visa; a UK residence permit or UK visa; an EU residence permit or EU visa; or a residence permit from Australia, Canada, Japan, New Zealand, South Korea or Singapore (residence permits and visas valid at least 6 months)."
+  },
+  {
+   "passport": "South Korea",
+   "status": "voa90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "voa90"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "voa90"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "voa90"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "cond",
+   "note": "Visa needed, but a visa on arrival is possible with a passport valid 6 months plus one of: a US green card or US visa; a UK residence permit or UK visa; an EU residence permit or EU visa; or a residence permit from Australia, Canada, Japan, New Zealand, South Korea or Singapore (residence permits and visas valid at least 6 months)."
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "voa30"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "home",
+   "note": "UAE citizens enter with a UAE passport or Emirates ID."
+  },
+  {
+   "passport": "United States",
+   "status": "voa90"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "voa90"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "voa30"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "voa30"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "cond",
+   "note": "Visa needed, but a visa on arrival is possible with a passport valid 6 months plus one of: a US green card or US visa; a UK residence permit or UK visa; an EU residence permit or EU visa; or a residence permit from Australia, Canada, Japan, New Zealand, South Korea or Singapore (residence permits and visas valid at least 6 months)."
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

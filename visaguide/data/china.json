@@ -428,7 +428,7 @@
   {
    "passport": "Hong Kong",
    "status": "permit",
-   "note": "Hong Kong SAR passports cannot be used to enter mainland China. Instead, travellers must use a Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證) to enter Chinese Mainland."
+   "note": "Hong Kong SAR passports cannot be used to enter mainland China. Instead, travellers must use a Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證), or a PRC Travel Permit issued by a Chinese diplomatic mission abroad, to enter Chinese Mainland."
   },
   {
    "passport": "Hungary",
@@ -558,7 +558,7 @@
   {
    "passport": "Macao",
    "status": "permit",
-   "note": "Macao SAR passports cannot be used to enter mainland China. Instead, travellers must use a Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證) to enter Chinese Mainland."
+   "note": "Macao SAR passports cannot be used to enter mainland China. Instead, travellers must use a Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證), or a PRC Travel Permit issued by a Chinese diplomatic mission abroad, to enter Chinese Mainland."
   },
   {
    "passport": "Madagascar",

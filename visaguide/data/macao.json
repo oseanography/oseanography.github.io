@@ -135,7 +135,7 @@
   {
    "passport": "Bangladesh",
    "status": "visa",
-   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong identity card)."
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
   },
   {
    "passport": "Barbados",
@@ -189,8 +189,8 @@
   },
   {
    "passport": "British Overseas Territories citizen",
-   "status": "voa",
-   "note": "The 6-month exemption is for British citizens only. BOTC passport holders are not on the exemption list, so they need a visa on arrival (up to 30 days)."
+   "status": "free180",
+   "note": "Visa-free for up to 6 months. The exemption applies to all classes of British nationality except BN(O) (per Wikipedia)."
   },
   {
    "passport": "Brunei",
@@ -597,7 +597,7 @@
   {
    "passport": "Nepal",
    "status": "visa",
-   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong identity card)."
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
   },
   {
    "passport": "Netherlands",
@@ -618,7 +618,7 @@
   {
    "passport": "Nigeria",
    "status": "visa",
-   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong identity card)."
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
   },
   {
    "passport": "North Korea",
@@ -644,7 +644,7 @@
   {
    "passport": "Pakistan",
    "status": "visa",
-   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong identity card)."
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
   },
   {
    "passport": "Palau",
@@ -781,7 +781,7 @@
   {
    "passport": "Sri Lanka",
    "status": "visa",
-   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong identity card)."
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
   },
   {
    "passport": "Sudan",
@@ -891,7 +891,7 @@
   {
    "passport": "Vietnam",
    "status": "visa",
-   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong identity card)."
+   "note": "Apply in advance for a Macao visa through a Chinese embassy or consulate (unless you hold a Hong Kong permanent identity card)."
   },
   {
    "passport": "Yemen",

@@ -1,0 +1,897 @@
+{
+ "destination": "Saudi Arabia",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Saudi Arabia. Your passport must be valid for at least 6 months from arrival. The tourist eVisa (visa.visitsaudi.com) is valid for one year with multiple entries, allowing up to 90 days in the country; eligible travellers can also get it on arrival. Travellers who otherwise need a visa can get the eVisa if they hold a valid US, UK or Schengen visa that has been used at least once, or a US, UK or EU residence permit; GCC residents can apply online too. Hajj needs a separate Hajj visa, and non-Muslims may not enter Mecca or Medina.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: passengers flying Saudia, flynas and some partner airlines can get a free stopover visa online for up to 96 hours in Saudi Arabia.",
+ "sources": [
+  {
+   "title": "Visit Saudi: tourist eVisa (visa.visitsaudi.com)",
+   "url": "https://visa.visitsaudi.com/"
+  },
+  {
+   "title": "Legit.ng: Saudi Arabia eVisa list of 66 countries (updated 23 Oct 2026)",
+   "url": "https://www.legit.ng/world/asia/1718170-saudi-arabia-releases-list-countries-eligible-evisa-2026/"
+  },
+  {
+   "title": "Legit.ng: Kosovo and Guyana added (4 Oct 2026)",
+   "url": "https://www.legit.ng/people/1737560-saudi-arabia-adds-citizens-2-countries-visa-arrival-eligibility-list/"
+  },
+  {
+   "title": "VisasNews: four nationalities added, 72 in total (5 Nov 2026)",
+   "url": "https://visasnews.com/en/saudi-arabia-expands-tourist-e-visa-eligibility-to-four-more-nationalities/"
+  },
+  {
+   "title": "flynas: stopover visa",
+   "url": "https://www.flynas.com/en/stopovervisa"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Saudi Arabia",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Saudi_Arabia"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Saudi citizens",
+   "colour": "#0f766e",
+   "description": "Saudi citizens enter freely."
+  },
+  "gcc": {
+   "label": "GCC citizens",
+   "colour": "#2f5fb3",
+   "description": "Citizens of other Gulf Cooperation Council countries can enter with a national ID card, without a visa."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days."
+  },
+  "evisa": {
+   "label": "eVisa or visa on arrival",
+   "colour": "#5f9e2f",
+   "description": "Get a tourist eVisa online before travelling or on arrival, for up to 90 days."
+  },
+  "refused": {
+   "label": "Entry refused",
+   "colour": "#5b2333",
+   "description": "Holders of this passport are generally not admitted."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa at a Saudi embassy or consulate (often through an approved agent) before travelling, unless you qualify for the eVisa with another country's visa (see the summary)."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "evisa"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "visa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "visa"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Austria",
+   "status": "evisa"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "gcc"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "evisa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "evisa"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "evisa",
+   "note": "Added to the eVisa list in November 2026."
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "visa"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "evisa"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "evisa",
+   "note": "eVisa or visa on arrival for up to 90 days."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "visa",
+   "note": "Not on the eVisa list, which names the United Kingdom only. Apply for a visa, or use the eVisa on arrival if you hold a used US, UK or Schengen visa."
+  },
+  {
+   "passport": "Brunei",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "evisa"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "visa"
+  },
+  {
+   "passport": "China",
+   "status": "evisa",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "visa"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "visa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "evisa"
+  },
+  {
+   "passport": "Czechia",
+   "status": "evisa"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "evisa"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa"
+  },
+  {
+   "passport": "Finland",
+   "status": "evisa"
+  },
+  {
+   "passport": "France",
+   "status": "evisa"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Germany",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "evisa"
+  },
+  {
+   "passport": "Grenada",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "evisa",
+   "note": "Added to the eVisa list in October 2026."
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "evisa",
+   "note": "eVisa or visa on arrival for up to 90 days (HKSAR passports)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "evisa"
+  },
+  {
+   "passport": "Iceland",
+   "status": "evisa"
+  },
+  {
+   "passport": "India",
+   "status": "visa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "evisa"
+  },
+  {
+   "passport": "Israel",
+   "status": "refused",
+   "note": "Israeli passport holders are generally not admitted, apart from some special business visas."
+  },
+  {
+   "passport": "Italy",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "evisa",
+   "note": "Added to the eVisa list in October 2026."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "gcc"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "evisa"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "evisa"
+  },
+  {
+   "passport": "Macao",
+   "status": "evisa",
+   "note": "eVisa or visa on arrival for up to 90 days (Macao SAR passports)."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Maldives",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "evisa"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "evisa",
+   "note": "Added to the eVisa list in November 2026."
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "evisa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "evisa"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "evisa"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "evisa",
+   "note": "Added to the eVisa list in November 2026."
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "evisa"
+  },
+  {
+   "passport": "Oman",
+   "status": "gcc"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "evisa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Peru",
+   "status": "visa"
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa"
+  },
+  {
+   "passport": "Poland",
+   "status": "evisa"
+  },
+  {
+   "passport": "Portugal",
+   "status": "evisa"
+  },
+  {
+   "passport": "Qatar",
+   "status": "gcc"
+  },
+  {
+   "passport": "Romania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Russia",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days since 11 May 2026 (mutual agreement)."
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "home",
+   "note": "Saudi citizens enter freely."
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "evisa",
+   "note": "Added to the eVisa list in November 2026."
+  },
+  {
+   "passport": "Seychelles",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "evisa"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "evisa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "evisa"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "evisa"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "evisa"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "evisa"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "evisa"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "evisa"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "gcc"
+  },
+  {
+   "passport": "United States",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "visa"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

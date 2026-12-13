@@ -1,0 +1,886 @@
+{
+ "destination": "India",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to India (tourism, business, medical, conferences). Most visitors apply online for an e-Visa (e-Tourist, e-Business and others) at least 4 days before arrival and enter at a designated airport or seaport; e-Tourist visas come as 30 days, 1 year or 5 years. Others need a regular visa from an Indian mission. Protected or restricted areas (e.g. parts of the north-east, Ladakh, Andaman and Nicobar Islands) may need extra permits. The e-Visa is not available to people of Pakistani origin.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: changing planes in India without leaving the international transit area normally does not need a visa.",
+ "sources": [
+  {
+   "title": "Government of India: e-Visa eligibility and visa on arrival (Indian Visa Online)",
+   "url": "https://indianvisaonline.gov.in/evisa/tvoa.html"
+  },
+  {
+   "title": "Bureau of Immigration, India: Visa information",
+   "url": "https://boi.gov.in/"
+  },
+  {
+   "title": "Wikipedia: Visa policy of India",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_India"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Indian citizens",
+   "colour": "#0f766e",
+   "description": "Indian citizens enter with an Indian passport."
+  },
+  "free": {
+   "label": "No visa needed",
+   "colour": "#0b5d2e",
+   "description": "No visa needed (treaty arrangements)."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days for tourism."
+  },
+  "voa": {
+   "label": "Visa on arrival or e-Visa",
+   "colour": "#5f9e2f",
+   "description": "Visa on arrival at designated airports, or an e-Visa before travel."
+  },
+  "evisa": {
+   "label": "e-Visa",
+   "colour": "#c98a12",
+   "description": "Apply online for an e-Visa before travelling."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a regular visa at an Indian embassy or consulate before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "evisa"
+  },
+  {
+   "passport": "Angola",
+   "status": "evisa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "evisa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "evisa"
+  },
+  {
+   "passport": "Armenia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Australia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Austria",
+   "status": "evisa"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "evisa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "evisa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "evisa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "evisa"
+  },
+  {
+   "passport": "Belize",
+   "status": "evisa"
+  },
+  {
+   "passport": "Benin",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "free",
+   "note": "No visa needed. Bhutanese citizens can enter with a passport or other identity document (except when arriving from China, Hong Kong or Macao, when a passport is needed)."
+  },
+  {
+   "passport": "Bolivia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "evisa"
+  },
+  {
+   "passport": "Botswana",
+   "status": "evisa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "evisa"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "evisa",
+   "note": "e-Visa before travel. British citizens of Pakistani origin cannot use the e-Visa and need a regular visa."
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "evisa",
+   "note": "e-Visa before travel (Wikipedia: Visa requirements for BN(O))."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "evisa",
+   "note": "e-Visa before travel; the e-Visa list includes passports of Anguilla, Cayman Islands, Gibraltar, Montserrat and Turks and Caicos Islands."
+  },
+  {
+   "passport": "Brunei",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "evisa"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "evisa"
+  },
+  {
+   "passport": "Canada",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "evisa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "evisa"
+  },
+  {
+   "passport": "China",
+   "status": "visa",
+   "note": "Not on the e-Visa list; apply for a regular visa at an Indian mission.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Comoros",
+   "status": "evisa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "evisa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cuba",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "evisa"
+  },
+  {
+   "passport": "Czechia",
+   "status": "evisa"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "evisa"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "evisa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "evisa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "evisa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "evisa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "evisa"
+  },
+  {
+   "passport": "Finland",
+   "status": "evisa"
+  },
+  {
+   "passport": "France",
+   "status": "evisa"
+  },
+  {
+   "passport": "Gabon",
+   "status": "evisa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Germany",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ghana",
+   "status": "evisa"
+  },
+  {
+   "passport": "Greece",
+   "status": "evisa"
+  },
+  {
+   "passport": "Grenada",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "evisa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "evisa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "evisa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "visa",
+   "note": "Hong Kong SAR passports are not on the e-Visa list; apply for a regular visa at an Indian mission."
+  },
+  {
+   "passport": "Hungary",
+   "status": "evisa"
+  },
+  {
+   "passport": "Iceland",
+   "status": "evisa"
+  },
+  {
+   "passport": "India",
+   "status": "home",
+   "note": "Indian citizens enter with an Indian passport."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "evisa"
+  },
+  {
+   "passport": "Israel",
+   "status": "evisa"
+  },
+  {
+   "passport": "Italy",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "evisa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "evisa"
+  },
+  {
+   "passport": "Japan",
+   "status": "voa",
+   "note": "Visa on arrival (up to 60 days) at designated airports, or apply for an e-Visa before travel."
+  },
+  {
+   "passport": "Jordan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kenya",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Laos",
+   "status": "evisa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "evisa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "evisa"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "evisa"
+  },
+  {
+   "passport": "Macao",
+   "status": "visa",
+   "note": "Macao SAR passports are not on the e-Visa list; apply for a regular visa at an Indian mission."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "evisa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "evisa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Maldives",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days for tourism."
+  },
+  {
+   "passport": "Mali",
+   "status": "evisa"
+  },
+  {
+   "passport": "Malta",
+   "status": "evisa"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "evisa"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "evisa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "evisa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "evisa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "evisa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "evisa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "free",
+   "note": "No visa needed. Nepali citizens can enter with a passport or citizenship certificate (except when arriving from China, Hong Kong or Macao, when a passport is needed)."
+  },
+  {
+   "passport": "Netherlands",
+   "status": "evisa"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "evisa"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "evisa"
+  },
+  {
+   "passport": "Niger",
+   "status": "evisa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "evisa"
+  },
+  {
+   "passport": "Oman",
+   "status": "evisa"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "note": "Pakistani passport holders need a regular visa from an Indian mission; the e-Visa is not available."
+  },
+  {
+   "passport": "Palau",
+   "status": "evisa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "evisa"
+  },
+  {
+   "passport": "Panama",
+   "status": "evisa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "evisa"
+  },
+  {
+   "passport": "Peru",
+   "status": "evisa"
+  },
+  {
+   "passport": "Philippines",
+   "status": "evisa"
+  },
+  {
+   "passport": "Poland",
+   "status": "evisa"
+  },
+  {
+   "passport": "Portugal",
+   "status": "evisa"
+  },
+  {
+   "passport": "Qatar",
+   "status": "evisa"
+  },
+  {
+   "passport": "Romania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Russia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "evisa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "evisa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa"
+  },
+  {
+   "passport": "Senegal",
+   "status": "evisa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "evisa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "evisa"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "evisa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "evisa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "voa",
+   "note": "Visa on arrival (up to 60 days) at designated airports, or apply for an e-Visa before travel."
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "evisa"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "evisa"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "evisa"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "evisa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "evisa"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "evisa",
+   "note": "e-Visa before travel. Visa on arrival only for UAE citizens who have had an Indian e-Visa or regular visa before."
+  },
+  {
+   "passport": "United States",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "evisa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "evisa"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "evisa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "evisa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "evisa"
+  }
+ ]
+}

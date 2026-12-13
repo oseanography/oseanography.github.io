@@ -1002,6 +1002,54 @@
      ]
     }
    ]
+  },
+  "mx": {
+   "manual": [
+    "Mexico",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Brazil",
+    "Russia",
+    "Turkey",
+    "Ukraine",
+    "Peru"
+   ],
+   "sources": [
+    {
+     "id": "mx-official-1",
+     "kind": "text",
+     "url": "https://www.gob.mx/cms/uploads/attachment/file/895139/PAI_SES_QUE_NO_REQUIEREN_VISA.pdf",
+     "soft": true
+    },
+    {
+     "id": "mx-official-2",
+     "kind": "text",
+     "url": "https://embamex.sre.gob.mx/irlanda/index.php/destacados/2-uncategorised/261-sae",
+     "soft": true
+    },
+    {
+     "id": "mx-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Mexico&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Mexico",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "e-Visa",
+      "suspend"
+     ]
+    },
+    {
+     "id": "mx-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "mexico"
+     ]
+    }
+   ]
   }
  }
 }

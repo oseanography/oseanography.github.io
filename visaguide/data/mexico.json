@@ -1,0 +1,1010 @@
+{
+ "destination": "Mexico",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Mexico (tourism, business without pay, transit). Visa-exempt visitors can stay up to 180 days, but the immigration officer decides the exact length on arrival, so carry proof of your return ticket, accommodation and funds. Travellers who normally need a visa can enter without one if they hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru (Pacific Alliance).",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: since October 2023, travellers who need a visa for Mexico also need one to change planes there.",
+ "sources": [
+  {
+   "title": "Instituto Nacional de Migración (gob.mx): Countries and regions that do not require a visa",
+   "url": "https://www.gob.mx/cms/uploads/attachment/file/895139/PAI_SES_QUE_NO_REQUIEREN_VISA.pdf"
+  },
+  {
+   "title": "Embassy of Mexico (SRE): Travel facilitation and visa requirements",
+   "url": "https://embamex.sre.gob.mx/iran/es/facilitacion-migratoria-es"
+  },
+  {
+   "title": "Embassy of Mexico in Ireland (SRE): Electronic Travel Authorization (SAE)",
+   "url": "https://embamex.sre.gob.mx/irlanda/index.php/destacados/2-uncategorised/261-sae"
+  },
+  {
+   "title": "Embassy of Mexico in Ireland (SRE): Electronic visa for Brazilian nationals",
+   "url": "https://embamex.sre.gob.mx/irlanda/electronic-visa-for-brazilian-nationals"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Mexico",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Mexico"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Mexican citizens",
+   "colour": "#0f766e",
+   "description": "Mexican citizens enter freely."
+  },
+  "free180": {
+   "label": "Visa-exempt 180 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 180 days."
+  },
+  "eauth": {
+   "label": "Visa, or e-authorisation if flying",
+   "colour": "#2f5fb3",
+   "description": "Air travellers can apply online for an electronic visa or SAE authorisation; land and sea arrivals need a visa."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa at a Mexican consulate, unless you hold a qualifying US, Canadian, UK, Japanese or Schengen visa or residence."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Albania",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Andorra",
+   "status": "free180"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Argentina",
+   "status": "free180"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Australia",
+   "status": "free180"
+  },
+  {
+   "passport": "Austria",
+   "status": "free180"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free180"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Barbados",
+   "status": "free180"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Belgium",
+   "status": "free180"
+  },
+  {
+   "passport": "Belize",
+   "status": "free180"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free180"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Brazil",
+   "status": "eauth",
+   "note": "Visa needed, but if flying in you can apply online for a free single-entry electronic visa (valid 180 days). You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free180",
+   "note": "Visa-exempt for up to 180 days (the officer decides the length of stay)."
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free180",
+   "note": "Visa-exempt for up to 180 days. Mexico's official list names only the \"United Kingdom\"; that it covers BN(O) passports is from Wikipedia."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free180",
+   "note": "Visa-exempt for up to 180 days. Mexico's official list names only the \"United Kingdom\"; that it covers BOTC passports is an assumption, so check with a Mexican consulate before travelling."
+  },
+  {
+   "passport": "Brunei",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free180"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Canada",
+   "status": "free180"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Chad",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Chile",
+   "status": "free180"
+  },
+  {
+   "passport": "China",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free180"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Congo",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free180"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free180"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free180"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free180"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Denmark",
+   "status": "free180"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa",
+   "note": "Visa required since September 2021 (the exemption was suspended). You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Estonia",
+   "status": "free180"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Finland",
+   "status": "free180"
+  },
+  {
+   "passport": "France",
+   "status": "free180"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Germany",
+   "status": "free180"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Greece",
+   "status": "free180"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Guatemala",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free180"
+  },
+  {
+   "passport": "Hungary",
+   "status": "free180"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free180"
+  },
+  {
+   "passport": "India",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Iran",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Ireland",
+   "status": "free180"
+  },
+  {
+   "passport": "Israel",
+   "status": "free180"
+  },
+  {
+   "passport": "Italy",
+   "status": "free180"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Jamaica",
+   "status": "free180"
+  },
+  {
+   "passport": "Japan",
+   "status": "free180"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Laos",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Latvia",
+   "status": "free180"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Libya",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free180"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free180"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free180"
+  },
+  {
+   "passport": "Macao",
+   "status": "free180"
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free180"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Mali",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Malta",
+   "status": "free180"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "free180"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Mexico",
+   "status": "home",
+   "note": "Mexican citizens enter freely."
+  },
+  {
+   "passport": "Micronesia",
+   "status": "free180"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Monaco",
+   "status": "free180"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free180"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free180"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Niger",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Norway",
+   "status": "free180"
+  },
+  {
+   "passport": "Oman",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Palau",
+   "status": "free180"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Panama",
+   "status": "free180"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free180"
+  },
+  {
+   "passport": "Peru",
+   "status": "visa",
+   "note": "Visa required since 2024 (the exemption was suspended). You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Poland",
+   "status": "free180"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free180"
+  },
+  {
+   "passport": "Qatar",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Romania",
+   "status": "free180"
+  },
+  {
+   "passport": "Russia",
+   "status": "eauth",
+   "note": "Visa needed, but if flying in on a participating airline you can apply online for a free SAE electronic authorisation (single entry, valid 180 days). You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "San Marino",
+   "status": "free180"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Serbia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Seychelles",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Singapore",
+   "status": "free180"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free180"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free180"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "South Korea",
+   "status": "free180"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Spain",
+   "status": "free180"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Sweden",
+   "status": "free180"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free180"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Taiwan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Thailand",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Togo",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free180"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Turkey",
+   "status": "eauth",
+   "note": "Visa needed, but if flying in on a participating airline you can apply online for a free SAE electronic authorisation (single entry, valid 180 days). You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Ukraine",
+   "status": "eauth",
+   "note": "Visa needed, but if flying in on a participating airline you can apply online for a free SAE electronic authorisation (single entry, valid 180 days). You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free180"
+  },
+  {
+   "passport": "United States",
+   "status": "free180"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free180"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Vatican City",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa",
+   "note": "Visa required since January 2022. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa",
+   "note": "Visa needed. You don't need a Mexican visa if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those places or in Chile, Colombia or Peru."
+  }
+ ]
+}

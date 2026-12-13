@@ -137,12 +137,12 @@ function drawMap() {
 function showTip(ev, p) {
   const box = els.map.parentElement.getBoundingClientRect();
   const e = p.entry;
-  // Show "Shape (Passport)" only for territories (e.g. "Greenland (Denmark)"). When the shape is the
-  // same country under a short or older map name (e.g. "Turkey", "Bosnia and Herz."), show the passport name alone.
-  const shown = e && displayName(e);
-  const sameCountry = e && (e.passport === p.shapeName || shown.includes(p.shapeName) ||
-    (mapNames._sameCountry || []).includes(p.shapeName));
-  const name = !e ? p.shapeName : sameCountry ? shown : `${p.shapeName} (${shown})`;
+  // The map shows its own shape names (e.g. "United States of America", "Dem. Rep. Congo"), except for
+  // deliberate renames in _mapLabels. Territories add their sovereign: "Greenland (Denmark)", "Jersey (United Kingdom)".
+  const labels = mapNames._mapLabels || {};
+  const territory = e && mapNames[p.shapeName] && !(mapNames._sameCountry || []).includes(p.shapeName) && !labels[p.shapeName];
+  const sovereign = e && ((mapNames._shortNames || {})[e.passport] || displayName(e));
+  const name = labels[p.shapeName] || (territory ? `${p.shapeName} (${sovereign})` : p.shapeName);
   els.tip.textContent = e ? `${name}: ${data.statuses[e.status].label}` : `${name}: no data`;
   els.tip.style.left = (ev.clientX - box.left) + "px";
   els.tip.style.top = (ev.clientY - box.top) + "px";

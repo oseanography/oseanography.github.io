@@ -63,6 +63,11 @@
    "colour": "#2f5fb3",
    "description": "Get an Entry Permit (visa) on arrival, up to 30 days."
   },
+  "notrecog": {
+   "label": "Passport not recognised",
+   "colour": "#5d6575",
+   "description": "This passport is not accepted for entering Macao."
+  },
   "unknown": {
    "label": "Unknown",
    "colour": "#8a919c",
@@ -179,8 +184,8 @@
   },
   {
    "passport": "British National (Overseas)",
-   "status": "unknown",
-   "note": "No official statement on BN(O) passports. Hong Kong permanent residents can visit for up to 1 year with their Hong Kong Permanent Identity Card instead."
+   "status": "notrecog",
+   "note": "BN(O) passports are not recognised and cannot be used to enter Macao. Hong Kong permanent residents can visit for up to 1 year with their Hong Kong Permanent Identity Card instead."
   },
   {
    "passport": "British Overseas Territories citizen",

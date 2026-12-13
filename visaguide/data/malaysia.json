@@ -1,0 +1,910 @@
+{
+ "destination": "Malaysia",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Malaysia (tourism, business, visiting family). Your passport must be valid for at least 6 months, and most visitors must fill in the free online Malaysia Digital Arrival Card (MDAC) within 3 days before arriving. Travellers who need a visa can usually apply online for an eVISA. Sabah and Sarawak run their own immigration checks, even for travellers arriving from Peninsular Malaysia.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: changing planes in Malaysia without leaving the airport does not normally need a visa.",
+ "sources": [
+  {
+   "title": "Immigration Department of Malaysia: Visa requirement by country",
+   "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/"
+  },
+  {
+   "title": "Malaysian Consulate-General in Hong Kong: Visa information for foreigners",
+   "url": "https://www.kln.gov.my/web/chn_hong-kong/requirement_foreigner"
+  },
+  {
+   "title": "Malaysia eVISA (Immigration Department)",
+   "url": "https://malaysiavisa.imi.gov.my/"
+  },
+  {
+   "title": "MIDA: Immigration procedures (lengths of stay by nationality)",
+   "url": "https://www.mida.gov.my/wp-content/uploads/2020/07/Chapter-4-Immigration-Procedures.pdf"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Malaysia",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Malaysia"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Malaysian citizens",
+   "colour": "#0f766e",
+   "description": "Malaysian citizens enter freely."
+  },
+  "free90": {
+   "label": "Visa-exempt 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days."
+  },
+  "free30": {
+   "label": "Visa-exempt 30 days",
+   "colour": "#5f9e2f",
+   "description": "No visa for up to 30 days."
+  },
+  "free14": {
+   "label": "Visa-exempt 14 days",
+   "colour": "#8a9a1f",
+   "description": "No visa for up to 14 days."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa or eVISA before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa",
+   "note": "Visa needed; for social visits, get a visa approval letter first."
+  },
+  {
+   "passport": "Albania",
+   "status": "free90"
+  },
+  {
+   "passport": "Algeria",
+   "status": "free90"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free30"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free30"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free90"
+  },
+  {
+   "passport": "Armenia",
+   "status": "free30"
+  },
+  {
+   "passport": "Australia",
+   "status": "free90"
+  },
+  {
+   "passport": "Austria",
+   "status": "free90"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "free30"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free30"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "free90"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "free30"
+  },
+  {
+   "passport": "Belarus",
+   "status": "free30"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free90"
+  },
+  {
+   "passport": "Belize",
+   "status": "free30"
+  },
+  {
+   "passport": "Benin",
+   "status": "free30"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free30"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free90"
+  },
+  {
+   "passport": "Botswana",
+   "status": "free30"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free90"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free90"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days (Malaysian Consulate-General in Hong Kong)."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free30",
+   "note": "Not on Malaysia's visa-required list, so visa-exempt (usually 30 days). The exact stay for BOTC passports isn't stated officially; the officer decides on arrival."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days; can apply to extend the stay."
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free90"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Cambodia",
+   "status": "free30"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Canada",
+   "status": "free90"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "free30"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Chad",
+   "status": "free30"
+  },
+  {
+   "passport": "Chile",
+   "status": "free30"
+  },
+  {
+   "passport": "China",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days per entry, up to 90 days in any 180 days, under the mutual visa exemption agreement in force since 17 July 2025.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "visa"
+  },
+  {
+   "passport": "Comoros",
+   "status": "free30"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free30"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "free90"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free90"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free90"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Denmark",
+   "status": "free90"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Dominica",
+   "status": "free30"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "free30"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free30"
+  },
+  {
+   "passport": "Egypt",
+   "status": "free90"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free30"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Estonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "free30"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Fiji",
+   "status": "free30"
+  },
+  {
+   "passport": "Finland",
+   "status": "free90"
+  },
+  {
+   "passport": "France",
+   "status": "free90"
+  },
+  {
+   "passport": "Gabon",
+   "status": "free30"
+  },
+  {
+   "passport": "Gambia",
+   "status": "free30"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free30"
+  },
+  {
+   "passport": "Germany",
+   "status": "free90"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Greece",
+   "status": "free90"
+  },
+  {
+   "passport": "Grenada",
+   "status": "free30"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free30"
+  },
+  {
+   "passport": "Guinea",
+   "status": "free30"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Guyana",
+   "status": "free30"
+  },
+  {
+   "passport": "Haiti",
+   "status": "free30"
+  },
+  {
+   "passport": "Honduras",
+   "status": "free30"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days (HKSAR passports). Certificate of Identity or Document of Identity holders need a visa."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free90"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free90"
+  },
+  {
+   "passport": "India",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days until 31 December 2026 (temporary measure). After that, apply for an eVISA unless the exemption is extended."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free30"
+  },
+  {
+   "passport": "Iran",
+   "status": "free14"
+  },
+  {
+   "passport": "Iraq",
+   "status": "free14"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free90"
+  },
+  {
+   "passport": "Israel",
+   "status": "visa",
+   "note": "Visa needed, with approval from Malaysia's Ministry of Home Affairs. The eVISA cannot be used."
+  },
+  {
+   "passport": "Italy",
+   "status": "free90"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Jamaica",
+   "status": "free30"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "free90"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free30"
+  },
+  {
+   "passport": "Kenya",
+   "status": "free30"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "free30"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "free30"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "free90"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "free90"
+  },
+  {
+   "passport": "Laos",
+   "status": "free30"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free90"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "free90"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "free30"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Libya",
+   "status": "free14"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free90"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free90"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free90"
+  },
+  {
+   "passport": "Macao",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days (Macao SAR passports). Macao Travel Permit holders: 14 days."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "free30"
+  },
+  {
+   "passport": "Malawi",
+   "status": "free30"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "home",
+   "note": "Malaysian citizens enter freely."
+  },
+  {
+   "passport": "Maldives",
+   "status": "free30"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Malta",
+   "status": "free90"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "free30"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "free30"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "free30"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free30"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "free30"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free30"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free30"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa",
+   "note": "Visa needed (Malaysia's immigration list); the one ASEAN country not exempt. Some recent reports mention a 14-day exemption, so check before travelling."
+  },
+  {
+   "passport": "Namibia",
+   "status": "free30"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "free30"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free90"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "free30"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa",
+   "note": "Visa needed; the eVISA cannot be used."
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free30"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa",
+   "note": "Not recognised by Malaysia; a visa on another passport may be needed. Check with a Malaysian mission."
+  },
+  {
+   "passport": "Norway",
+   "status": "free90"
+  },
+  {
+   "passport": "Oman",
+   "status": "free90"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "free30"
+  },
+  {
+   "passport": "Palestine",
+   "status": "free14"
+  },
+  {
+   "passport": "Panama",
+   "status": "free30"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "free30"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free30"
+  },
+  {
+   "passport": "Peru",
+   "status": "free90"
+  },
+  {
+   "passport": "Philippines",
+   "status": "free30"
+  },
+  {
+   "passport": "Poland",
+   "status": "free90"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free90"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free90"
+  },
+  {
+   "passport": "Romania",
+   "status": "free90"
+  },
+  {
+   "passport": "Russia",
+   "status": "free30"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa",
+   "note": "Visa needed (eVISA possible). Entry by air only."
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free30"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "free30"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "free30"
+  },
+  {
+   "passport": "Samoa",
+   "status": "free30"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "free30"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "free90"
+  },
+  {
+   "passport": "Senegal",
+   "status": "free30"
+  },
+  {
+   "passport": "Serbia",
+   "status": "visa"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free30"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "free14"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days; can apply to extend the stay. Exempt from the MDAC arrival card."
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "free30"
+  },
+  {
+   "passport": "Somalia",
+   "status": "free14"
+  },
+  {
+   "passport": "South Africa",
+   "status": "free90"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "free30"
+  },
+  {
+   "passport": "Spain",
+   "status": "free90"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "free30"
+  },
+  {
+   "passport": "Suriname",
+   "status": "free30"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free90"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free90"
+  },
+  {
+   "passport": "Syria",
+   "status": "free14"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "free30"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "free30"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free30"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "free30"
+  },
+  {
+   "passport": "Togo",
+   "status": "free30"
+  },
+  {
+   "passport": "Tonga",
+   "status": "free30"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free30"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "free90"
+  },
+  {
+   "passport": "Turkey",
+   "status": "free90"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "free90"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "free30"
+  },
+  {
+   "passport": "Uganda",
+   "status": "free30"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free30"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free90"
+  },
+  {
+   "passport": "United States",
+   "status": "free90"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free90"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "free30"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "free30"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free30"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free30"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "free30"
+  },
+  {
+   "passport": "Yemen",
+   "status": "free90"
+  },
+  {
+   "passport": "Zambia",
+   "status": "free30"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "free30"
+  }
+ ]
+}

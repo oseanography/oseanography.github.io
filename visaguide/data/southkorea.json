@@ -1,0 +1,931 @@
+{
+ "destination": "South Korea",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to South Korea (tourism, business meetings, visiting family; no paid work). Most visa-free visitors must get a K-ETA (Korea Electronic Travel Authorization, online, KRW 10,000, valid 3 years) before travelling. Visitors from 22 countries and territories are exempt from K-ETA until 31 December 2027. An e-Arrival card can be filled in online up to 3 days before arrival. Jeju Island: most visitors who would otherwise need a visa can stay on Jeju for 30 days visa-free when flying directly to Jeju, apart from some excluded nationalities.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Airside transit: changing planes in South Korea without leaving the airport (normally within 24 hours) does not need a visa.",
+ "sources": [
+  {
+   "title": "Korea Tourism Organization (VISITKOREA): Visa-free entry by country",
+   "url": "https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_2_1.jsp"
+  },
+  {
+   "title": "Embassy of the Republic of Korea: Visa (visa waiver and visa-free entry lists)",
+   "url": "https://overseas.mofa.go.kr/nz-auckland-en/wpge/m_2638/contents.do"
+  },
+  {
+   "title": "K-ETA official site (Ministry of Justice)",
+   "url": "https://www.k-eta.go.kr/"
+  },
+  {
+   "title": "Korea.net: K-ETA exemption extended to 31 December 2027",
+   "url": "https://www.korea.net/NewsFocus/policies/view?articleId=303446"
+  },
+  {
+   "title": "GOV.UK: South Korea entry requirements",
+   "url": "https://www.gov.uk/foreign-travel-advice/south-korea/entry-requirements"
+  },
+  {
+   "title": "Wikipedia: Visa policy of South Korea",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_South_Korea"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "South Korean citizens",
+   "colour": "#0f766e",
+   "description": "South Korean citizens enter with a South Korean passport."
+  },
+  "free6m": {
+   "label": "Visa-free 6 months, no K-ETA",
+   "colour": "#0b5d2e",
+   "description": "No visa for up to 6 months, and no K-ETA until 31 December 2027."
+  },
+  "free90": {
+   "label": "Visa-free 90 days, no K-ETA",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days, and no K-ETA until 31 December 2027."
+  },
+  "keta90": {
+   "label": "K-ETA, up to 90 days",
+   "colour": "#5f9e2f",
+   "description": "No visa, but a K-ETA is needed before travel. Stay up to 90 days."
+  },
+  "keta60": {
+   "label": "K-ETA, up to 60 days",
+   "colour": "#8a9a1f",
+   "description": "No visa, but a K-ETA is needed before travel. Stay up to 60 days."
+  },
+  "keta30": {
+   "label": "K-ETA, up to 30 days",
+   "colour": "#c98a12",
+   "description": "No visa, but a K-ETA is needed before travel. Stay up to 30 days."
+  },
+  "special": {
+   "label": "Special rules",
+   "colour": "#6b4fa0",
+   "description": "Different entry arrangements apply; see the card."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a South Korean visa before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "keta30"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "keta30"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "keta90"
+  },
+  {
+   "passport": "Argentina",
+   "status": "keta30"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Austria",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "keta90"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "keta30"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "keta90"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "keta30"
+  },
+  {
+   "passport": "Botswana",
+   "status": "keta90"
+  },
+  {
+   "passport": "Brazil",
+   "status": "keta90"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free90",
+   "note": "Visa-free for 90 days. No K-ETA needed until 31 December 2027 (GOV.UK). Applies to British citizen passports only."
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "keta30",
+   "note": "Visa-free for 30 days with a K-ETA. The 90-day, no-K-ETA rule for British citizens does not cover BN(O) passports (Wikipedia)."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "keta30",
+   "note": "Visa-free for 30 days with a K-ETA, as for other British nationals who are not British citizens (Wikipedia)."
+  },
+  {
+   "passport": "Brunei",
+   "status": "keta30"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "keta90"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free6m",
+   "note": "Visa-free for up to 6 months. No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "keta90"
+  },
+  {
+   "passport": "China",
+   "status": "visa",
+   "note": "Visa required, except: groups of 3 or more on tours run by approved travel agencies can visit visa-free for up to 15 days (until 31 December 2027); and Jeju Island visa-free for 30 days when flying directly to Jeju.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "keta90"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "keta90"
+  },
+  {
+   "passport": "Croatia",
+   "status": "keta90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "keta30"
+  },
+  {
+   "passport": "Czechia",
+   "status": "keta90"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free90",
+   "note": "Up to 90 days in any 180 days. No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "keta90"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "keta90"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "keta90"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa",
+   "note": "The visa waiver for ordinary passports was cancelled on 1 September 2018; a visa is needed."
+  },
+  {
+   "passport": "El Salvador",
+   "status": "keta90"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "keta90",
+   "note": "Up to 90 days in any 180 days."
+  },
+  {
+   "passport": "Eswatini",
+   "status": "keta30"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "keta30"
+  },
+  {
+   "passport": "Finland",
+   "status": "free90",
+   "note": "Up to 90 days in any 180 days. No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "France",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa"
+  },
+  {
+   "passport": "Germany",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "keta90"
+  },
+  {
+   "passport": "Grenada",
+   "status": "keta90"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "keta90"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "keta30"
+  },
+  {
+   "passport": "Haiti",
+   "status": "keta90"
+  },
+  {
+   "passport": "Honduras",
+   "status": "keta30"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free90",
+   "note": "Visa-free with a Hong Kong SAR passport. No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Hungary",
+   "status": "keta90"
+  },
+  {
+   "passport": "Iceland",
+   "status": "keta90",
+   "note": "Up to 90 days in any 180 days."
+  },
+  {
+   "passport": "India",
+   "status": "visa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa",
+   "note": "Visa required. Tour groups of 3 or more through approved agencies can visit visa-free until 31 December 2027."
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "keta90"
+  },
+  {
+   "passport": "Israel",
+   "status": "keta90"
+  },
+  {
+   "passport": "Italy",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "keta90"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "keta30",
+   "note": "Up to 30 days per visit, and no more than 60 days in any 180 days."
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "keta30"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "keta90"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "keta90"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "keta60"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa",
+   "note": "Visa-free entry has been suspended since 18 July 2019; a visa is needed."
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "keta90"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "keta90"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "keta90"
+  },
+  {
+   "passport": "Macao",
+   "status": "free90",
+   "note": "Visa-free with a Macao SAR passport. No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "keta90"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "keta90"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "keta30"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "keta30"
+  },
+  {
+   "passport": "Mexico",
+   "status": "keta90"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "keta30"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "keta30"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "keta30"
+  },
+  {
+   "passport": "Morocco",
+   "status": "keta90"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Nauru (Naoero)",
+   "status": "keta30"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "keta90"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "special",
+   "note": "North Korean passports are not used for entry. North Koreans need a North/South visitation certificate from the South Korean Ministry of Unification."
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "visa"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "free90",
+   "note": "Up to 90 days in any 180 days. No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Oman",
+   "status": "keta30"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "keta30"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "keta90"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "keta30"
+  },
+  {
+   "passport": "Peru",
+   "status": "keta90"
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa",
+   "note": "Visa required. Visa-free tour groups through designated agencies are planned from September 2027."
+  },
+  {
+   "passport": "Poland",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Portugal",
+   "status": "keta90",
+   "note": "Up to 90 days in any 180 days."
+  },
+  {
+   "passport": "Qatar",
+   "status": "keta90",
+   "note": "Visa-free under the visa waiver agreement in force since 16 September 2022."
+  },
+  {
+   "passport": "Romania",
+   "status": "keta90"
+  },
+  {
+   "passport": "Russia",
+   "status": "keta60",
+   "note": "Up to 60 days per visit, and no more than 90 days in any 180 days."
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "keta90"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "keta90"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "keta90"
+  },
+  {
+   "passport": "Samoa",
+   "status": "keta30"
+  },
+  {
+   "passport": "San Marino",
+   "status": "keta30"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "keta30"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "keta90"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "keta30"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Slovakia",
+   "status": "keta90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "keta90"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "keta30"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "keta30"
+  },
+  {
+   "passport": "South Korea",
+   "status": "home",
+   "note": "South Korean citizens enter with a South Korean passport."
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "keta90"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free90",
+   "note": "Up to 90 days in any 180 days. No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Switzerland",
+   "status": "keta90"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "keta90"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "keta30"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "keta90"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "keta30"
+  },
+  {
+   "passport": "Turkey",
+   "status": "keta90"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "keta30"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "visa"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "keta90"
+  },
+  {
+   "passport": "United States",
+   "status": "free90",
+   "note": "No K-ETA needed until 31 December 2027."
+  },
+  {
+   "passport": "Uruguay",
+   "status": "keta90"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "keta30"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "keta90"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

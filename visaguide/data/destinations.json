@@ -44,6 +44,11 @@
    "id": "nz",
    "name": "New Zealand",
    "file": "data/newzealand.json"
+  },
+  {
+   "id": "kr",
+   "name": "South Korea",
+   "file": "data/southkorea.json"
   }
  ]
 }

@@ -700,6 +700,62 @@
      ]
     }
    ]
+  },
+  "kr": {
+   "manual": [
+    "South Korea",
+    "Canada",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "China",
+    "Indonesia",
+    "Philippines",
+    "North Korea",
+    "Qatar",
+    "Kuwait",
+    "Liberia"
+   ],
+   "sources": [
+    {
+     "id": "kr-visitkorea",
+     "kind": "text",
+     "url": "https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_2_1.jsp",
+     "soft": true
+    },
+    {
+     "id": "kr-mofa-visa",
+     "kind": "text",
+     "url": "https://overseas.mofa.go.kr/nz-auckland-en/wpge/m_2638/contents.do",
+     "soft": true
+    },
+    {
+     "id": "kr-govuk",
+     "kind": "text",
+     "url": "https://www.gov.uk/foreign-travel-advice/south-korea/entry-requirements",
+     "soft": true
+    },
+    {
+     "id": "kr-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_South_Korea&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_South_Korea",
+     "keywords": [
+      "k-eta",
+      "visa waiver",
+      "suspend",
+      "group"
+     ]
+    },
+    {
+     "id": "kr-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "south korea"
+     ]
+    }
+   ]
   }
  }
 }

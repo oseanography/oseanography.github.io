@@ -1,0 +1,1003 @@
+{
+ "destination": "Canada",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Canada (usually up to 6 months). An eTA (electronic travel authorization) is only needed when flying to or through a Canadian airport; it is not needed when arriving by land or sea. People who need a visitor visa need it however they arrive.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: travellers who need a visitor visa also need a transit visa to change planes in Canada, unless they qualify for the Transit Without Visa Program or the China Transit Program. eTA travellers can transit with their eTA.",
+ "sources": [
+  {
+   "title": "Government of Canada (IRCC): Entry requirements by country or territory",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html"
+  },
+  {
+   "title": "Government of Canada (IRCC): eTA for citizens of some visa-required countries",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Canada",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Canada"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Canadian citizens",
+   "colour": "#0f766e",
+   "description": "Canadian citizens enter with a Canadian passport."
+  },
+  "us": {
+   "label": "No visa or eTA",
+   "colour": "#0b5d2e",
+   "description": "US citizens need neither a visa nor an eTA."
+  },
+  "eta": {
+   "label": "eTA needed (if flying)",
+   "colour": "#2f6fd6",
+   "description": "No visa. Apply online for an eTA before flying to Canada."
+  },
+  "etacond": {
+   "label": "Visa, or eTA if eligible",
+   "colour": "#c98a12",
+   "description": "Visa required, but when flying you can apply for an eTA instead if you held a Canadian visitor visa in the past 10 years or now hold a valid US non-immigrant visa."
+  },
+  "visa": {
+   "label": "Visitor visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a Canadian visitor visa before travelling, however you arrive."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Albania",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Andorra",
+   "status": "eta"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "etacond"
+  },
+  {
+   "passport": "Argentina",
+   "status": "etacond"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Australia",
+   "status": "eta"
+  },
+  {
+   "passport": "Austria",
+   "status": "eta"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bahamas",
+   "status": "eta"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Barbados",
+   "status": "eta"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Belgium",
+   "status": "eta"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Benin",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Brazil",
+   "status": "etacond"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "eta"
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "eta",
+   "note": "Covers passports from Anguilla, Bermuda, the British Virgin Islands, the Cayman Islands, the Falkland Islands, Gibraltar, Montserrat, Pitcairn, Saint Helena and the Turks and Caicos Islands."
+  },
+  {
+   "passport": "Brunei",
+   "status": "eta"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "eta"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Canada",
+   "status": "home",
+   "note": "Canadian citizens enter with a Canadian passport."
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Chad",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Chile",
+   "status": "eta"
+  },
+  {
+   "passport": "China",
+   "status": "visa",
+   "transitVisa": true,
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Congo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "etacond"
+  },
+  {
+   "passport": "Croatia",
+   "status": "eta"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Cyprus",
+   "status": "eta"
+  },
+  {
+   "passport": "Czechia",
+   "status": "eta"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Denmark",
+   "status": "eta"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Estonia",
+   "status": "eta"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Finland",
+   "status": "eta"
+  },
+  {
+   "passport": "France",
+   "status": "eta"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Germany",
+   "status": "eta"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Greece",
+   "status": "eta"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guatemala",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "eta",
+   "note": "eTA only with a Hong Kong SAR passport."
+  },
+  {
+   "passport": "Hungary",
+   "status": "eta"
+  },
+  {
+   "passport": "Iceland",
+   "status": "eta"
+  },
+  {
+   "passport": "India",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Indonesia",
+   "status": "etacond"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ireland",
+   "status": "eta"
+  },
+  {
+   "passport": "Israel",
+   "status": "eta",
+   "note": "eTA only with a national Israeli passport. Holders of a Travel Document in Lieu of National Passport need a visa."
+  },
+  {
+   "passport": "Italy",
+   "status": "eta"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Japan",
+   "status": "eta"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kuwait",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Laos",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Latvia",
+   "status": "eta"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Libya",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "eta"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "eta"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "eta"
+  },
+  {
+   "passport": "Macao",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Macao SAR passport holders need a visitor visa."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Malaysia",
+   "status": "etacond"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Mali",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Malta",
+   "status": "eta"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Mexico",
+   "status": "etacond"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Monaco",
+   "status": "eta"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Morocco",
+   "status": "etacond"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Nauru (Naoero)",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Netherlands",
+   "status": "eta"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "eta"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Niger",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Norway",
+   "status": "eta"
+  },
+  {
+   "passport": "Oman",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Palau",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Panama",
+   "status": "etacond"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "eta"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Peru",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Philippines",
+   "status": "etacond"
+  },
+  {
+   "passport": "Poland",
+   "status": "eta"
+  },
+  {
+   "passport": "Portugal",
+   "status": "eta"
+  },
+  {
+   "passport": "Qatar",
+   "status": "eta"
+  },
+  {
+   "passport": "Romania",
+   "status": "eta",
+   "note": "eTA only with an electronic passport. Others (such as temporary passports) need a visa."
+  },
+  {
+   "passport": "Russia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "etacond"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "etacond"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "etacond"
+  },
+  {
+   "passport": "Samoa",
+   "status": "eta"
+  },
+  {
+   "passport": "San Marino",
+   "status": "eta"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Serbia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Seychelles",
+   "status": "etacond"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Singapore",
+   "status": "eta"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "eta"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "eta"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "eta"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "South Korea",
+   "status": "eta"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Spain",
+   "status": "eta"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Sweden",
+   "status": "eta"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "eta"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Taiwan",
+   "status": "eta",
+   "note": "eTA only with an ordinary passport that shows the personal ID number. Otherwise a visa is needed."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Thailand",
+   "status": "etacond"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Togo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "etacond"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Turkey",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ukraine",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "eta"
+  },
+  {
+   "passport": "United Kingdom",
+   "status": "eta"
+  },
+  {
+   "passport": "United States",
+   "status": "us",
+   "note": "US citizens need neither a visa nor an eTA. A passport is recommended; other ID works when not flying."
+  },
+  {
+   "passport": "Uruguay",
+   "status": "etacond"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Vatican City",
+   "status": "eta"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa",
+   "transitVisa": true
+  }
+ ]
+}

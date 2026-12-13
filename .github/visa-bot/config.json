@@ -564,6 +564,55 @@
      ]
     }
    ]
+  },
+  "ca": {
+   "manual": [
+    "Canada",
+    "United States",
+    "Hong Kong",
+    "Macao",
+    "Taiwan",
+    "Israel",
+    "Romania",
+    "British National (Overseas)",
+    "British Overseas Territories citizen"
+   ],
+   "sources": [
+    {
+     "id": "ca-ircc-entry",
+     "kind": "text",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+     "soft": true
+    },
+    {
+     "id": "ca-ircc-eta-x",
+     "kind": "text",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html",
+     "soft": true
+    },
+    {
+     "id": "ca-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Canada&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Canada",
+     "keywords": [
+      "eta",
+      "visa-exempt",
+      "visa exemption",
+      "visa requirement",
+      "suspend"
+     ]
+    },
+    {
+     "id": "ca-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "canada"
+     ]
+    }
+   ]
   }
  }
 }

@@ -1401,6 +1401,49 @@
      ]
     }
    ]
+  },
+  "eg": {
+   "manual": [
+    "evisa-list",
+    "approval-list",
+    "sinai-stamp"
+   ],
+   "sources": [
+    {
+     "id": "eg-official-1",
+     "kind": "text",
+     "url": "https://www.visa2egypt.gov.eg/",
+     "soft": true
+    },
+    {
+     "id": "eg-official-2",
+     "kind": "text",
+     "url": "https://english.ahram.org.eg/News/573203.aspx",
+     "soft": true
+    },
+    {
+     "id": "eg-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Egypt&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Egypt",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "e-Visa",
+      "suspend"
+     ]
+    },
+    {
+     "id": "eg-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "Egypt"
+     ]
+    }
+   ]
   }
  }
 }

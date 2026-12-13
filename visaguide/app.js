@@ -38,9 +38,12 @@ async function start() {
   const topo = await fetch("data/world-50m.json").then(r => r.json());
   world = topojson.feature(topo, topo.objects.countries).features
     .filter(f => f.properties.name !== "Antarctica");
-  for (const d of list.destinations) {
+  // The dropdown is sorted A-Z; the first destination in destinations.json stays the one shown at start.
+  const sorted = [...list.destinations].sort((a, b) => a.name.localeCompare(b.name));
+  for (const d of sorted) {
     els.destination.add(new Option(d.name, d.file));
   }
+  if (list.destinations.length) els.destination.value = list.destinations[0].file;
   els.destination.addEventListener("change", () => load(els.destination.value));
   els.search.addEventListener("input", render);
   load(els.destination.value);

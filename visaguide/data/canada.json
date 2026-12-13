@@ -1,7 +1,7 @@
 {
  "destination": "Canada",
  "lastChecked": "2026-12-13",
- "summary": "Rules for short visits to Canada (usually up to 6 months). An eTA (electronic travel authorization) is only needed when flying to or through a Canadian airport; it is not needed when arriving by land or sea. People who need a visitor visa need it however they arrive.",
+ "summary": "Rules for short visits to Canada (usually up to 6 months). An eTA (electronic travel authorization) is only needed when flying to or through a Canadian airport; it is not needed when arriving by land or sea. People who need a visitor visa need it however they arrive. US permanent residents (green card holders), whatever passport they hold, need no visa or eTA: bring your passport and green card when flying, or just the green card by land or sea from the US.",
  "transitLabel": "Transit visa needed",
  "transitNote": "Transit: travellers who need a visitor visa also need a transit visa to change planes in Canada, unless they qualify for the Transit Without Visa Program or the China Transit Program. eTA travellers can transit with their eTA.",
  "sources": [
@@ -12,6 +12,10 @@
   {
    "title": "Government of Canada (IRCC): eTA for citizens of some visa-required countries",
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html"
+  },
+  {
+   "title": "Government of Canada (IRCC): Do US permanent residents need an eTA?",
+   "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1053"
   },
   {
    "title": "Wikipedia: Visa policy of Canada",

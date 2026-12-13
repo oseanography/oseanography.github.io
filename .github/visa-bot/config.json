@@ -229,6 +229,15 @@
      "words": {
       "exempt": "No visa needed"
      }
+    },
+    {
+     "id": "uk-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "united kingdom"
+     ]
     }
    ]
   },
@@ -345,6 +354,15 @@
       "links_as_countries": true
      },
      "compat": {}
+    },
+    {
+     "id": "hk-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "hong kong"
+     ]
     }
    ]
   },
@@ -390,6 +408,15 @@
       "compact of free association",
       "border crossing card"
      ]
+    },
+    {
+     "id": "us-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "united states"
+     ]
     }
    ]
   },
@@ -428,6 +455,17 @@
       "visa exemption",
       "airport transit"
      ]
+    },
+    {
+     "id": "schengen-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "schengen",
+      "ireland",
+      "cyprus"
+     ]
     }
    ]
   },
@@ -463,6 +501,15 @@
       "tdac",
       "electronic travel",
       "eta"
+     ]
+    },
+    {
+     "id": "th-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "thailand"
      ]
     }
    ]

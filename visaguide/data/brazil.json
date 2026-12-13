@@ -6,6 +6,10 @@
  "transitNote": "Transit: changing planes in Brazil without leaving the international area does not need a visa.",
  "sources": [
   {
+   "title": "Vialto Partners: Brazil visa exemption for Chinese nationals extended to 31 Dec 2028",
+   "url": "https://vialtopartners.com/regional-alerts/brazil-immigration-visa-exemption-for-chinese-nationals-reciprocity-extension"
+  },
+  {
    "title": "Ministry of Foreign Affairs of Brazil (Itamaraty): Quadro geral de regime de vistos (8 April 2025)",
    "url": "https://cop30.br/pt-br/servicos-da-cop30/visto/2025-04_quadrogeral-regime-de-vistos_pt.pdf/@@download/file"
   },
@@ -226,7 +230,8 @@
   },
   {
    "passport": "China",
-   "status": "visa",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days per stay (not extendable) for tourism, business, transit, family visits and events, from 11 May 2026 until 31 December 2028 (reciprocal arrangement). Ordinary passports.",
    "label": "China (mainland)"
   },
   {

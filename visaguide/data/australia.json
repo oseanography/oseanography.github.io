@@ -37,9 +37,9 @@
    "description": "Australian citizens must enter with an Australian passport and are not eligible for an ETA."
   },
   "nz": {
-   "label": "Visa on arrival (NZ citizens)",
+   "label": "Free visa on arrival (NZ citizens)",
    "colour": "#0b5d2e",
-   "description": "New Zealand citizens get a Special Category Visa on arrival."
+   "description": "New Zealand citizens get a free Special Category Visa on arrival."
   },
   "both": {
    "label": "eVisitor or ETA",
@@ -578,7 +578,7 @@
   {
    "passport": "New Zealand",
    "status": "nz",
-   "note": "New Zealand citizens get a Special Category Visa on arrival, which lets them live and work in Australia."
+   "note": "New Zealand citizens get a free Special Category Visa on arrival, which lets them live and work in Australia."
   },
   {
    "passport": "Nicaragua",

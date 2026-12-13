@@ -59,6 +59,11 @@
    "id": "ae",
    "name": "United Arab Emirates",
    "file": "data/uae.json"
+  },
+  {
+   "id": "in",
+   "name": "India",
+   "file": "data/india.json"
   }
  ]
 }

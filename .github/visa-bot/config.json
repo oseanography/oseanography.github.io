@@ -862,6 +862,52 @@
      ]
     }
    ]
+  },
+  "in": {
+   "manual": [
+    "India",
+    "Nepal",
+    "Bhutan",
+    "Maldives",
+    "Japan",
+    "South Korea",
+    "United Arab Emirates",
+    "Pakistan",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Hong Kong",
+    "Macao",
+    "China"
+   ],
+   "sources": [
+    {
+     "id": "in-evisa",
+     "kind": "text",
+     "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+     "soft": true
+    },
+    {
+     "id": "in-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_India&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_India",
+     "keywords": [
+      "e-visa",
+      "visa on arrival",
+      "suspend",
+      "exempt"
+     ]
+    },
+    {
+     "id": "in-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "india"
+     ]
+    }
+   ]
   }
  }
 }

@@ -6,16 +6,12 @@
  "transitNote": "Transit: changing planes in Egypt within 48 hours without leaving the airport does not normally need a visa. Afghan, Lebanese, Palestinian and Filipino travellers must stay airside and take the same or the first connecting flight. Iranian citizens need a transit visa.",
  "sources": [
   {
-   "title": "Egypt e-Visa portal (visa2egypt.gov.eg)",
-   "url": "https://www.visa2egypt.gov.eg/"
+   "title": "Egypt e-Visa portal: FAQ with the list of eligible nationalities",
+   "url": "https://visa2egypt.gov.eg/eVisa/FAQ"
   },
   {
    "title": "Ahram Online: 118 nationalities qualify for visas on arrival (21 July 2026)",
    "url": "https://english.ahram.org.eg/News/573203.aspx"
-  },
-  {
-   "title": "Pakistan Observer: Egypt e-Visa list of 78 countries (May 2025)",
-   "url": "https://pakobserver.net/egypt-set-to-launch-on-arrival-e-visa-heres-list-of-eligible-countries/"
   },
   {
    "title": "Wikipedia: Visa policy of Egypt",
@@ -438,7 +434,7 @@
   },
   {
    "passport": "Kazakhstan",
-   "status": "evisa"
+   "status": "visa"
   },
   {
    "passport": "Kenya",
@@ -875,7 +871,7 @@
   },
   {
    "passport": "Vietnam",
-   "status": "visa"
+   "status": "evisa"
   },
   {
    "passport": "Yemen",

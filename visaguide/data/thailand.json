@@ -1,0 +1,895 @@
+{
+ "destination": "Thailand",
+ "lastChecked": "2026-12-12",
+ "summary": "Rules for short visits to Thailand, in force since 15 September 2026, when the 60-day visa-free stay ended. The 30-day and 15-day visa exemptions are for tourism only. A 30-day stay can be extended once by 30 days at an immigration office. Entries over land on a visa exemption are limited to two a year, except for citizens of Brunei, Indonesia, Malaysia and Singapore. Every foreign visitor must fill in the free Thailand Digital Arrival Card (TDAC) online before arriving. Thailand's planned electronic travel authorisation (ETA) has not started as of December 2026.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Airside transit: most travellers can change planes in Thailand without a visa if they stay in the international transit area. Pakistani citizens need a transit visa.",
+ "sources": [
+  {
+   "title": "Thai Ministry of Foreign Affairs: press briefing summary, 3 September 2026 (visa exemption changes)",
+   "url": "https://www.mfa.go.th/en/content/pb-summary-03092026-en"
+  },
+  {
+   "title": "Royal Thai Government Gazette: 30-day visa exemption order (Thai, PDF)",
+   "url": "https://ratchakitcha.soc.go.th/documents/128703.pdf"
+  },
+  {
+   "title": "Vialto Partners: Thailand visa exemption changes effective 15 September 2026 (country lists)",
+   "url": "https://vialtopartners.com/regional-alerts/thailand-immigration-changes-to-visa-exemption-scheme-effective-15-september-2026"
+  },
+  {
+   "title": "Thailand Digital Arrival Card (official site)",
+   "url": "https://tdac.immigration.go.th/"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Thailand",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Thailand"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Thai citizens",
+   "colour": "#0f766e",
+   "description": "Thai citizens enter with a Thai passport."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#0b5d2e",
+   "description": "Bilateral agreement: no visa for up to 90 days."
+  },
+  "free30": {
+   "label": "Visa-free 30 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 30 days."
+  },
+  "free15": {
+   "label": "Visa-free 15 days",
+   "colour": "#5f9e2f",
+   "description": "No visa for up to 15 days, tourism only."
+  },
+  "free14": {
+   "label": "Visa-free 14 days",
+   "colour": "#8a9a1f",
+   "description": "Bilateral agreement: no visa for up to 14 days."
+  },
+  "voa": {
+   "label": "Visa on arrival",
+   "colour": "#c98a12",
+   "description": "Visa on arrival for up to 15 days (2,000 baht)."
+  },
+  "unknown": {
+   "label": "Status unknown",
+   "colour": "#8a919c",
+   "description": "Not named in Thailand's published lists."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a Thai visa (e-Visa) before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "visa"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "visa"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "visa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free90"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "free30"
+  },
+  {
+   "passport": "Austria",
+   "status": "free30"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "voa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "free30"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "visa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "voa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free30"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "free30"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "visa"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free90"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "unknown",
+   "note": "Status unknown. Travellers are advised to consult a Royal Thai Embassy or Consulate."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "unknown",
+   "note": "Status unknown. Travellers are advised to consult a Royal Thai Embassy or Consulate."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free30"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free30"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "free14"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free30"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free90"
+  },
+  {
+   "passport": "China",
+   "status": "free30",
+   "note": "Visa-free under a bilateral agreement.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "visa"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "visa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free30"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free30"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free30"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free30"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "free30"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "free30"
+  },
+  {
+   "passport": "Finland",
+   "status": "free30"
+  },
+  {
+   "passport": "France",
+   "status": "free30"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free30"
+  },
+  {
+   "passport": "Germany",
+   "status": "free30"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "free30"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free30",
+   "note": "Visa-free with a Hong Kong SAR passport (bilateral agreement)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free30"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free30"
+  },
+  {
+   "passport": "India",
+   "status": "free30"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free30"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free30"
+  },
+  {
+   "passport": "Israel",
+   "status": "free30"
+  },
+  {
+   "passport": "Italy",
+   "status": "free30"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free30"
+  },
+  {
+   "passport": "Jordan",
+   "status": "free30"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free30"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "free30"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "free30"
+  },
+  {
+   "passport": "Laos",
+   "status": "free30"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free30"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free30"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free30"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free30"
+  },
+  {
+   "passport": "Macao",
+   "status": "free30",
+   "note": "Visa-free with a Macao SAR passport (bilateral agreement)."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free30"
+  },
+  {
+   "passport": "Maldives",
+   "status": "free30"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "free30"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "free15"
+  },
+  {
+   "passport": "Mexico",
+   "status": "visa"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free30"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "free14",
+   "note": "Visa-free only when arriving at an international airport."
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Nauru (Naoero)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free30"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free30"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "visa"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "unknown",
+   "note": "Status unknown. Travellers are advised to consult a Royal Thai Embassy or Consulate."
+  },
+  {
+   "passport": "Norway",
+   "status": "free30"
+  },
+  {
+   "passport": "Oman",
+   "status": "free30"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "visa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Peru",
+   "status": "free90"
+  },
+  {
+   "passport": "Philippines",
+   "status": "free30"
+  },
+  {
+   "passport": "Poland",
+   "status": "free30"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free30"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free30"
+  },
+  {
+   "passport": "Romania",
+   "status": "free30"
+  },
+  {
+   "passport": "Russia",
+   "status": "free30"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "visa"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "free30"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "voa"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free15"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free30"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free30"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free30"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "free30"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free30"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free30"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free30"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "free30"
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "home",
+   "note": "Thai citizens enter with a Thai passport."
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "free30"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "free30"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free30"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free30"
+  },
+  {
+   "passport": "United Kingdom",
+   "status": "free30"
+  },
+  {
+   "passport": "United States",
+   "status": "free30"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "visa"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "free30"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

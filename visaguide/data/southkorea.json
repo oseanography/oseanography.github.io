@@ -40,9 +40,9 @@
  ],
  "statuses": {
   "home": {
-   "label": "South Korean citizens",
+   "label": "ROK citizens",
    "colour": "#0f766e",
-   "description": "South Korean citizens enter with a South Korean passport."
+   "description": "ROK citizens enter with an ROK passport."
   },
   "free6m": {
    "label": "Visa-free 6 months, no K-ETA",
@@ -789,7 +789,7 @@
   {
    "passport": "South Korea",
    "status": "home",
-   "note": "South Korean citizens enter with a South Korean passport."
+   "note": "ROK citizens enter with an ROK passport."
   },
   {
    "passport": "South Sudan",

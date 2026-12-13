@@ -908,6 +908,52 @@
      ]
     }
    ]
+  },
+  "tw": {
+   "manual": [
+    "Taiwan",
+    "Hong Kong",
+    "Macao",
+    "China",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Russia"
+   ],
+   "sources": [
+    {
+     "id": "tw-boca-exempt",
+     "kind": "text",
+     "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+     "soft": true
+    },
+    {
+     "id": "tw-boca-tac",
+     "kind": "text",
+     "url": "https://www.boca.gov.tw/cp-220-1885-b6ae7-2.html",
+     "soft": true
+    },
+    {
+     "id": "tw-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Taiwan&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Taiwan",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "trial",
+      "suspend"
+     ]
+    },
+    {
+     "id": "tw-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "taiwan"
+     ]
+    }
+   ]
   }
  }
 }

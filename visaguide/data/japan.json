@@ -56,11 +56,6 @@
    "colour": "#8a9a1f",
    "description": "No visa for up to 15 days."
   },
-  "unknown": {
-   "label": "Status unknown",
-   "colour": "#8a919c",
-   "description": "Not named in Japan's published list."
-  },
   "visa": {
    "label": "Visa required",
    "colour": "#c4352b",
@@ -620,8 +615,7 @@
   },
   {
    "passport": "Northern Cyprus",
-   "status": "unknown",
-   "note": "Status unknown. Travellers are advised to consult an Embassy or Consulate of Japan."
+   "status": "visa"
   },
   {
    "passport": "Norway",

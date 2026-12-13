@@ -31,10 +31,13 @@ const norm = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase
 const wordStart = (name, q) => (" " + norm(name).replace(/[()\-]/g, " ")).includes(" " + q);
 
 async function start() {
-  const list = await fetch("data/destinations.json").then(r => r.json());
-  aliases = await fetch("data/aliases.json").then(r => r.json()).catch(() => ({}));
-  codes = await fetch("data/codes.json").then(r => r.json()).catch(() => ({}));
-  mapNames = await fetch("data/map-names.json").then(r => r.json()).catch(() => ({}));
+  // Data files change often: "no-cache" makes the browser check for a newer copy each visit,
+  // so files updated together (e.g. a renamed passport) never mix old and new versions.
+  const fresh = { cache: "no-cache" };
+  const list = await fetch("data/destinations.json", fresh).then(r => r.json());
+  aliases = await fetch("data/aliases.json", fresh).then(r => r.json()).catch(() => ({}));
+  codes = await fetch("data/codes.json", fresh).then(r => r.json()).catch(() => ({}));
+  mapNames = await fetch("data/map-names.json", fresh).then(r => r.json()).catch(() => ({}));
   const topo = await fetch("data/world-50m.json").then(r => r.json());
   world = topojson.feature(topo, topo.objects.countries).features
     .filter(f => f.properties.name !== "Antarctica");
@@ -50,7 +53,7 @@ async function start() {
 }
 
 async function load(file) {
-  data = await fetch(file).then(r => r.json());
+  data = await fetch(file, { cache: "no-cache" }).then(r => r.json());
   activeStatus = null;
   els.summary.textContent = data.summary;
   els.checked.textContent = `Last checked: ${data.lastChecked}.`;

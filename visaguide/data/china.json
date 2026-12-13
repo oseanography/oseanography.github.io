@@ -18,10 +18,6 @@
    "url": "https://en.nia.gov.cn/n147413/c183100/content.html"
   },
   {
-   "title": "Wikipedia (Chinese): Mainland Travel Permit for Hong Kong and Macao Residents (Non-Chinese)",
-   "url": "https://zh.wikipedia.org/wiki/%E6%B8%AF%E6%BE%B3%E5%B1%85%E6%B0%91%E4%BE%86%E5%BE%80%E5%85%A7%E5%9C%B0%E9%80%9A%E8%A1%8C%E8%AD%89%EF%BC%88%E9%9D%9E%E4%B8%AD%E5%9C%8B%E7%B1%8D%EF%BC%89"
-  },
-  {
    "title": "Wikipedia: Visa policy of mainland China",
    "url": "https://en.wikipedia.org/wiki/Visa_policy_of_mainland_China"
   },
@@ -432,7 +428,7 @@
   {
    "passport": "Hong Kong",
    "status": "permit",
-   "note": "Hong Kong SAR passports cannot be used to enter mainland China. Chinese citizens who are Hong Kong residents use a Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證, \"Home Return Permit\"). Hong Kong and Macao permanent residents who are not Chinese citizens can apply for a Mainland Travel Permit for Hong Kong and Macao Residents (Non-Chinese) (港澳居民來往內地通行證（非中國籍）), which allows multiple entries with stays of up to 90 days; otherwise they follow the rules for the passport they hold."
+   "note": "Hong Kong SAR passports cannot be used to enter mainland China. Instead, travellers must use a Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證) to enter Chinese Mainland."
   },
   {
    "passport": "Hungary",
@@ -562,7 +558,7 @@
   {
    "passport": "Macao",
    "status": "permit",
-   "note": "Macao SAR passports cannot be used to enter mainland China. Chinese citizens who are Macao residents use a Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證, \"Home Return Permit\"). Hong Kong and Macao permanent residents who are not Chinese citizens can apply for a Mainland Travel Permit for Hong Kong and Macao Residents (Non-Chinese) (港澳居民來往內地通行證（非中國籍）), which allows multiple entries with stays of up to 90 days; otherwise they follow the rules for the passport they hold."
+   "note": "Macao SAR passports cannot be used to enter mainland China. Instead, travellers must use a Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證) to enter Chinese Mainland."
   },
   {
    "passport": "Madagascar",

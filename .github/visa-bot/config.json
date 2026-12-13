@@ -613,6 +613,50 @@
      ]
     }
    ]
+  },
+  "au": {
+   "manual": [
+    "Australia",
+    "New Zealand",
+    "Hong Kong",
+    "Taiwan",
+    "British National (Overseas)"
+   ],
+   "sources": [
+    {
+     "id": "au-homeaffairs-eta",
+     "kind": "text",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+     "soft": true
+    },
+    {
+     "id": "au-homeaffairs-evisitor",
+     "kind": "text",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+     "soft": true
+    },
+    {
+     "id": "au-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Australia&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Australia",
+     "keywords": [
+      "evisitor",
+      "electronic travel authority",
+      "eta",
+      "eligible"
+     ]
+    },
+    {
+     "id": "au-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "australia"
+     ]
+    }
+   ]
   }
  }
 }

@@ -34,6 +34,11 @@
    "id": "ca",
    "name": "Canada",
    "file": "data/canada.json"
+  },
+  {
+   "id": "au",
+   "name": "Australia",
+   "file": "data/australia.json"
   }
  ]
 }

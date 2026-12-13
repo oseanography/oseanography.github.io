@@ -30,7 +30,7 @@
   "home": {
    "label": "Canadian citizens",
    "colour": "#0f766e",
-   "description": "Canadian citizens enter with a Canadian passport."
+   "description": "Canadian citizens must enter with a Canadian passport and are not eligible for an eTA."
   },
   "us": {
    "label": "No visa or eTA",
@@ -209,7 +209,7 @@
   {
    "passport": "Canada",
    "status": "home",
-   "note": "Canadian citizens enter with a Canadian passport."
+   "note": "Canadian citizens must enter with a Canadian passport and are not eligible for an eTA."
   },
   {
    "passport": "Cape Verde",

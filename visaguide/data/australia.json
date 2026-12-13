@@ -161,6 +161,10 @@
    "status": "visa"
   },
   {
+   "passport": "British citizens / United Kingdom",
+   "status": "both"
+  },
+  {
    "passport": "British National (Overseas)",
    "status": "eta",
    "note": "ETA only. The eVisitor is for British citizens."
@@ -832,10 +836,6 @@
   {
    "passport": "United Arab Emirates",
    "status": "visa"
-  },
-  {
-   "passport": "United Kingdom",
-   "status": "both"
   },
   {
    "passport": "United States",

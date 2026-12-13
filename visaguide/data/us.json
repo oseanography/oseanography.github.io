@@ -198,6 +198,11 @@
    "transitVisa": true
   },
   {
+   "passport": "British citizens / United Kingdom",
+   "status": "esta",
+   "note": "British citizens with the unrestricted right of abode in the UK, Channel Islands or Isle of Man."
+  },
+  {
    "passport": "British National (Overseas)",
    "status": "visa",
    "note": "BN(O) passports are not eligible for ESTA.",
@@ -1039,11 +1044,6 @@
    "passport": "United Arab Emirates",
    "status": "visa",
    "transitVisa": true
-  },
-  {
-   "passport": "United Kingdom",
-   "status": "esta",
-   "note": "British citizens with the unrestricted right of abode in the UK, Channel Islands or Isle of Man."
   },
   {
    "passport": "United States",

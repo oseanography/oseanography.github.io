@@ -148,6 +148,11 @@
    "status": "nzeta"
   },
   {
+   "passport": "British citizens / United Kingdom",
+   "status": "nzeta6m",
+   "note": "Visa-free for up to 6 months with an NZeTA, for British citizens and other British passport holders with the right to live permanently in the UK."
+  },
+  {
    "passport": "British National (Overseas)",
    "status": "nzeta",
    "note": "NZeTA for Hong Kong residents with a BN(O) passport."
@@ -823,11 +828,6 @@
   {
    "passport": "United Arab Emirates",
    "status": "nzeta"
-  },
-  {
-   "passport": "United Kingdom",
-   "status": "nzeta6m",
-   "note": "Visa-free for up to 6 months with an NZeTA, for British citizens and other British passport holders with the right to live permanently in the UK."
   },
   {
    "passport": "United States",

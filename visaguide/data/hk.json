@@ -189,6 +189,11 @@
    "status": "free90"
   },
   {
+   "passport": "British citizens / United Kingdom",
+   "status": "free180",
+   "note": "British citizens with a British passport."
+  },
+  {
    "passport": "British National (Overseas)",
    "status": "notrecog",
    "note": "BN(O) passports are not accepted for entering Hong Kong since 31 January 2021. A Hong Kong ID card with the right of abode (or right to land) is required instead."
@@ -916,11 +921,6 @@
   {
    "passport": "United Arab Emirates",
    "status": "free30"
-  },
-  {
-   "passport": "United Kingdom",
-   "status": "free180",
-   "note": "British citizens with a British passport."
   },
   {
    "passport": "United States",

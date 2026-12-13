@@ -26,9 +26,9 @@
  "Saint Helena": "British Overseas Territories citizen",
  "S. Geo. and the Is.": "British Overseas Territories citizen",
  "Turks and Caicos Is.": "British Overseas Territories citizen",
- "Guernsey": "United Kingdom",
- "Jersey": "United Kingdom",
- "Isle of Man": "United Kingdom",
+ "Guernsey": "British citizens / United Kingdom",
+ "Jersey": "British citizens / United Kingdom",
+ "Isle of Man": "British citizens / United Kingdom",
  "American Samoa": "United States",
  "Guam": "United States",
  "N. Mariana Is.": "United States",
@@ -52,5 +52,6 @@
  "Ashmore and Cartier Is.": "Australia",
  "Indian Ocean Ter.": "Australia",
  "Heard I. and McDonald Is.": "Australia",
- "Åland": "Finland"
+ "Åland": "Finland",
+ "United Kingdom": "British citizens / United Kingdom"
 }

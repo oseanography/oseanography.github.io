@@ -150,6 +150,11 @@
    "status": "eta"
   },
   {
+   "passport": "British citizens / United Kingdom",
+   "status": "free",
+   "note": "British citizens must travel on a UK passport, or on a foreign passport with a certificate of entitlement to the right of abode. They cannot get an ETA."
+  },
+  {
    "passport": "British National (Overseas)",
    "status": "free",
    "note": "BN(O) passport holders do not need an ETA. There is also a BN(O) route to live in the UK."
@@ -890,11 +895,6 @@
   {
    "passport": "United Arab Emirates",
    "status": "eta"
-  },
-  {
-   "passport": "United Kingdom",
-   "status": "free",
-   "note": "British citizens must travel on a UK passport, or on a foreign passport with a certificate of entitlement to the right of abode. They cannot get an ETA."
   },
   {
    "passport": "United States",

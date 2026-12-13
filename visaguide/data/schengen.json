@@ -159,6 +159,10 @@
    "status": "free"
   },
   {
+   "passport": "British citizens / United Kingdom",
+   "status": "free"
+  },
+  {
    "passport": "British National (Overseas)",
    "status": "free"
   },
@@ -851,10 +855,6 @@
   },
   {
    "passport": "United Arab Emirates",
-   "status": "free"
-  },
-  {
-   "passport": "United Kingdom",
    "status": "free"
   },
   {

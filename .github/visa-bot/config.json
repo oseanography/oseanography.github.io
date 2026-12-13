@@ -657,6 +657,49 @@
      ]
     }
    ]
+  },
+  "nz": {
+   "manual": [
+    "New Zealand",
+    "Australia",
+    "United Kingdom",
+    "Hong Kong",
+    "British National (Overseas)",
+    "Macao",
+    "Taiwan",
+    "Portugal",
+    "Greece",
+    "Kuwait"
+   ],
+   "sources": [
+    {
+     "id": "nz-inz-waiver",
+     "kind": "text",
+     "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+     "soft": true
+    },
+    {
+     "id": "nz-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_New_Zealand&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_New_Zealand",
+     "keywords": [
+      "visa waiver",
+      "nzeta",
+      "suspend",
+      "levy"
+     ]
+    },
+    {
+     "id": "nz-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "new zealand"
+     ]
+    }
+   ]
   }
  }
 }

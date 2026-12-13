@@ -39,6 +39,11 @@
    "id": "au",
    "name": "Australia",
    "file": "data/australia.json"
+  },
+  {
+   "id": "nz",
+   "name": "New Zealand",
+   "file": "data/newzealand.json"
   }
  ]
 }

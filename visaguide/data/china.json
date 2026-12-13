@@ -1,0 +1,989 @@
+{
+ "destination": "China (mainland)",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to mainland China (tourism, business, visiting family and friends, exchanges, transit). Hong Kong and Macao have their own rules. Visa-free stays count from 00:00 the day after arrival. Transit: most passport holders can stay up to 24 hours without a visa if they stay at the airport and fly on within 24 hours; 55 nationalities can stay up to 240 hours (10 days) visa-free in transit to a third country through designated ports of entry. Hainan Island: 59 nationalities can visit Hainan for up to 30 days visa-free.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "24-hour transit: most passport holders can change planes in mainland China within 24 hours without a visa, with a confirmed onward ticket. 240-hour transit visa-free (55 countries) covers stays of up to 10 days on the way to a third country or region.",
+ "sources": [
+  {
+   "title": "National Immigration Administration (NIA): Unilateral visa-free policy for 49 countries extended to 31 December 2028 (1 December 2026)",
+   "url": "https://www.nia.gov.cn/n741440/n741577/c1829757/content.html"
+  },
+  {
+   "title": "Ministry of Foreign Affairs of China, Consular Service: Mutual visa exemption agreements (updated 29 May 2026)",
+   "url": "https://cs.mfa.gov.cn/zggmcgx/cgqzapecswlxk/ylb/202607/t20260716_11984014.html"
+  },
+  {
+   "title": "National Immigration Administration (NIA): 240-hour visa-free transit extended to 55 countries",
+   "url": "https://en.nia.gov.cn/n147413/c183100/content.html"
+  },
+  {
+   "title": "Wikipedia: Visa policy of mainland China",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_mainland_China"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Chinese citizens",
+   "colour": "#0f766e",
+   "description": "Chinese citizens enter with a PRC passport or travel document."
+  },
+  "permit": {
+   "label": "Travel permit needed",
+   "colour": "#2f5fb3",
+   "description": "This passport is not used to enter mainland China; residents enter with a Mainland Travel Permit."
+  },
+  "free90": {
+   "label": "Visa-free 90 days (agreement)",
+   "colour": "#0b5d2e",
+   "description": "No visa for up to 90 days under a mutual visa exemption agreement."
+  },
+  "free60": {
+   "label": "Visa-free 60 days (agreement)",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 60 days under a mutual visa exemption agreement."
+  },
+  "free30": {
+   "label": "Visa-free 30 days (agreement)",
+   "colour": "#3f9a3a",
+   "description": "No visa for up to 30 days under a mutual visa exemption agreement."
+  },
+  "uni30": {
+   "label": "Visa-free 30 days (until 2028)",
+   "colour": "#5f9e2f",
+   "description": "No visa for up to 30 days under China's unilateral visa-free policy, which runs until 31 December 2028."
+  },
+  "free15": {
+   "label": "Visa-free 15 days",
+   "colour": "#8a9a1f",
+   "description": "No visa for up to 15 days."
+  },
+  "transit240": {
+   "label": "Visa required; 240-hour transit visa-free",
+   "colour": "#c98a12",
+   "description": "A visa is needed to visit, but you can stay up to 240 hours (10 days) without a visa when transiting to a third country or region."
+  },
+  "notrecog": {
+   "label": "Passport not recognised",
+   "colour": "#6b4fa0",
+   "description": "This passport is not accepted for entry to mainland China."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a Chinese visa before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Argentina",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Armenia",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Australia",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Austria",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Bahrain",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Belarus",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Belgium",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (British citizen passports only)."
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "notrecog",
+   "note": "The BN(O) passport is not recognised for entry to mainland China. Hong Kong residents who are Chinese citizens use a Home Return Permit instead."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "visa",
+   "note": "The visa-free and 240-hour transit rules for the UK cover British citizens only; BOTC passport holders need a visa (Wikipedia)."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free15",
+   "note": "Visa-free for up to 15 days."
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "China",
+   "status": "home",
+   "note": "Chinese citizens enter with a PRC passport (or other PRC travel document).",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "visa"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "visa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Czechia",
+   "status": "transit240",
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free30",
+   "note": "The visa waiver agreement is listed as covering ordinary passports, but Ecuador has suspended it for Chinese citizens; check with a Chinese embassy before travelling."
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Finland",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "France",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Germany",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Grenada",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Guatemala",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "permit",
+   "note": "Hong Kong SAR passports cannot be used to enter mainland China. Instead, travellers must use a Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證), or a PRC Travel Permit issued by a Chinese diplomatic mission abroad, to enter Chinese Mainland."
+  },
+  {
+   "passport": "Hungary",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Iceland",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "India",
+   "status": "visa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "transit240",
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Israel",
+   "status": "visa"
+  },
+  {
+   "passport": "Italy",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa",
+   "note": "China does not recognise Kosovo; check with a Chinese embassy whether a Kosovo passport is accepted."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Lithuania",
+   "status": "transit240",
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Macao",
+   "status": "permit",
+   "note": "Macao SAR passports cannot be used to enter mainland China. Instead, travellers must use a Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證), or a PRC Travel Permit issued by a Chinese diplomatic mission abroad, to enter Chinese Mainland."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Maldives",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "free60",
+   "note": "Visa-free for up to 60 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Mexico",
+   "status": "transit240",
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "New Zealand",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa",
+   "note": "Northern Cyprus passports are not recognised by China."
+  },
+  {
+   "passport": "Norway",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Oman",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "visa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Peru",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa"
+  },
+  {
+   "passport": "Poland",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Portugal",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Qatar",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Romania",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Russia",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Slovakia",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Slovenia",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Sweden",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Switzerland",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "permit",
+   "note": "Taiwan (ROC) passports are not accepted. Residents of Taiwan enter with a Mainland Travel Permit for Taiwan Residents (台灣居民來往大陸通行證), which some ports can issue on arrival, or with a PRC Travel Permit issued by a Chinese diplomatic mission abroad."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "transit240",
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "United States",
+   "status": "transit240",
+   "note": "Visa needed to visit. Visa-free transit for up to 240 hours (10 days) when travelling on to a third country or region with a confirmed onward ticket, through designated ports of entry."
+  },
+  {
+   "passport": "Uruguay",
+   "status": "uni30",
+   "note": "Visa-free for up to 30 days until 31 December 2028 (unilateral visa-free policy)."
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days under a mutual visa exemption agreement."
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "visa"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

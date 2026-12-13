@@ -1,0 +1,941 @@
+{
+ "destination": "Turkey",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Turkey (Türkiye) for tourism or business. Your passport should be valid for at least 6 months from arrival (and at least 60 days beyond your stay). Visa-exempt stays are usually limited to 90 days in any 180 days. Many nationalities can get an e-Visa online at evisa.gov.tr before travel; buy it only from the official site.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: changing planes in Turkey without leaving the airport's international transit area does not need a visa.",
+ "sources": [
+  {
+   "title": "Ministry of Foreign Affairs of Türkiye: Visa information for foreigners",
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+  },
+  {
+   "title": "Republic of Türkiye official e-Visa site",
+   "url": "https://www.evisa.gov.tr/en/"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Turkey",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Turkey"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Turkish citizens",
+   "colour": "#0f766e",
+   "description": "Turkish citizens enter freely."
+  },
+  "trnc": {
+   "label": "Visa-exempt",
+   "colour": "#14532d",
+   "description": "No visa needed, no stated time limit."
+  },
+  "free90": {
+   "label": "Visa-exempt 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days in any 180 days."
+  },
+  "free60": {
+   "label": "Visa-exempt 60 days",
+   "colour": "#4d962f",
+   "description": "No visa for up to 60 days."
+  },
+  "free30": {
+   "label": "Visa-exempt 30 days",
+   "colour": "#7a9a1f",
+   "description": "No visa for up to 30 days."
+  },
+  "evisa": {
+   "label": "e-Visa",
+   "colour": "#2f5fb3",
+   "description": "Apply online for an e-Visa before travelling."
+  },
+  "evisacond": {
+   "label": "Visa, or e-Visa if eligible",
+   "colour": "#c98a12",
+   "description": "e-Visa only with certain visas or residence permits; otherwise a visa from a Turkish mission."
+  },
+  "age": {
+   "label": "Depends on age",
+   "colour": "#8b5cf6",
+   "description": "Visa-exempt for younger and older travellers; others need a visa. See the card."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa at a Turkish embassy or consulate before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Albania",
+   "status": "free90"
+  },
+  {
+   "passport": "Algeria",
+   "status": "age",
+   "note": "Under 15 or over 50: visa-exempt for 90 days. Aged 15 to 50: visa needed."
+  },
+  {
+   "passport": "Andorra",
+   "status": "free90"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "evisa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free90"
+  },
+  {
+   "passport": "Armenia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Australia",
+   "status": "free90"
+  },
+  {
+   "passport": "Austria",
+   "status": "free90"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Bahamas",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "free90"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Barbados",
+   "status": "evisa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "free30"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Belize",
+   "status": "free90"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free90"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free90"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free90"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days (tourism). British citizen passports only."
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "evisa",
+   "note": "BN(O) passport holders need a visa, but can get a 3-month multiple-entry e-Visa online. Hong Kong SAR passport holders are visa-exempt for 90 days."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "visa",
+   "note": "The visa exemption covers British citizen passports only. BOTC passports are not on the e-Visa or exemption lists, so a visa from a Turkish mission is needed."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free30"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free90"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free90"
+  },
+  {
+   "passport": "China",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days since 2 January 2026.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free90"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free30"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "evisa",
+   "note": "Republic of Cyprus passport holders need a visa (e-Visa or a Turkish mission). Visas are no longer issued at the border since 2 January 2026."
+  },
+  {
+   "passport": "Czechia",
+   "status": "free90"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free90"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free90"
+  },
+  {
+   "passport": "Egypt",
+   "status": "evisacond",
+   "note": "Under 15 or over 45: e-Visa without extra conditions. Aged 15 to 45: 30-day e-Visa only with a valid Schengen, US, UK or Irish visa or residence permit and a flight with Turkish Airlines, AJet, Pegasus, EgyptAir or Air Cairo."
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free90"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "evisa"
+  },
+  {
+   "passport": "Finland",
+   "status": "free90"
+  },
+  {
+   "passport": "France",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Germany",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Grenada",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free90"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "free90"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days (HKSAR passports). Document of Identity for Visa Purposes holders must apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Iceland",
+   "status": "free90"
+  },
+  {
+   "passport": "India",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free30"
+  },
+  {
+   "passport": "Iran",
+   "status": "free90"
+  },
+  {
+   "passport": "Iraq",
+   "status": "age",
+   "note": "Under 15 or over 50: visa-exempt for 90 days. Aged 15 to 50: visa needed."
+  },
+  {
+   "passport": "Ireland",
+   "status": "free90"
+  },
+  {
+   "passport": "Israel",
+   "status": "free90"
+  },
+  {
+   "passport": "Italy",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "evisa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "free90"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free90"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days within 6 months (tourism or transit)."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "free90"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "free90"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free90"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "free90"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "age",
+   "note": "Under 16 or over 45: visa-exempt for 90 days. Aged 16 to 45: visa needed."
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free90"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Macao",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days (Macao SAR passports)."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free90"
+  },
+  {
+   "passport": "Maldives",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "evisa",
+   "note": "30-day single-entry e-Visa, or a 90-day multiple-entry visa from a Turkish mission."
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Monaco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days for tourism only."
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa",
+   "note": "Visa required for ordinary passports from 7 December 2026 (previously visa-exempt)."
+  },
+  {
+   "passport": "Morocco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "free90"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "trnc",
+   "note": "Visa-exempt with no stated time limit."
+  },
+  {
+   "passport": "Norway",
+   "status": "free90"
+  },
+  {
+   "passport": "Oman",
+   "status": "free90"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Panama",
+   "status": "free90"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free90"
+  },
+  {
+   "passport": "Peru",
+   "status": "free90"
+  },
+  {
+   "passport": "Philippines",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Poland",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Portugal",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Qatar",
+   "status": "free90"
+  },
+  {
+   "passport": "Romania",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Russia",
+   "status": "free60",
+   "note": "Visa-exempt for 60 days."
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "evisa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "free90"
+  },
+  {
+   "passport": "Senegal",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Serbia",
+   "status": "free90"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free90"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "evisa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free90"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid national ID card can be used instead of a passport."
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "evisacond",
+   "note": "Visa needed, but a 1-month single-entry e-Visa is possible if you meet the conditions (e.g. a valid Schengen, US, UK or Irish visa or residence permit)."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free30"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "evisa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free90"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "free90"
+  },
+  {
+   "passport": "Turkey",
+   "status": "home",
+   "note": "Turkish citizens enter freely."
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days. A valid biometric ID card can be used instead of a passport when travelling directly from Ukraine."
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free90"
+  },
+  {
+   "passport": "United States",
+   "status": "free90"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free90"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "free90"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free90"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free90"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "evisa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "evisacond",
+   "note": "e-Visa only if you hold a valid Schengen, US, UK or Irish visa or residence permit (other conditions such as a return ticket, hotel booking and enough funds may apply). Otherwise apply for a visa at a Turkish mission."
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

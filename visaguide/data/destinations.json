@@ -69,6 +69,11 @@
    "id": "tw",
    "name": "Taiwan",
    "file": "data/taiwan.json"
+  },
+  {
+   "id": "tr",
+   "name": "Turkey",
+   "file": "data/turkey.json"
   }
  ]
 }

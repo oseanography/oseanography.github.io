@@ -1184,6 +1184,48 @@
      ]
     }
    ]
+  },
+  "br": {
+   "manual": [
+    "Brazil",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Taiwan",
+    "Kosovo",
+    "United States",
+    "Canada",
+    "Australia"
+   ],
+   "sources": [
+    {
+     "id": "br-official-1",
+     "kind": "text",
+     "url": "https://www.gov.br/pt-br/servicos/obter-visto-para-viajar-ao-brasil",
+     "soft": true
+    },
+    {
+     "id": "br-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Brazil&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Brazil",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "e-Visa",
+      "suspend"
+     ]
+    },
+    {
+     "id": "br-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "brazil"
+     ]
+    }
+   ]
   }
  }
 }

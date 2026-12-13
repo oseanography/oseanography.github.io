@@ -1,0 +1,924 @@
+{
+ "destination": "Brazil",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Brazil (tourism, business, visiting family). Visa-exempt visitors can usually stay up to 90 days, which the Federal Police can extend once to 180 days in a year. Your passport must be valid on arrival. Citizens of Mercosur and associated countries can enter with a national ID card. Everyone else needs a visit visa (VIVIS), applied for online through a Brazilian consulate.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: changing planes in Brazil without leaving the international area does not need a visa.",
+ "sources": [
+  {
+   "title": "Vialto Partners: Brazil visa exemption for Chinese nationals extended to 31 Dec 2028",
+   "url": "https://vialtopartners.com/regional-alerts/brazil-immigration-visa-exemption-for-chinese-nationals-reciprocity-extension"
+  },
+  {
+   "title": "Ministry of Foreign Affairs of Brazil (Itamaraty): Quadro geral de regime de vistos (8 April 2025)",
+   "url": "https://cop30.br/pt-br/servicos-da-cop30/visto/2025-04_quadrogeral-regime-de-vistos_pt.pdf/@@download/file"
+  },
+  {
+   "title": "Gov.br: Get a visa to travel to Brazil",
+   "url": "https://www.gov.br/pt-br/servicos/obter-visto-para-viajar-ao-brasil"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Brazil",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Brazil"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Brazilian citizens",
+   "colour": "#0f766e",
+   "description": "Brazilian citizens enter freely."
+  },
+  "free90": {
+   "label": "Visa-exempt 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days."
+  },
+  "free60": {
+   "label": "Visa-exempt 60 days",
+   "colour": "#4d962f",
+   "description": "No visa for up to 60 days."
+  },
+  "free30": {
+   "label": "Visa-exempt 30 days",
+   "colour": "#7a9a1f",
+   "description": "No visa for up to 30 days."
+  },
+  "evisa": {
+   "label": "e-Visa",
+   "colour": "#2f5fb3",
+   "description": "Apply online for an e-visa before travelling."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visit visa through a Brazilian consulate before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free90"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free90"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days. A national ID card can be used instead of a passport (Mercosur agreement)."
+  },
+  {
+   "passport": "Armenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Australia",
+   "status": "evisa",
+   "note": "Visa needed since 10 April 2025, but you can apply online for an e-visa (valid up to 5 years, stays of up to 90 days)."
+  },
+  {
+   "passport": "Austria",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free90"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "free90"
+  },
+  {
+   "passport": "Belarus",
+   "status": "free90"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Belize",
+   "status": "free90"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days. A national ID card can be used instead of a passport (Mercosur agreement)."
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free90"
+  },
+  {
+   "passport": "Botswana",
+   "status": "free90"
+  },
+  {
+   "passport": "Brazil",
+   "status": "home",
+   "note": "Brazilian citizens enter freely."
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days."
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days, extendable by a further 90 (Brazil's list says \"United Kingdom\"; BN(O) coverage from Wikipedia)."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free90",
+   "note": "Brazil's list says \"United Kingdom\"; that it covers BOTC passports is an assumption, so check with a Brazilian consulate before travelling."
+  },
+  {
+   "passport": "Brunei",
+   "status": "visa"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "evisa",
+   "note": "Visa needed since 10 April 2025, but you can apply online for an e-visa (valid up to 5 years, stays of up to 90 days)."
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days. A national ID card can be used instead of a passport (Mercosur agreement)."
+  },
+  {
+   "passport": "China",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days per stay (not extendable) for tourism, business, transit, family visits and events, from 11 May 2026 until 31 December 2028 (reciprocal arrangement). Ordinary passports.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days. A national ID card can be used instead of a passport (Mercosur agreement)."
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free90"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Czechia",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "free60",
+   "note": "Visa-exempt for 60 days."
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days. A national ID card can be used instead of a passport (Mercosur agreement)."
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free90"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "free90"
+  },
+  {
+   "passport": "Finland",
+   "status": "free90"
+  },
+  {
+   "passport": "France",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Germany",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Grenada",
+   "status": "free90"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free90"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "free90"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "free90"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days (HKSAR passports)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free90"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free90"
+  },
+  {
+   "passport": "India",
+   "status": "visa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free30"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free90"
+  },
+  {
+   "passport": "Israel",
+   "status": "free90"
+  },
+  {
+   "passport": "Italy",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "free90"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free30"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa",
+   "note": "Visa needed, for stays of up to 90 days."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "visa"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free90"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Macao",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days (Macao SAR passports)."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free90"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free90"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free90"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free90"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Morocco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "free90"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "free90"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "free90"
+  },
+  {
+   "passport": "Oman",
+   "status": "visa"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "free90"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days. A national ID card can be used instead of a passport (Mercosur agreement)."
+  },
+  {
+   "passport": "Peru",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days. A national ID card can be used instead of a passport (Mercosur agreement)."
+  },
+  {
+   "passport": "Philippines",
+   "status": "free90"
+  },
+  {
+   "passport": "Poland",
+   "status": "free90"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free90"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free90"
+  },
+  {
+   "passport": "Romania",
+   "status": "free90"
+  },
+  {
+   "passport": "Russia",
+   "status": "free90"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free90"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "free90"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "free90"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free90"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free30"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "free90"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free90"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "free90"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "visa",
+   "note": "Visa needed: a visit visa valid up to 5 years, for stays of up to 90 days (180 days a year)."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free90"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free90"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "free90"
+  },
+  {
+   "passport": "Turkey",
+   "status": "free90"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days in any 180 days."
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free90"
+  },
+  {
+   "passport": "United States",
+   "status": "evisa",
+   "note": "Visa needed since 10 April 2025, but you can apply online for an e-visa (valid up to 5 years, stays of up to 90 days)."
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days. A national ID card can be used instead of a passport (Mercosur agreement)."
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free90"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free60",
+   "note": "Visa-exempt for 60 days. A national ID card can be used; Venezuelan passports expired within the last 5 years are accepted."
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

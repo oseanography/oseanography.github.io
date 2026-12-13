@@ -1270,6 +1270,49 @@
      ]
     }
    ]
+  },
+  "id": {
+   "manual": [
+    "Indonesia",
+    "South Africa",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Hong Kong",
+    "Macao",
+    "Taiwan",
+    "China",
+    "Israel"
+   ],
+   "sources": [
+    {
+     "id": "id-official-1",
+     "kind": "text",
+     "url": "https://www.imigrasi.go.id/faq/visa?lang=en-US",
+     "soft": true
+    },
+    {
+     "id": "id-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Indonesia&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Indonesia",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "e-Visa",
+      "suspend"
+     ]
+    },
+    {
+     "id": "id-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "indonesia"
+     ]
+    }
+   ]
   }
  }
 }

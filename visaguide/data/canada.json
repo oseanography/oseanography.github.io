@@ -80,11 +80,13 @@
   },
   {
    "passport": "Antigua and Barbuda",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Argentina",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Armenia",
@@ -163,7 +165,8 @@
   },
   {
    "passport": "Brazil",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "British citizens / United Kingdom",
@@ -253,7 +256,8 @@
   },
   {
    "passport": "Costa Rica",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Croatia",
@@ -431,7 +435,8 @@
   },
   {
    "passport": "Indonesia",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Iran",
@@ -564,7 +569,8 @@
   },
   {
    "passport": "Malaysia",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Maldives",
@@ -597,7 +603,8 @@
   },
   {
    "passport": "Mexico",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Micronesia",
@@ -625,7 +632,8 @@
   },
   {
    "passport": "Morocco",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Mozambique",
@@ -716,7 +724,8 @@
   },
   {
    "passport": "Panama",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Papua New Guinea",
@@ -734,7 +743,8 @@
   },
   {
    "passport": "Philippines",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Poland",
@@ -765,15 +775,18 @@
   },
   {
    "passport": "Saint Kitts and Nevis",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Saint Lucia",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Saint Vincent and the Grenadines",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Samoa",
@@ -805,7 +818,8 @@
   },
   {
    "passport": "Seychelles",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Sierra Leone",
@@ -896,7 +910,8 @@
   },
   {
    "passport": "Thailand",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Timor-Leste",
@@ -915,7 +930,8 @@
   },
   {
    "passport": "Trinidad and Tobago",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Tunisia",
@@ -958,7 +974,8 @@
   },
   {
    "passport": "Uruguay",
-   "status": "etacond"
+   "status": "etacond",
+   "note": "eTA instead of a visa only if flying in and you either held a Canadian visitor visa in the past 10 years or hold a valid US non-immigrant visa now. Otherwise, or if arriving by land or sea, you need a visa."
   },
   {
    "passport": "Uzbekistan",

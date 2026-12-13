@@ -163,8 +163,8 @@
   },
   {
    "passport": "British National (Overseas)",
-   "status": "free90",
-   "note": "Visa-exempt for 90 days."
+   "status": "visa",
+   "note": "Visa required. Wikipedia lists BN(O) as visa-free for 90 days, but Morocco's exemption covers British citizens only. Check with a Moroccan consulate or embassy before travelling."
   },
   {
    "passport": "British Overseas Territories citizen",

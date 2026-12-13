@@ -1,0 +1,881 @@
+{
+ "destination": "Singapore",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Singapore. Everyone, including visa-exempt travellers, must submit the free SG Arrival Card (with health declaration) online within 3 days before arriving. Your passport must be valid for at least 6 months, and you need an onward or return ticket and enough funds. The officer decides the length of stay on arrival; whether a nationality gets 90 or 30 days is from secondary sources. Visa applications are made through a local contact, a strategic partner or a Singapore mission.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: changing planes at Changi without passing immigration does not need a visa.",
+ "sources": [
+  {
+   "title": "Immigration & Checkpoints Authority (ICA): Check if you need an entry visa",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements/visitors-from-assessment-level-i"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Singapore",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Singapore"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Singapore citizens",
+   "colour": "#0f766e",
+   "description": "Singapore citizens enter freely."
+  },
+  "free90": {
+   "label": "Visa-exempt 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days."
+  },
+  "free30": {
+   "label": "Visa-exempt 30 days",
+   "colour": "#5f9e2f",
+   "description": "No visa for up to 30 days."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "free30"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free30"
+  },
+  {
+   "passport": "Angola",
+   "status": "free30"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free30"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free30"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Australia",
+   "status": "free30"
+  },
+  {
+   "passport": "Austria",
+   "status": "free90"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free30"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "free30"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "free30"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Belgium",
+   "status": "free90"
+  },
+  {
+   "passport": "Belize",
+   "status": "free30"
+  },
+  {
+   "passport": "Benin",
+   "status": "free30"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "free30"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free30"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free30"
+  },
+  {
+   "passport": "Botswana",
+   "status": "free30"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free30"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free90"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days (90 days with proof of permanent UK residence, per Wikipedia)."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free30",
+   "note": "Not on Singapore's visa-required list, so visa-exempt. Stay length for BOTC passports isn't stated officially; usually 30 days."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free30"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free90"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "free30"
+  },
+  {
+   "passport": "Burundi",
+   "status": "free30"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "free30"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "free30"
+  },
+  {
+   "passport": "Canada",
+   "status": "free30"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "free30"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "free30"
+  },
+  {
+   "passport": "Chad",
+   "status": "free30"
+  },
+  {
+   "passport": "Chile",
+   "status": "free30"
+  },
+  {
+   "passport": "China",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days under the mutual visa exemption in force since 9 February 2024. PRC Travel Document holders need a visa.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free30"
+  },
+  {
+   "passport": "Comoros",
+   "status": "free30"
+  },
+  {
+   "passport": "Congo",
+   "status": "free30"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free30"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "free30"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free90"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free90"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "free30"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free90"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "free30"
+  },
+  {
+   "passport": "Dominica",
+   "status": "free30"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "free30"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free30"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free30"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "free30"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "free30"
+  },
+  {
+   "passport": "Estonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "free30"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "free30"
+  },
+  {
+   "passport": "Fiji",
+   "status": "free30"
+  },
+  {
+   "passport": "Finland",
+   "status": "free90"
+  },
+  {
+   "passport": "France",
+   "status": "free90"
+  },
+  {
+   "passport": "Gabon",
+   "status": "free30"
+  },
+  {
+   "passport": "Gambia",
+   "status": "free30"
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Germany",
+   "status": "free90"
+  },
+  {
+   "passport": "Ghana",
+   "status": "free30"
+  },
+  {
+   "passport": "Greece",
+   "status": "free90"
+  },
+  {
+   "passport": "Grenada",
+   "status": "free30"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free30"
+  },
+  {
+   "passport": "Guinea",
+   "status": "free30"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "free30"
+  },
+  {
+   "passport": "Guyana",
+   "status": "free30"
+  },
+  {
+   "passport": "Haiti",
+   "status": "free30"
+  },
+  {
+   "passport": "Honduras",
+   "status": "free30"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days (HKSAR passports). Document of Identity (DI) holders need a visa."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free90"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free90"
+  },
+  {
+   "passport": "India",
+   "status": "visa",
+   "note": "Visa needed. A 96-hour visa-free transit is possible when flying to or from a third country with a valid visa or long-term pass (at least 1 month) from Australia, Canada, Germany, Japan, New Zealand, Switzerland, the UK or the US."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free30"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free90"
+  },
+  {
+   "passport": "Israel",
+   "status": "free30"
+  },
+  {
+   "passport": "Italy",
+   "status": "free90"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "free30"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "free30"
+  },
+  {
+   "passport": "Japan",
+   "status": "free30"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Kenya",
+   "status": "free30"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "free30"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "free30"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Laos",
+   "status": "free30"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free90"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "free30"
+  },
+  {
+   "passport": "Liberia",
+   "status": "free30"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free90"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free90"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free90"
+  },
+  {
+   "passport": "Macao",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days (Macao SAR passports). Macao Travel Permit holders need a visa."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "free30"
+  },
+  {
+   "passport": "Malawi",
+   "status": "free30"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free30"
+  },
+  {
+   "passport": "Maldives",
+   "status": "free30"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "free90"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "free30"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "free30"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "free30"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free30"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "free30"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Monaco",
+   "status": "free30"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free30"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "free30"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "free30"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "free30"
+  },
+  {
+   "passport": "Namibia",
+   "status": "free30"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "free30"
+  },
+  {
+   "passport": "Nepal",
+   "status": "free30"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free90"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free30"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "free30"
+  },
+  {
+   "passport": "Niger",
+   "status": "free30"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free30"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa",
+   "note": "Not recognised by Singapore; a visa on another passport may be needed. Check with ICA."
+  },
+  {
+   "passport": "Norway",
+   "status": "free90"
+  },
+  {
+   "passport": "Oman",
+   "status": "free30"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "free30"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa",
+   "note": "Palestinian Authority passports need a visa."
+  },
+  {
+   "passport": "Panama",
+   "status": "free30"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "free30"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free30"
+  },
+  {
+   "passport": "Peru",
+   "status": "free30"
+  },
+  {
+   "passport": "Philippines",
+   "status": "free30"
+  },
+  {
+   "passport": "Poland",
+   "status": "free90"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free90"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free30"
+  },
+  {
+   "passport": "Romania",
+   "status": "free90"
+  },
+  {
+   "passport": "Russia",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Rwanda",
+   "status": "free30"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free30"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "free30"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "free30"
+  },
+  {
+   "passport": "Samoa",
+   "status": "free30"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free30"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "free30"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "free30"
+  },
+  {
+   "passport": "Senegal",
+   "status": "free30"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free30"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free30"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "free30"
+  },
+  {
+   "passport": "Singapore",
+   "status": "home",
+   "note": "Singapore citizens enter freely."
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "free30"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "free30"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free90"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "free30"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "free30"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free90"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free90"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Tanzania",
+   "status": "free30"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free30"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "free30"
+  },
+  {
+   "passport": "Togo",
+   "status": "free30"
+  },
+  {
+   "passport": "Tonga",
+   "status": "free30"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free30"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Turkey",
+   "status": "free30"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "free30"
+  },
+  {
+   "passport": "Uganda",
+   "status": "free30"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days. Temporary UAE passports need a visa."
+  },
+  {
+   "passport": "United States",
+   "status": "free90"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free30"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa",
+   "note": "Visa needed, but you can enter visa-free for up to 96 hours when in transit to or from a third country (Visa-Free Transit Facility), leaving by air."
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "free30"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free30"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free30"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "free30"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "free30"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "free30"
+  }
+ ]
+}

@@ -67,7 +67,7 @@
    "description": "No visa for up to 15 days."
   },
   "transit240": {
-   "label": "Visa required; 240-hour transit visa-free",
+   "label": "Visa; 240h transit visa-free",
    "colour": "#c98a12",
    "description": "A visa is needed to visit, but you can stay up to 240 hours (10 days) without a visa when transiting to a third country or region."
   },
@@ -202,7 +202,7 @@
   {
    "passport": "British National (Overseas)",
    "status": "notrecog",
-   "note": "The BN(O) passport is not recognised for entry to mainland China. Hong Kong residents who are Chinese citizens use a Home Return Permit instead."
+   "note": "The BN(O) passport is not recognised for entry to mainland China. Hong Kong residents who are Chinese citizens use a Mainland Travel Permit for Hong Kong and Macao Residents instead."
   },
   {
    "passport": "British Overseas Territories citizen",

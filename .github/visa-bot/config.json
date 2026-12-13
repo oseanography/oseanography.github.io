@@ -38,7 +38,7 @@
   "russian federation": "Russia",
   "syrian arab republic": "Syria",
   "east timor": "Timor-Leste",
-  "turkiye": "Turkey",
+  "turkiye": "Türkiye (Turkey)",
   "holy see": "Vatican City",
   "viet nam": "Vietnam",
   "cabo verde": "Cape Verde",
@@ -95,7 +95,8 @@
   "the sovereign base areas of akrotiri and dhekelia": "British Overseas Territories citizen",
   "sovereign base areas of akrotiri and dhekelia": "British Overseas Territories citizen",
   "turks and caicos islands": "British Overseas Territories citizen",
-  "congo (democratic republic of)": "DR Congo"
+  "congo (democratic republic of)": "DR Congo",
+  "turkey": "Türkiye (Turkey)"
  },
  "ignore": [
   "stateless",
@@ -957,7 +958,7 @@
   },
   "tr": {
    "manual": [
-    "Turkey",
+    "Türkiye (Turkey)",
     "Northern Cyprus",
     "Cyprus",
     "Hong Kong",
@@ -1010,7 +1011,7 @@
     "British Overseas Territories citizen",
     "Brazil",
     "Russia",
-    "Turkey",
+    "Türkiye (Turkey)",
     "Ukraine",
     "Peru"
    ],

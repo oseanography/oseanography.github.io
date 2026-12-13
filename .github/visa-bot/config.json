@@ -1487,6 +1487,48 @@
      ]
     }
    ]
+  },
+  "ar": {
+   "manual": [
+    "us-visa-rule",
+    "mercosur-id"
+   ],
+   "sources": [
+    {
+     "id": "ar-official-1",
+     "kind": "text",
+     "url": "https://www.argentina.travel/novedades/argentina-visa-who-needs-to-apply-for-tourism-travel-what-are-the-requirements-and-how-to-apply",
+     "soft": true
+    },
+    {
+     "id": "ar-official-2",
+     "kind": "text",
+     "url": "https://cnyor.cancilleria.gob.ar/en/visas-2",
+     "soft": true
+    },
+    {
+     "id": "ar-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Argentina&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Argentina",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "e-Visa",
+      "suspend"
+     ]
+    },
+    {
+     "id": "ar-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "Argentina"
+     ]
+    }
+   ]
   }
  }
 }

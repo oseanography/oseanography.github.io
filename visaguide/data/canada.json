@@ -166,6 +166,10 @@
    "status": "etacond"
   },
   {
+   "passport": "British citizens / United Kingdom",
+   "status": "eta"
+  },
+  {
    "passport": "British National (Overseas)",
    "status": "eta"
   },
@@ -945,10 +949,6 @@
   },
   {
    "passport": "United Arab Emirates",
-   "status": "eta"
-  },
-  {
-   "passport": "United Kingdom",
    "status": "eta"
   },
   {

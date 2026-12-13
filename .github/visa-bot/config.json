@@ -53,8 +53,8 @@
   "united republic of tanzania": "Tanzania",
   "united states of america": "United States",
   "usa": "United States",
-  "united kingdom of great britain and northern ireland": "United Kingdom",
-  "british citizens": "United Kingdom",
+  "united kingdom of great britain and northern ireland": "British citizens / United Kingdom",
+  "british citizens": "British citizens / United Kingdom",
   "british overseas territories citizens": "British Overseas Territories citizen",
   "british national (overseas)": "British National (Overseas)",
   "venezuela (biometric)": "Venezuela",
@@ -123,7 +123,7 @@
  "destinations": {
   "uk": {
    "manual": [
-    "United Kingdom",
+    "British citizens / United Kingdom",
     "Ireland",
     "British National (Overseas)",
     "British Overseas Territories citizen",
@@ -381,7 +381,7 @@
     "Turkmenistan",
     "Taiwan",
     "Israel",
-    "United Kingdom"
+    "British citizens / United Kingdom"
    ],
    "sources": [
     {
@@ -662,7 +662,7 @@
    "manual": [
     "New Zealand",
     "Australia",
-    "United Kingdom",
+    "British citizens / United Kingdom",
     "Hong Kong",
     "British National (Overseas)",
     "Macao",

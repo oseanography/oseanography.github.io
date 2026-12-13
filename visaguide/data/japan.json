@@ -163,6 +163,11 @@
    "note": "Visa-free only with an ICAO-compliant ePassport (since 30 September 2023)."
   },
   {
+   "passport": "British citizens / United Kingdom",
+   "status": "free6m",
+   "note": "Visa-free for 90 days; can be extended to 6 months at a regional immigration bureau before the 90 days run out."
+  },
+  {
    "passport": "British National (Overseas)",
    "status": "free90",
    "note": "Visa-free for 90 days for BN(O) passport holders with the right of residence in Hong Kong."
@@ -854,11 +859,6 @@
    "passport": "United Arab Emirates",
    "status": "free90",
    "note": "Visa-free only with an ICAO-compliant ePassport (since 1 November 2022)."
-  },
-  {
-   "passport": "United Kingdom",
-   "status": "free6m",
-   "note": "Visa-free for 90 days; can be extended to 6 months at a regional immigration bureau before the 90 days run out."
   },
   {
    "passport": "United States",

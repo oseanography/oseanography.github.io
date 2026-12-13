@@ -1,0 +1,882 @@
+{
+ "destination": "Morocco",
+ "lastChecked": "2026-12-13",
+ "summary": "Rules for short visits to Morocco. Your passport must be valid for the length of your stay (6 months is recommended). Travellers who need a visa can apply at a Moroccan consulate, and some nationalities can apply online for an e-Visa at acces-maroc.ma, including many holders of a valid Schengen, UK or US visa or residence permit.",
+ "transitLabel": "Airside transit visa needed",
+ "transitNote": "Transit: changing planes in Morocco without leaving the international transit area does not normally need a visa.",
+ "sources": [
+  {
+   "title": "Moroccan consular portal: visa regime (consulat.ma)",
+   "url": "https://www.consulat.ma/"
+  },
+  {
+   "title": "Morocco e-Visa / AEVM portal (acces-maroc.ma)",
+   "url": "https://www.acces-maroc.ma/"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Morocco",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Morocco"
+  },
+  {
+   "title": "City Tours Morocco: visa guide (list checked against the consular list, Oct 2026)",
+   "url": "https://citytoursmorocco.com/morocco-visa-guide"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Moroccan citizens",
+   "colour": "#0f766e",
+   "description": "Moroccan citizens enter freely."
+  },
+  "free90": {
+   "label": "Visa-exempt 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days."
+  },
+  "free60": {
+   "label": "Visa-exempt 60 days",
+   "colour": "#4d962f",
+   "description": "No visa for up to 60 days."
+  },
+  "free30": {
+   "label": "Visa-exempt 30 days",
+   "colour": "#7a9a1f",
+   "description": "No visa for up to 30 days."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa (or e-Visa where eligible) before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days since 15 August 2026."
+  },
+  {
+   "passport": "Algeria",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days. Algerian citizens may face extra checks on arrival."
+  },
+  {
+   "passport": "Andorra",
+   "status": "free90"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "visa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free90"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "free90"
+  },
+  {
+   "passport": "Austria",
+   "status": "free90"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "free90"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "free90"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "visa"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free90"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "visa"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free90"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days (British citizens)."
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "visa",
+   "note": "Visa required. Wikipedia lists BN(O) as visa-free for 90 days, but Morocco's exemption covers British citizens only. Check with a Moroccan consulate or embassy before travelling."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "visa",
+   "note": "The UK exemption covers British citizens only, so BOTC passport holders need a visa."
+  },
+  {
+   "passport": "Brunei",
+   "status": "visa"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free90"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "free90"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free90"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "free90"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free90"
+  },
+  {
+   "passport": "China",
+   "status": "free90",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free90"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days, but apply online for an electronic travel authorisation (AEVM) before travelling."
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "visa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free90"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free90"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free90"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "free60"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free90"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "visa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa"
+  },
+  {
+   "passport": "Finland",
+   "status": "free90"
+  },
+  {
+   "passport": "France",
+   "status": "free90"
+  },
+  {
+   "passport": "Gabon",
+   "status": "free90"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa"
+  },
+  {
+   "passport": "Germany",
+   "status": "free90"
+  },
+  {
+   "passport": "Ghana",
+   "status": "free90"
+  },
+  {
+   "passport": "Greece",
+   "status": "free90"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days, but apply online for an electronic travel authorisation (AEVM) before travelling."
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free30",
+   "note": "Visa-exempt for 30 days (HKSAR passports)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free90"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free90"
+  },
+  {
+   "passport": "India",
+   "status": "visa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free90"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free90"
+  },
+  {
+   "passport": "Israel",
+   "status": "visa"
+  },
+  {
+   "passport": "Italy",
+   "status": "free90"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa",
+   "note": "Visa required since 1 September 2024 (exemption cancelled)."
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free90"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "free90"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free90"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free90"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free90"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free90"
+  },
+  {
+   "passport": "Macao",
+   "status": "free90"
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free90"
+  },
+  {
+   "passport": "Maldives",
+   "status": "free30"
+  },
+  {
+   "passport": "Mali",
+   "status": "free90",
+   "note": "Visa-exempt for 90 days, but apply online for an electronic travel authorisation (AEVM) before travelling."
+  },
+  {
+   "passport": "Malta",
+   "status": "free90"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free90"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "visa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "home",
+   "note": "Moroccan citizens enter freely."
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free90"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa"
+  },
+  {
+   "passport": "Niger",
+   "status": "free90"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "visa"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "free90"
+  },
+  {
+   "passport": "Oman",
+   "status": "free90"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "visa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Peru",
+   "status": "free90"
+  },
+  {
+   "passport": "Philippines",
+   "status": "free90"
+  },
+  {
+   "passport": "Poland",
+   "status": "free90"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free90"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free90"
+  },
+  {
+   "passport": "Romania",
+   "status": "free90"
+  },
+  {
+   "passport": "Russia",
+   "status": "free90"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "free90"
+  },
+  {
+   "passport": "Senegal",
+   "status": "free90"
+  },
+  {
+   "passport": "Serbia",
+   "status": "visa"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "visa"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free90"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free90"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free90"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "visa"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "free90"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "free90"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "free90"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "visa"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free90"
+  },
+  {
+   "passport": "United States",
+   "status": "free90"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "visa"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "visa"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

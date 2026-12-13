@@ -114,6 +114,11 @@
    "id": "za",
    "name": "South Africa",
    "file": "data/southafrica.json"
+  },
+  {
+   "id": "ma",
+   "name": "Morocco",
+   "file": "data/morocco.json"
   }
  ]
 }

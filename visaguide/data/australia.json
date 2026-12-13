@@ -34,7 +34,7 @@
   "home": {
    "label": "Australian citizens",
    "colour": "#0f766e",
-   "description": "Australian citizens enter with an Australian passport."
+   "description": "Australian citizens must enter with an Australian passport and are not eligible for an ETA."
   },
   "nz": {
    "label": "Visa on arrival (NZ citizens)",
@@ -98,7 +98,7 @@
   {
    "passport": "Australia",
    "status": "home",
-   "note": "Australian citizens enter with an Australian passport."
+   "note": "Australian citizens must enter with an Australian passport and are not eligible for an ETA."
   },
   {
    "passport": "Austria",

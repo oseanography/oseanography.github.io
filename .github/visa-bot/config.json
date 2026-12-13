@@ -1356,6 +1356,51 @@
      ]
     }
    ]
+  },
+  "ma": {
+   "manual": [
+    "Morocco",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Hong Kong",
+    "Macao",
+    "China",
+    "Taiwan",
+    "Algeria",
+    "Mali",
+    "Guinea",
+    "Congo"
+   ],
+   "sources": [
+    {
+     "id": "ma-official-1",
+     "kind": "text",
+     "url": "https://www.acces-maroc.ma/",
+     "soft": true
+    },
+    {
+     "id": "ma-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Morocco&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Morocco",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "e-Visa",
+      "suspend"
+     ]
+    },
+    {
+     "id": "ma-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "morocco"
+     ]
+    }
+   ]
   }
  }
 }

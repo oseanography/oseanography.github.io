@@ -49,6 +49,11 @@
    "id": "kr",
    "name": "South Korea",
    "file": "data/southkorea.json"
+  },
+  {
+   "id": "cn",
+   "name": "China (mainland)",
+   "file": "data/china.json"
   }
  ]
 }

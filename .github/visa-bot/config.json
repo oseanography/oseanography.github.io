@@ -756,6 +756,62 @@
      ]
     }
    ]
+  },
+  "cn": {
+   "manual": [
+    "China",
+    "Hong Kong",
+    "Macao",
+    "Taiwan",
+    "British National (Overseas)",
+    "British Overseas Territories citizen",
+    "Brunei",
+    "Ecuador",
+    "Kosovo",
+    "Northern Cyprus"
+   ],
+   "sources": [
+    {
+     "id": "cn-nia-unilateral",
+     "kind": "text",
+     "url": "https://www.nia.gov.cn/n741440/n741577/c1829757/content.html",
+     "soft": true
+    },
+    {
+     "id": "cn-mfa-mutual",
+     "kind": "text",
+     "url": "https://cs.mfa.gov.cn/zggmcgx/cgqzapecswlxk/ylb/202607/t20260716_11984014.html",
+     "soft": true
+    },
+    {
+     "id": "cn-nia-240h",
+     "kind": "text",
+     "url": "https://en.nia.gov.cn/n147413/c183100/content.html",
+     "soft": true
+    },
+    {
+     "id": "cn-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_mainland_China&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_mainland_China",
+     "keywords": [
+      "unilateral",
+      "visa-free",
+      "240-hour",
+      "mutual",
+      "suspend"
+     ]
+    },
+    {
+     "id": "cn-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "china"
+     ]
+    }
+   ]
   }
  }
 }

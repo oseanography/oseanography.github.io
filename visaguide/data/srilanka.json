@@ -381,8 +381,8 @@
   },
   {
    "passport": "Hong Kong",
-   "status": "eta",
-   "note": "Apply for an ETA online before travelling, then get a visa on arrival at Bandaranaike International Airport for up to 30 days (Hong Kong Government, April 2026). Hong Kong is not on the free ETA list, so the standard fee applies."
+   "status": "freeeta",
+   "note": "Free ETA for 30 days. Hong Kong SAR passports are covered as Chinese citizens: when applying, select China as nationality, because Hong Kong is not an option. Visa on arrival at Bandaranaike International Airport after an online ETA (Hong Kong Government, April 2026)."
   },
   {
    "passport": "Hungary",
@@ -500,7 +500,8 @@
   },
   {
    "passport": "Macao",
-   "status": "eta"
+   "status": "freeeta",
+   "note": "Free ETA for 30 days. Macao SAR passports are covered as Chinese citizens: when applying, select China as nationality, because Macao is not an option."
   },
   {
    "passport": "Madagascar",

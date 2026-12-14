@@ -50,3 +50,6 @@ main { display:flex; flex-direction:column; }
 main.searching #filters { display:none; }
 main.searching .map-wrap { order:1; }
 main.searching .about { order:2; }
+main.overview .count, main.overview .results, main.overview .about { display:none; }
+.chip.legend { cursor:default; }
+input:disabled { background:#eef0f3; }

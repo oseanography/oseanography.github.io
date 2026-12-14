@@ -1,6 +1,7 @@
 // Visa Guide: loads a list of destinations, then the data file for the chosen one.
 // To add a new destination: create data/<id>.json in the same format as data/uk.json,
-// then add it to data/destinations.json (with its "region"). No code changes needed.
+// then add it to data/destinations.json (with its "region"). No code changes needed: the start page map
+// colours it automatically (destinations made of several places also need a line in _destinationShapes, map-names.json).
 
 const els = {
   destination: document.getElementById("destination"),
@@ -14,13 +15,15 @@ const els = {
   transit: document.getElementById("transit"),
   map: document.getElementById("map"),
   tip: document.getElementById("tip"),
+  caption: document.querySelector(".map-wrap figcaption"),
 };
 
 let world = null;           // map shapes, loaded once
 let mapNames = {};          // map shape name -> passport name (data/map-names.json)
 let picked = null;          // passport chosen by clicking the map
 
-let data = null;            // the currently loaded destination file
+let data = null;            // the currently loaded destination file (null = start page coverage map)
+let destinations = [];      // data/destinations.json
 let activeStatus = null;    // null = show all
 let aliases = {};           // other names for each passport, from data/aliases.json
 let codes = {};             // three-letter passport codes, from data/codes.json
@@ -43,7 +46,9 @@ async function start() {
     .filter(f => f.properties.name !== "Antarctica");
   // The dropdown is grouped by continent ("region" in destinations.json), each group sorted A-Z.
   // A destination with no region goes in an "Other" group at the end.
-  // The first destination in destinations.json stays the one shown at start.
+  // The first option, "World map", is the start page: a map of every destination covered so far.
+  destinations = list.destinations;
+  els.destination.append(new Option("World map: all destinations", ""));
   const regions = ["Asia", "Americas", "Europe", "Africa", "Oceania"];
   const sorted = [...list.destinations].sort((a, b) => a.name.localeCompare(b.name));
   for (const r of [...regions, "Other"]) {
@@ -51,17 +56,37 @@ async function start() {
     if (!items.length) continue;
     const group = document.createElement("optgroup");
     group.label = r;
-    for (const d of items) group.append(new Option(d.name, d.file));
+    for (const d of items) group.append(new Option(d.name, d.id));
     els.destination.append(group);
   }
-  if (list.destinations.length) els.destination.value = list.destinations[0].file;
-  els.destination.addEventListener("change", () => load(els.destination.value));
-  els.search.addEventListener("input", render);
-  load(els.destination.value);
+  // Each destination has its own link, e.g. /visaguide/#jp opens Japan; no "#..." opens the start page.
+  els.destination.addEventListener("change", () => {
+    const id = els.destination.value;
+    history.pushState(null, "", id ? "#" + id : location.pathname + location.search);
+    route();
+  });
+  window.addEventListener("popstate", route);
+  els.search.addEventListener("input", () => { if (data) render(); });
+  route();
+}
+
+// Show the destination named in the link (#id), or the coverage map if there is none.
+function route() {
+  const d = destinations.find(d => d.id === location.hash.slice(1));
+  els.destination.value = d ? d.id : "";
+  if (d) load(d.file); else showCoverage();
 }
 
 async function load(file) {
-  data = await fetch(file, { cache: "no-cache" }).then(r => r.json());
+  const loaded = await fetch(file, { cache: "no-cache" }).then(r => r.json());
+  if (destinations.find(d => d.id === els.destination.value)?.file !== file) return;  // picked another one meanwhile
+  data = loaded;
+  picked = null;
+  els.search.value = "";
+  els.search.disabled = false;
+  els.search.placeholder = "Type a country/territory/issuing authority, e.g. Japan";
+  document.querySelector("main").classList.remove("overview");
+  els.caption.textContent = "Click a country to see its details below. Click it again to clear.";
   activeStatus = null;
   els.summary.textContent = data.summary;
   els.checked.textContent = `Last checked: ${data.lastChecked}.`;
@@ -78,6 +103,43 @@ async function load(file) {
   render();
 }
 
+// ---------- Start page: coverage map ----------
+// Covered destinations are coloured, everything else stays grey. Click a coloured place to open it.
+const COVERED = "#2f6fd6";
+
+// Which map shapes belong to a destination: listed in map-names.json (_destinationShapes) for
+// destinations made of several places (e.g. the Schengen area), otherwise the shape with the same name.
+function shapesFor(d) {
+  const listed = (mapNames._destinationShapes || {})[d.id];
+  if (listed) return listed;
+  const labels = mapNames._mapLabels || {};
+  return world.map(f => f.properties.name).filter(n => n === d.name || labels[n] === d.name);
+}
+
+function showCoverage() {
+  data = null;
+  picked = null;
+  const byShape = {};
+  for (const d of destinations) for (const s of shapesFor(d)) byShape[s] = d;
+  const main = document.querySelector("main");
+  main.classList.add("overview");
+  main.classList.remove("searching");
+  els.search.value = "";
+  els.search.disabled = true;
+  els.search.placeholder = "Choose a destination first";
+  els.summary.textContent = `This guide covers ${destinations.length} destinations, coloured on the map. ` +
+    "Click one, or choose it from the Destination list, to see which passports need a visa.";
+  els.filters.innerHTML = `<span class="chip legend" style="--c:${COVERED}"><span class="dot"></span>Covered (${destinations.length})</span>` +
+    `<span class="chip legend" style="--c:#c9ced6"><span class="dot"></span>Not covered yet</span>`;
+  els.caption.textContent = "Click a coloured country or territory to open its visa guide.";
+  drawShapes((f, el) => {
+    const d = byShape[f.properties.name];
+    el.dest = d;
+    if (d) el.style.fill = COVERED; else el.classList.add("nodata");
+    el.addEventListener("click", () => { if (d) { els.destination.value = d.id; els.destination.dispatchEvent(new Event("change")); } });
+  }, true);
+}
+
 // ---------- Map ----------
 function passportFor(shapeName) {
   const name = mapNames[shapeName] || shapeName;
@@ -86,6 +148,24 @@ function passportFor(shapeName) {
 }
 
 function drawMap() {
+  drawShapes((f, p) => {
+    const entry = passportFor(f.properties.name);
+    p.entry = entry;
+    if (!entry) p.classList.add("nodata");
+    else p.style.fill = data.statuses[entry.status].colour;
+    if (f.properties.name === data.destination) p.classList.add("dest");
+    p.addEventListener("click", () => {
+      if (!entry) return;
+      picked = picked === entry.passport ? null : entry.passport;
+      els.search.value = picked || "";
+      render();
+    });
+  });
+}
+
+// Draws every map shape and lets setup(feature, element) colour it and handle clicks.
+// coverage = true on the start page, where small places get a dot whenever they are covered.
+function drawShapes(setup, coverage) {
   const w = 960, h = 470;
   // Centre the map on 11°E so the edge falls in the Bering Strait: all of Russia stays on the right.
   const projection = d3.geoNaturalEarth1().rotate([-11, 0]).fitSize([w, h], { type: "FeatureCollection", features: world });
@@ -96,20 +176,10 @@ function drawMap() {
   for (const f of world) {
     const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
     p.setAttribute("d", path(f));
-    const entry = passportFor(f.properties.name);
-    p.entry = entry;
     p.shapeName = f.properties.name;
-    if (!entry) p.classList.add("nodata");
-    else p.style.fill = data.statuses[entry.status].colour;
-    if (f.properties.name === data.destination) p.classList.add("dest");
+    setup(f, p);
     p.addEventListener("mousemove", ev => showTip(ev, p));
     p.addEventListener("mouseleave", () => els.tip.hidden = true);
-    p.addEventListener("click", () => {
-      if (!entry) return;
-      picked = picked === entry.passport ? null : entry.passport;
-      els.search.value = picked || "";
-      render();
-    });
     svg.append(p);
   }
   // Places too small to click get a dot, nudged slightly (dx, dy in map pixels) so neighbours don't overlap.
@@ -121,29 +191,47 @@ function drawMap() {
   const ns = "http://www.w3.org/2000/svg";
   for (const d of dots) {
     const f = world.find(f => f.properties.name === d.shape);
-    const entry = f && passportFor(d.shape);
-    if (!entry) continue;
-    const [x, y] = projection(d3.geoCentroid(f));
+    if (!f) continue;
     const g = document.createElementNS(ns, "g");
-    g.setAttribute("class", "dot");
+    g.shapeName = d.shape;
+    const [x, y] = projection(d3.geoCentroid(f));
     g.innerHTML = `<circle cx="${x + d.dx}" cy="${y + d.dy}" r="3"/>`;
     const c = g.querySelector("circle");
-    c.style.fill = data.statuses[entry.status].colour;
-    g.entry = entry; g.shapeName = d.shape;
-    if (d.shape === data.destination) g.classList.add("dest");
+    if (coverage) {
+      setup(f, g);
+      if (!g.dest) continue;
+      c.style.fill = COVERED;
+    } else {
+      const entry = passportFor(d.shape);
+      if (!entry) continue;
+      c.style.fill = data.statuses[entry.status].colour;
+      g.entry = entry;
+      if (d.shape === data.destination) g.classList.add("dest");
+      g.addEventListener("click", () => {
+        picked = picked === entry.passport ? null : entry.passport;
+        els.search.value = picked || "";
+        render();
+      });
+    }
+    g.setAttribute("class", "dot");
     g.addEventListener("mousemove", ev => showTip(ev, g));
     g.addEventListener("mouseleave", () => els.tip.hidden = true);
-    g.addEventListener("click", () => {
-      picked = picked === entry.passport ? null : entry.passport;
-      els.search.value = picked || "";
-      render();
-    });
     svg.append(g);
   }
 }
 
 function showTip(ev, p) {
   const box = els.map.parentElement.getBoundingClientRect();
+  els.tip.style.left = (ev.clientX - box.left) + "px";
+  els.tip.style.top = (ev.clientY - box.top) + "px";
+  els.tip.hidden = false;
+  if (!data) {   // start page: name the destination, e.g. "Germany: Europe (Schengen area)"
+    const label = (mapNames._mapLabels || {})[p.shapeName] || p.shapeName;
+    const d = p.dest;
+    els.tip.textContent = !d ? `${label}: not covered yet`
+      : (d.name === label ? `${label}: click to open` : `${label}: ${d.name}, click to open`);
+    return;
+  }
   const e = p.entry;
   // The map shows its own shape names (e.g. "United States of America", "Dem. Rep. Congo"), except for
   // deliberate renames in _mapLabels. Territories add their sovereign: "Greenland (Denmark)", "Jersey (United Kingdom)".
@@ -152,9 +240,6 @@ function showTip(ev, p) {
   const sovereign = e && ((mapNames._shortNames || {})[e.passport] || displayName(e));
   const name = labels[p.shapeName] || (territory ? `${p.shapeName} (${sovereign})` : p.shapeName);
   els.tip.textContent = e ? `${name}: ${data.statuses[e.status].label}` : `${name}: no data`;
-  els.tip.style.left = (ev.clientX - box.left) + "px";
-  els.tip.style.top = (ev.clientY - box.top) + "px";
-  els.tip.hidden = false;
 }
 
 // Fade countries hidden by the search or the status buttons.

@@ -1,10 +1,14 @@
 {
  "destination": "Ireland",
  "lastChecked": "2026-12-14",
- "summary": "Rules for short visits to Ireland of up to 90 days. Ireland is in the EU but not in the Schengen area, so a Schengen visa is not valid in Ireland and Ireland has its own visa list. Ireland and the UK form the Common Travel Area: there are no routine passport checks between them, but each country still has its own visa rules. Visa-free visitors are normally given up to 90 days at the border. Visa-free travel on refugee travel documents is suspended. Visitors from the countries marked \"Visa-free with a UK visa\" can enter without an Irish visa if they hold a short-stay UK visa and have already entered the UK on it (Short-stay Visa Waiver Programme, currently running until 31 December 2026). An Irish visa does not let you enter the UK. Ireland has no ETA.",
+ "summary": "Rules for short visits to Ireland of up to 90 days. Ireland is in the EU but not in the Schengen area, so a Schengen visa is not valid in Ireland and Ireland has its own visa list. Ireland and the UK form the Common Travel Area: there are no routine passport checks between them, but each country still has its own visa rules. Visa-free visitors are normally given up to 90 days at the border. You do not need a visa if you hold a valid Irish Residence Permit, a travel document issued by Ireland, or an EU \"Residence card of a family member of a Union citizen\". Holders of refugee (1951 Convention) and stateless (1954 Convention) travel documents from other countries need an Irish visa. Visitors from the countries marked \"Visa-free with a UK visa\" can enter without an Irish visa if they hold a short-stay UK visa and have already entered the UK on it (Short-stay Visa Waiver Programme, currently running until 31 December 2026). An Irish visa does not let you enter the UK. Ireland has no ETA.",
  "transitLabel": "Transit visa needed",
  "transitNote": "Transit: <span class=\"badge transit\">Transit visa needed</span> means a transit visa is needed even to change planes at an Irish airport. Irish airports close at night, so an overnight connection means passing through border control, which needs a full visa if you are marked <strong>Visa required</strong>.",
  "sources": [
+  {
+   "title": "Immigration Service Delivery (Ireland): Visit Ireland travel path",
+   "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/visit-ireland-travel-path/"
+  },
   {
    "title": "Immigration Service Delivery (Ireland): Short-stay Visa Waiver Programme (October 2026)",
    "url": "https://www.irishimmigration.ie/wp-content/uploads/2026/10/Irish-Short-Stay-Visa-Waiver-Programme-October-2026.pdf"

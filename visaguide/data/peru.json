@@ -1,0 +1,913 @@
+{
+ "destination": "Peru",
+ "lastChecked": "2026-12-14",
+ "summary": "Rules for short visits to Peru. Visa-free visitors can stay up to 183 days in a year unless noted. The officer decides the exact length on arrival and it cannot be extended, so ask for the days you need. Citizens of Mercosur and Andean Community countries can enter with a national ID card.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: changing planes in Peru without leaving the international transit area does not normally need a visa.",
+ "sources": [
+  {
+   "title": "Peru Foreign Ministry: visa requirements and exemptions for ordinary passports (gob.pe, PDF dated 12 April 2024)",
+   "url": "https://cdn.www.gob.pe/uploads/document/file/3284513/2315744-requerimientos-y-exoneracion-de-visas-para-ciudadanos-extranjeros-en-pasaportes-ordinarios-12-4-2024.pdf"
+  },
+  {
+   "title": "Consulate General of Peru in London: tourist visa (list of visa-exempt countries)",
+   "url": "https://www.consulado.pe/es/londres/tramite/Paginas/Visas/Issuance-of-Tourist-Visa.aspx"
+  },
+  {
+   "title": "El Peruano: DS 069-2016-RE (Chinese nationals with US, Canada, UK, Australia or Schengen visa or residence)",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/1423003-3"
+  },
+  {
+   "title": "El Peruano: DS 033-2026-RE (Moroccans with Schengen or US visa, from 23 Sep 2026)",
+   "url": "https://busquedas.elperuano.pe/api/visor_html/2538175-3"
+  },
+  {
+   "title": "Qatar MOFA: Qatari citizens exempt from entry visas to Peru (July 2025)",
+   "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2025/07/14/qatari-citizens-exempt-from-entry-visas-to-peru"
+  },
+  {
+   "title": "PPU Legal: Peru cancels visa requirement for Mexicans (DS 012-2024-RE)",
+   "url": "https://ppulegal.com/actualidad-legal/se-deja-sin-efecto-medida-de-requerimiento-de-visa-de-turismo-a-nacionales-mexicanos-peru-dispone-la-exencion-de-visa-de-turismo-y-negocio-a-los-portadores-de-pasaporte-ordinario-de-dicho-pais/"
+  },
+  {
+   "title": "Passport Index dataset (country-by-country stay lengths, used to fill in the list)",
+   "url": "https://github.com/ilyankou/passport-index-dataset"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Peru",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Peru"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Peruvian citizens",
+   "colour": "#0f766e",
+   "description": "Peruvian citizens enter freely."
+  },
+  "free183": {
+   "label": "Visa-free 183 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 183 days in a year. The officer sets the exact stay on arrival."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#4d962f",
+   "description": "No visa for up to 90 days."
+  },
+  "free60": {
+   "label": "Visa-free 60 days",
+   "colour": "#7a9a1f",
+   "description": "No visa for up to 60 days."
+  },
+  "cond": {
+   "label": "Visa, or visa holders",
+   "colour": "#c98a12",
+   "description": "Visa required, unless you hold certain other visas or residence permits (see the card)."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa at a Peruvian consulate before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "visa"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free183"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free183"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "free183"
+  },
+  {
+   "passport": "Austria",
+   "status": "free90"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free183"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "free183"
+  },
+  {
+   "passport": "Belarus",
+   "status": "free183"
+  },
+  {
+   "passport": "Belgium",
+   "status": "free90"
+  },
+  {
+   "passport": "Belize",
+   "status": "free183"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "visa"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days; a national ID card is accepted."
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free183"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days (Wikipedia). The length of stay is set by the officer on arrival."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days, assumed to be covered by the exemption for the United Kingdom."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free183"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free90"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free183"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days; a national ID card is accepted."
+  },
+  {
+   "passport": "China",
+   "status": "cond",
+   "note": "Visa required, unless you hold a visa valid for at least 6 more months, or permanent residence, from the United States, Canada, the United Kingdom, Australia or a Schengen country. Then visa-free for up to 180 days.",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free90"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free90"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free90"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free90"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "free183"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "free60",
+   "note": "Visa-free for up to 60 days."
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free183"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "free183"
+  },
+  {
+   "passport": "Finland",
+   "status": "free90"
+  },
+  {
+   "passport": "France",
+   "status": "free90"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free90"
+  },
+  {
+   "passport": "Germany",
+   "status": "free90"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "free183"
+  },
+  {
+   "passport": "Grenada",
+   "status": "free183"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free90"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "free183"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "free183"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days (HKSAR passports)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free183"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free90"
+  },
+  {
+   "passport": "India",
+   "status": "cond",
+   "note": "Visa required, unless you hold a visa valid for at least 6 more months, or permanent residence, from the United States, Canada, the United Kingdom, Australia or a Schengen country. Then visa-free for up to 180 days."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free183"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa"
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free183"
+  },
+  {
+   "passport": "Israel",
+   "status": "free183"
+  },
+  {
+   "passport": "Italy",
+   "status": "free90"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "free183"
+  },
+  {
+   "passport": "Japan",
+   "status": "free183"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "free183"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "visa"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free90"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free90"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free90"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free90"
+  },
+  {
+   "passport": "Macao",
+   "status": "visa",
+   "note": "Visa required. Macao SAR passports are not on the exemption list."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free183"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "free90"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "free183"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days. A visa requirement announced in April 2024 was cancelled before it started."
+  },
+  {
+   "passport": "Micronesia",
+   "status": "free183"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free183"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free183"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free90"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "free90"
+  },
+  {
+   "passport": "Morocco",
+   "status": "cond",
+   "note": "Visa required, unless you hold a Schengen or US visa. Since 23 September 2026, Moroccans with one of these visas (and a passport, both valid for at least 6 more months) can stay up to 183 days without a Peruvian visa."
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "free183"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free90"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free183"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free183"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "free90"
+  },
+  {
+   "passport": "Oman",
+   "status": "visa"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "free183"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "free183"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "free183"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Peru",
+   "status": "home",
+   "note": "Peruvian citizens enter freely with a passport or national ID card (DNI)."
+  },
+  {
+   "passport": "Philippines",
+   "status": "free183"
+  },
+  {
+   "passport": "Poland",
+   "status": "free90"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free90"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days since July 2025."
+  },
+  {
+   "passport": "Romania",
+   "status": "free90"
+  },
+  {
+   "passport": "Russia",
+   "status": "free183"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free183"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "free183"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "free183"
+  },
+  {
+   "passport": "Samoa",
+   "status": "free183"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free183"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free90"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "visa"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free183"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "free183"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "free183"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free183"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free90"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "free183"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free90"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free90"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free183"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "free183"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free183"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "free183"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "free183"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free183"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free90"
+  },
+  {
+   "passport": "United States",
+   "status": "free183"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free183",
+   "note": "Visa-free for up to 183 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "free183"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free183"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa",
+   "note": "Visa required since June 2019."
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

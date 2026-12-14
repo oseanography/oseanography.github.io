@@ -1637,6 +1637,56 @@
      ]
     }
    ]
+  },
+  "ie": {
+   "manual": [
+    "British citizens / United Kingdom",
+    "British National (Overseas)",
+    "British Overseas Territories citizen"
+   ],
+   "sources": [
+    {
+     "id": "ie-official-waiver",
+     "kind": "text",
+     "url": "https://www.irishimmigration.ie/wp-content/uploads/2026/10/Irish-Short-Stay-Visa-Waiver-Programme-October-2026.pdf",
+     "soft": true
+    },
+    {
+     "id": "ie-official-transit",
+     "kind": "text",
+     "url": "https://www.irishimmigration.ie/at-the-border/transit-including-transfer-visa-advice/",
+     "soft": true
+    },
+    {
+     "id": "ie-official-ci",
+     "kind": "text",
+     "url": "https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/visa-requirements-for-entering-ireland/",
+     "soft": true
+    },
+    {
+     "id": "ie-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Ireland&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Ireland",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "transit visa",
+      "waiver",
+      "suspend"
+     ]
+    },
+    {
+     "id": "ie-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "Ireland"
+     ]
+    }
+   ]
   }
  }
 }

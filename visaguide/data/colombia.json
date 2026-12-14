@@ -1,0 +1,932 @@
+{
+ "destination": "Colombia",
+ "lastChecked": "2026-12-14",
+ "summary": "Rules for short visits to Colombia. Visa-free visitors can stay up to 90 days, extendable up to 180 days in a calendar year through Migración Colombia. Every traveller must fill in the online Check-MIG form in the 72 hours before arriving. Citizens of Mercosur and Andean Community countries can enter with a national ID card. Nationals of countries that need a visa are also exempt if they hold permanent residence in Chile, Mexico or Peru (Pacific Alliance), or in another Andean Community country.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: <span class=\"badge transit\">Transit visa needed</span> means an airport transit visa is needed even to change planes in Colombia without leaving the international transit area. Everyone else can transit for up to 24 hours without a visa.",
+ "sources": [
+  {
+   "title": "Cancillería: Resolución 5488 de 2022 (visa exemptions, compiled text with later changes)",
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5488_2022.htm"
+  },
+  {
+   "title": "Cancillería: Resolución 12189 de 2026 (Israel exempt again, current exemption list, from 4 Sep 2026)",
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_12189_2026.htm"
+  },
+  {
+   "title": "Cancillería: Resolución 3717 de 2023 (Hong Kong exemption, US/Schengen visa rule, transit visa list)",
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_3717_2023.htm"
+  },
+  {
+   "title": "Cancillería: Belarus visa exemption from 19 December 2025",
+   "url": "https://cancilleria.gov.co/node/31688"
+  },
+  {
+   "title": "Cancillería: Mongolia visa exemption from 26 January 2026",
+   "url": "https://cancilleria.gov.co/sala-de-prensa/noticias/colombia-y-mongolia-ponen-en-marcha-exencion-de-visado-para-estancias-cortas-desde-el-26-de-enero-de-2026"
+  },
+  {
+   "title": "Air Canada: travel to Colombia (Check-MIG and Canadian reciprocity fee, Jan 2026)",
+   "url": "https://www.aircanada.com/ca/en/aco/home/book/travel-news-and-updates/2026/travel-to-colombia.html"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Colombia",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Colombia"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Colombian citizens",
+   "colour": "#0f766e",
+   "description": "Colombian citizens enter freely."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 90 days, which can be extended up to 180 days in a calendar year."
+  },
+  "uscond": {
+   "label": "Visa, or US/Schengen visa holders",
+   "colour": "#c98a12",
+   "description": "Visa required, unless you hold a valid US or Schengen visa or residence permit (see the card)."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply online for a Colombian visa (Cancillería) before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Albania",
+   "status": "free90"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free90"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free90"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "free90"
+  },
+  {
+   "passport": "Austria",
+   "status": "free90"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "free90"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free90"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Barbados",
+   "status": "free90"
+  },
+  {
+   "passport": "Belarus",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days since 19 December 2025 (bilateral agreement)."
+  },
+  {
+   "passport": "Belgium",
+   "status": "free90"
+  },
+  {
+   "passport": "Belize",
+   "status": "free90"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "free90"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "free90"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days; a national ID card is accepted."
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free90"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days (Wikipedia). Colombia exempts nationals of the United Kingdom of Great Britain and Northern Ireland."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days, under the exemption for nationals of the United Kingdom of Great Britain and Northern Ireland."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free90"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free90"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa)."
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Canada",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days. Canadian citizens pay a reciprocity fee on arrival (about CA$85 to 90, payable online beforehand through Migración Colombia), unless under 14 or over 79."
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days; a national ID card is accepted."
+  },
+  {
+   "passport": "China",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa).",
+   "label": "China (mainland)"
+  },
+  {
+   "passport": "Colombia",
+   "status": "home",
+   "note": "Colombian citizens enter freely. Dual nationals must enter and leave Colombia with their Colombian passport."
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free90"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free90"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free90"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free90"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free90"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "free90"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "free90"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free90"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Estonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Fiji",
+   "status": "free90"
+  },
+  {
+   "passport": "Finland",
+   "status": "free90"
+  },
+  {
+   "passport": "France",
+   "status": "free90"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Georgia",
+   "status": "free90"
+  },
+  {
+   "passport": "Germany",
+   "status": "free90"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Greece",
+   "status": "free90"
+  },
+  {
+   "passport": "Grenada",
+   "status": "free90"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free90"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "free90"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Honduras",
+   "status": "free90"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days (HKSAR passports)."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free90"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free90"
+  },
+  {
+   "passport": "India",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa).",
+   "transitVisa": true
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free90"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free90"
+  },
+  {
+   "passport": "Israel",
+   "status": "free90",
+   "note": "Visa-free again since 4 September 2026."
+  },
+  {
+   "passport": "Italy",
+   "status": "free90"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Jamaica",
+   "status": "free90"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free90"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "visa",
+   "note": "Visa required. Colombia does not recognise Kosovo."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "visa"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free90"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free90"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free90"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free90"
+  },
+  {
+   "passport": "Macao",
+   "status": "visa",
+   "note": "Visa required. Macao SAR passports are not on the exemption list."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "visa"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Malta",
+   "status": "free90"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "free90"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free90"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "free90"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free90"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days since 26 January 2026 (bilateral agreement)."
+  },
+  {
+   "passport": "Montenegro",
+   "status": "free90"
+  },
+  {
+   "passport": "Morocco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa)."
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free90"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa). Nicaraguans from the North or South Caribbean Coast Autonomous Regions are also exempt."
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "free90"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "free90"
+  },
+  {
+   "passport": "Oman",
+   "status": "free90"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Palau",
+   "status": "free90"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "free90"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "free90"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Peru",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Philippines",
+   "status": "free90"
+  },
+  {
+   "passport": "Poland",
+   "status": "free90"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free90"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free90"
+  },
+  {
+   "passport": "Romania",
+   "status": "free90"
+  },
+  {
+   "passport": "Russia",
+   "status": "free90"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free90"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "free90"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "free90"
+  },
+  {
+   "passport": "Samoa",
+   "status": "free90"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "visa"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free90"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "visa"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Singapore",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "free90"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free90"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Suriname",
+   "status": "free90"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free90"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free90"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Taiwan",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa)."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa)."
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free90"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "free90"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free90"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free90"
+  },
+  {
+   "passport": "United States",
+   "status": "free90"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days; a national ID card is accepted."
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free90"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days."
+  },
+  {
+   "passport": "Vietnam",
+   "status": "uscond",
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa)."
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

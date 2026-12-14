@@ -79,6 +79,12 @@
    "region": "Asia"
   },
   {
+   "id": "lk",
+   "name": "Sri Lanka",
+   "file": "data/srilanka.json",
+   "region": "Asia"
+  },
+  {
    "id": "tw",
    "name": "Taiwan",
    "file": "data/taiwan.json",

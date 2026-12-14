@@ -1,0 +1,898 @@
+{
+ "destination": "Sri Lanka",
+ "lastChecked": "2026-12-14",
+ "summary": "Rules for short visits to Sri Lanka. Every visitor needs an Electronic Travel Authorization (ETA) before arriving, even when it is free. Apply online at eta.gov.lk. A tourist ETA allows 30 days with double entry, counted from the first arrival, and can be extended in Sri Lanka for a fee. Since 25 May 2026, citizens of 40 countries get the tourist ETA free of charge, for all passport types. For everyone else the tourist ETA costs about US$50 online or US$60 on arrival (South Asian countries about US$20 / US$25), and children under 12 are free. Travellers arriving from some countries need a yellow fever vaccination certificate.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: changing planes in Sri Lanka without leaving the international transit area does not normally need an ETA.",
+ "sources": [
+  {
+   "title": "Sri Lanka Department of Immigration and Emigration: Free Tourist Visas for Nationals of 40 Selected Countries (from 25 May 2026)",
+   "url": "https://www.immigration.gov.lk/content/files/visa/Free%20Tourist%20Visas%20for%20Nationals%20of%2040%20Selected%20Countries.pdf"
+  },
+  {
+   "title": "Sri Lanka ETA official website (free ETA, sponsor-based applications)",
+   "url": "https://www.eta.gov.lk/slvisa/"
+  },
+  {
+   "title": "Sri Lanka ETA fee chart",
+   "url": "https://www.eta.gov.lk/slvisa/images/Chart%2001.pdf"
+  },
+  {
+   "title": "Hong Kong Government: Sri Lanka visa on arrival for HKSAR passport holders (13 Apr 2026)",
+   "url": "https://www.info.gov.hk/gia/general/202604/13/P2026041300293.htm"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Sri Lanka",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Sri_Lanka"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Sri Lankan citizens",
+   "colour": "#0f766e",
+   "description": "Sri Lankan citizens enter freely."
+  },
+  "free90": {
+   "label": "Free ETA, 90 days",
+   "colour": "#2f5fb3",
+   "description": "An ETA is still needed, but it is free and the stay is up to 90 days."
+  },
+  "freeeta": {
+   "label": "Free ETA, 30 days",
+   "colour": "#1a8a45",
+   "description": "Apply online for an ETA before travelling. It is free of charge and allows 30 days with double entry."
+  },
+  "eta": {
+   "label": "ETA required (fee)",
+   "colour": "#c98a12",
+   "description": "Apply online for an ETA before travelling (about US$50), or get one on arrival (about US$60). It allows 30 days with double entry."
+  },
+  "sponsor": {
+   "label": "Sponsor needed",
+   "colour": "#b4532a",
+   "description": "Cannot apply independently. The application goes to the Department of Immigration and Emigration through a sponsor in Sri Lanka."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Check with a Sri Lankan embassy or consulate before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "sponsor",
+   "note": "Cannot apply for an ETA independently. The ETA must be requested through a sponsor in Sri Lanka, with a police clearance report and proof of accommodation."
+  },
+  {
+   "passport": "Albania",
+   "status": "eta"
+  },
+  {
+   "passport": "Algeria",
+   "status": "eta"
+  },
+  {
+   "passport": "Andorra",
+   "status": "eta"
+  },
+  {
+   "passport": "Angola",
+   "status": "eta"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "eta"
+  },
+  {
+   "passport": "Argentina",
+   "status": "eta"
+  },
+  {
+   "passport": "Armenia",
+   "status": "eta"
+  },
+  {
+   "passport": "Australia",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Austria",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "eta"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "eta"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "eta",
+   "note": "South Asian (SAARC) fee: about US$20 online or US$25 on arrival."
+  },
+  {
+   "passport": "Barbados",
+   "status": "eta"
+  },
+  {
+   "passport": "Belarus",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Belgium",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Belize",
+   "status": "eta"
+  },
+  {
+   "passport": "Benin",
+   "status": "eta"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "eta",
+   "note": "South Asian (SAARC) fee: about US$20 online or US$25 on arrival."
+  },
+  {
+   "passport": "Bolivia",
+   "status": "eta"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "eta"
+  },
+  {
+   "passport": "Botswana",
+   "status": "eta"
+  },
+  {
+   "passport": "Brazil",
+   "status": "eta"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "freeeta"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "eta",
+   "note": "Apply for an ETA before travelling. Sri Lanka's free ETA list names the United Kingdom only, so expect to pay the standard fee. Check with a Sri Lankan embassy or consulate before travelling."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "eta",
+   "note": "Apply for an ETA before travelling. Sri Lanka's free ETA list names the United Kingdom only, so expect to pay the standard fee."
+  },
+  {
+   "passport": "Brunei",
+   "status": "eta"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "eta"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "eta"
+  },
+  {
+   "passport": "Burundi",
+   "status": "eta"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "eta"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "sponsor",
+   "note": "Cannot apply for an ETA independently. The ETA must be requested through a sponsor in Sri Lanka, with a police clearance report and proof of accommodation."
+  },
+  {
+   "passport": "Canada",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "eta"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "eta"
+  },
+  {
+   "passport": "Chad",
+   "status": "eta"
+  },
+  {
+   "passport": "Chile",
+   "status": "eta"
+  },
+  {
+   "passport": "China",
+   "label": "China (mainland)",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Colombia",
+   "status": "eta"
+  },
+  {
+   "passport": "Comoros",
+   "status": "eta"
+  },
+  {
+   "passport": "Congo",
+   "status": "eta"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "eta"
+  },
+  {
+   "passport": "Croatia",
+   "status": "eta"
+  },
+  {
+   "passport": "Cuba",
+   "status": "eta"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "eta"
+  },
+  {
+   "passport": "Czechia",
+   "status": "freeeta"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "eta"
+  },
+  {
+   "passport": "Denmark",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "eta"
+  },
+  {
+   "passport": "Dominica",
+   "status": "eta"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "eta"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "eta"
+  },
+  {
+   "passport": "Egypt",
+   "status": "eta"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "eta"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "eta"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "eta"
+  },
+  {
+   "passport": "Estonia",
+   "status": "eta"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "eta"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "eta"
+  },
+  {
+   "passport": "Fiji",
+   "status": "eta"
+  },
+  {
+   "passport": "Finland",
+   "status": "freeeta"
+  },
+  {
+   "passport": "France",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Gabon",
+   "status": "eta"
+  },
+  {
+   "passport": "Gambia",
+   "status": "eta"
+  },
+  {
+   "passport": "Georgia",
+   "status": "eta"
+  },
+  {
+   "passport": "Germany",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Ghana",
+   "status": "sponsor",
+   "note": "Cannot apply for an ETA independently. The ETA must be requested through a sponsor in Sri Lanka, with a police clearance report and proof of accommodation."
+  },
+  {
+   "passport": "Greece",
+   "status": "eta"
+  },
+  {
+   "passport": "Grenada",
+   "status": "eta"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "eta"
+  },
+  {
+   "passport": "Guinea",
+   "status": "eta"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "eta"
+  },
+  {
+   "passport": "Guyana",
+   "status": "eta"
+  },
+  {
+   "passport": "Haiti",
+   "status": "eta"
+  },
+  {
+   "passport": "Honduras",
+   "status": "eta"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "eta",
+   "note": "Apply for an ETA online before travelling, then get a visa on arrival at Bandaranaike International Airport for up to 30 days (Hong Kong Government, April 2026). Hong Kong is not on the free ETA list, so the standard fee applies."
+  },
+  {
+   "passport": "Hungary",
+   "status": "eta"
+  },
+  {
+   "passport": "Iceland",
+   "status": "eta"
+  },
+  {
+   "passport": "India",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Iran",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Iraq",
+   "status": "eta"
+  },
+  {
+   "passport": "Ireland",
+   "status": "eta"
+  },
+  {
+   "passport": "Israel",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Italy",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "sponsor",
+   "note": "Cannot apply for an ETA independently. The ETA must be requested through a sponsor in Sri Lanka, with a police clearance report and proof of accommodation."
+  },
+  {
+   "passport": "Jamaica",
+   "status": "eta"
+  },
+  {
+   "passport": "Japan",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Jordan",
+   "status": "eta"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Kenya",
+   "status": "eta"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "eta"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "sponsor",
+   "note": "Cannot apply for an ETA independently. A tourist or business visa must be requested through a sponsor in Sri Lanka. No police clearance is needed."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "eta"
+  },
+  {
+   "passport": "Laos",
+   "status": "eta"
+  },
+  {
+   "passport": "Latvia",
+   "status": "eta"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "eta"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "eta"
+  },
+  {
+   "passport": "Liberia",
+   "status": "eta"
+  },
+  {
+   "passport": "Libya",
+   "status": "eta"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "eta"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "eta"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "eta"
+  },
+  {
+   "passport": "Macao",
+   "status": "eta"
+  },
+  {
+   "passport": "Madagascar",
+   "status": "eta"
+  },
+  {
+   "passport": "Malawi",
+   "status": "eta"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Maldives",
+   "status": "free90",
+   "note": "Free ETA, with a 90-day tourist visa under a bilateral agreement."
+  },
+  {
+   "passport": "Mali",
+   "status": "eta"
+  },
+  {
+   "passport": "Malta",
+   "status": "eta"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "eta"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "eta"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "eta"
+  },
+  {
+   "passport": "Mexico",
+   "status": "eta"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "eta"
+  },
+  {
+   "passport": "Moldova",
+   "status": "eta"
+  },
+  {
+   "passport": "Monaco",
+   "status": "eta"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "eta"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "eta"
+  },
+  {
+   "passport": "Morocco",
+   "status": "eta"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "eta"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "eta"
+  },
+  {
+   "passport": "Namibia",
+   "status": "eta"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "eta"
+  },
+  {
+   "passport": "Nepal",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "freeeta"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "eta"
+  },
+  {
+   "passport": "Niger",
+   "status": "eta"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "sponsor",
+   "note": "Cannot apply for an ETA independently. The ETA must be requested through a sponsor in Sri Lanka, with a police clearance report and proof of accommodation."
+  },
+  {
+   "passport": "North Korea",
+   "status": "eta"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "eta"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa",
+   "note": "Passport not on any Sri Lankan list. Check with a Sri Lankan embassy or consulate before travelling."
+  },
+  {
+   "passport": "Norway",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Oman",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Palau",
+   "status": "eta"
+  },
+  {
+   "passport": "Palestine",
+   "status": "eta"
+  },
+  {
+   "passport": "Panama",
+   "status": "eta"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "eta"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "eta"
+  },
+  {
+   "passport": "Peru",
+   "status": "eta"
+  },
+  {
+   "passport": "Philippines",
+   "status": "eta"
+  },
+  {
+   "passport": "Poland",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Portugal",
+   "status": "eta"
+  },
+  {
+   "passport": "Qatar",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Romania",
+   "status": "eta"
+  },
+  {
+   "passport": "Russia",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "eta"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "eta"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "eta"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "eta"
+  },
+  {
+   "passport": "Samoa",
+   "status": "eta"
+  },
+  {
+   "passport": "San Marino",
+   "status": "eta"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "eta"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Senegal",
+   "status": "eta"
+  },
+  {
+   "passport": "Serbia",
+   "status": "eta"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "freeeta",
+   "note": "The ETA is required but processed free of charge."
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "eta"
+  },
+  {
+   "passport": "Singapore",
+   "status": "freeeta",
+   "note": "The ETA is required but processed free of charge."
+  },
+  {
+   "passport": "Slovakia",
+   "status": "eta"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "eta"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "eta"
+  },
+  {
+   "passport": "Somalia",
+   "status": "eta"
+  },
+  {
+   "passport": "South Africa",
+   "status": "eta"
+  },
+  {
+   "passport": "South Korea",
+   "status": "freeeta"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "eta"
+  },
+  {
+   "passport": "Spain",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "home",
+   "note": "Sri Lankan citizens enter freely."
+  },
+  {
+   "passport": "Sudan",
+   "status": "eta"
+  },
+  {
+   "passport": "Suriname",
+   "status": "eta"
+  },
+  {
+   "passport": "Sweden",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Syria",
+   "status": "sponsor",
+   "note": "Cannot apply for an ETA independently. A tourist or business visa must be requested through a sponsor in Sri Lanka, with a police clearance report."
+  },
+  {
+   "passport": "Taiwan",
+   "status": "sponsor",
+   "note": "Cannot apply for an ETA independently. A tourist or business visa must be requested through a sponsor in Sri Lanka. No police clearance is needed."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "eta"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "eta"
+  },
+  {
+   "passport": "Thailand",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "eta"
+  },
+  {
+   "passport": "Togo",
+   "status": "eta"
+  },
+  {
+   "passport": "Tonga",
+   "status": "eta"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "eta"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "eta"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "eta"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "eta"
+  },
+  {
+   "passport": "Uganda",
+   "status": "eta"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "eta"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "freeeta"
+  },
+  {
+   "passport": "United States",
+   "status": "freeeta"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "eta"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "eta"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "eta"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "eta"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "eta"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "eta"
+  },
+  {
+   "passport": "Yemen",
+   "status": "eta"
+  },
+  {
+   "passport": "Zambia",
+   "status": "eta"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "eta"
+  }
+ ]
+}

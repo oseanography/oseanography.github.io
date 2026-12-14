@@ -185,6 +185,18 @@
    "name": "Ireland",
    "file": "data/ireland.json",
    "region": "Europe"
+  },
+  {
+   "id": "co",
+   "name": "Colombia",
+   "file": "data/colombia.json",
+   "region": "Americas"
+  },
+  {
+   "id": "pe",
+   "name": "Peru",
+   "file": "data/peru.json",
+   "region": "Americas"
   }
  ]
 }

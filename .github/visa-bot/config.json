@@ -1687,6 +1687,76 @@
      ]
     }
    ]
+  },
+  "co": {
+   "manual": [
+    "conditional-visa-rule",
+    "id-card-entry"
+   ],
+   "sources": [
+    {
+     "id": "co-official-1",
+     "kind": "text",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_12189_2026.htm",
+     "soft": true
+    },
+    {
+     "id": "co-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Colombia&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Colombia",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "suspend"
+     ]
+    },
+    {
+     "id": "co-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "Colombia"
+     ]
+    }
+   ]
+  },
+  "pe": {
+   "manual": [
+    "conditional-visa-rule",
+    "id-card-entry"
+   ],
+   "sources": [
+    {
+     "id": "pe-official-1",
+     "kind": "text",
+     "url": "https://cdn.www.gob.pe/uploads/document/file/3284513/2315744-requerimientos-y-exoneracion-de-visas-para-ciudadanos-extranjeros-en-pasaportes-ordinarios-12-4-2024.pdf",
+     "soft": true
+    },
+    {
+     "id": "pe-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Peru&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Peru",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "suspend"
+     ]
+    },
+    {
+     "id": "pe-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "Peru"
+     ]
+    }
+   ]
   }
  }
 }

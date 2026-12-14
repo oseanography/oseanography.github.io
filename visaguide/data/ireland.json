@@ -1,0 +1,914 @@
+{
+ "destination": "Ireland",
+ "lastChecked": "2026-12-14",
+ "summary": "Rules for short visits to Ireland of up to 90 days. Ireland is in the EU but not in the Schengen area, so a Schengen visa is not valid in Ireland and Ireland has its own visa list. Ireland and the UK form the Common Travel Area: there are no routine passport checks between them, but each country still has its own visa rules. Visa-free visitors are normally given up to 90 days at the border. Visa-free travel on refugee travel documents is suspended. Visitors from the countries marked \"Visa-free with a UK visa\" can enter without an Irish visa if they hold a short-stay UK visa and have already entered the UK on it (Short-stay Visa Waiver Programme, currently running until 31 December 2026). An Irish visa does not let you enter the UK. Ireland has no ETA.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: <span class=\"badge transit\">Transit visa needed</span> means a transit visa is needed even to change planes at an Irish airport. Irish airports close at night, so an overnight connection means passing through border control, which needs a full visa if you are marked <strong>Visa required</strong>.",
+ "sources": [
+  {
+   "title": "Immigration Service Delivery (Ireland): Short-stay Visa Waiver Programme (October 2026)",
+   "url": "https://www.irishimmigration.ie/wp-content/uploads/2026/10/Irish-Short-Stay-Visa-Waiver-Programme-October-2026.pdf"
+  },
+  {
+   "title": "Immigration Service Delivery (Ireland): Transit visa advice and transit visa list",
+   "url": "https://www.irishimmigration.ie/at-the-border/transit-including-transfer-visa-advice/"
+  },
+  {
+   "title": "Citizens Information: Visa requirements for entering Ireland",
+   "url": "https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/visa-requirements-for-entering-ireland/"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Ireland",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Ireland"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Irish citizens",
+   "colour": "#0f766e",
+   "description": "Irish citizens enter freely."
+  },
+  "cta": {
+   "label": "Common Travel Area",
+   "colour": "#0e7490",
+   "description": "British citizens need no visa and can live, work and study in Ireland under the Common Travel Area. A passport is not legally required when travelling from the UK, but airlines and ferries usually ask for photo ID."
+  },
+  "eu": {
+   "label": "Freedom of movement",
+   "colour": "#2f5fb3",
+   "description": "EU/EEA/Swiss citizens need no visa. A national ID card can be used instead of a passport."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#1a8a45",
+   "description": "No visa needed. Up to 90 days is normally given at the border."
+  },
+  "waiver": {
+   "label": "Visa-free with a UK visa",
+   "colour": "#c98a12",
+   "description": "Visa required, unless you hold a short-stay UK visa and have already entered the UK on it. Then you can visit Ireland without an Irish visa for up to 90 days, or until your UK permission ends if sooner."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply online for an Irish visa before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Albania",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free90"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free90"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free90"
+  },
+  {
+   "passport": "Armenia",
+   "status": "visa"
+  },
+  {
+   "passport": "Australia",
+   "status": "free90"
+  },
+  {
+   "passport": "Austria",
+   "status": "eu"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free90"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "waiver",
+   "note": "Visa required. With a short-stay UK visa (after entering the UK on it) no Irish visa is needed. Holders of a UK Electronic Visa Waiver must travel to Ireland directly from the UK."
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "free90"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "eu"
+  },
+  {
+   "passport": "Belize",
+   "status": "free90"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "waiver"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Brazil",
+   "status": "free90"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "cta"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free90",
+   "note": "Visa-free. Permission to stay for up to 3 months is normally given on arrival."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free90",
+   "note": "Visa-free. Permission to stay for up to 3 months is normally given on arrival."
+  },
+  {
+   "passport": "Brunei",
+   "status": "free90"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "eu"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free90"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free90"
+  },
+  {
+   "passport": "China",
+   "status": "waiver",
+   "note": "Visa required. With a short-stay UK visa (after entering the UK on it) no Irish visa is needed. A UK visa endorsed \"BIVS\" (British Irish Visa Scheme) also covers Ireland."
+  },
+  {
+   "passport": "Colombia",
+   "status": "waiver"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free90"
+  },
+  {
+   "passport": "Croatia",
+   "status": "eu"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Cyprus",
+   "status": "eu"
+  },
+  {
+   "passport": "Czechia",
+   "status": "eu"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Denmark",
+   "status": "eu"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free90"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Estonia",
+   "status": "eu"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa",
+   "transitVisa": true,
+   "note": "Visa required. No transit visa is needed when travelling on an Ethiopian passport directly between Ethiopia and the US or Canada via Ireland."
+  },
+  {
+   "passport": "Fiji",
+   "status": "free90"
+  },
+  {
+   "passport": "Finland",
+   "status": "eu"
+  },
+  {
+   "passport": "France",
+   "status": "eu"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Germany",
+   "status": "eu"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Greece",
+   "status": "eu"
+  },
+  {
+   "passport": "Grenada",
+   "status": "free90"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free90"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "free90"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free90"
+  },
+  {
+   "passport": "Hungary",
+   "status": "eu"
+  },
+  {
+   "passport": "Iceland",
+   "status": "eu"
+  },
+  {
+   "passport": "India",
+   "status": "waiver",
+   "note": "Visa required. With a short-stay UK visa (after entering the UK on it) no Irish visa is needed. A UK visa endorsed \"BIVS\" (British Irish Visa Scheme) also covers Ireland."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "waiver"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Ireland",
+   "status": "home"
+  },
+  {
+   "passport": "Israel",
+   "status": "free90"
+  },
+  {
+   "passport": "Italy",
+   "status": "eu"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "waiver"
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "free90"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "waiver"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "waiver",
+   "note": "Visa required. With a short-stay UK visa (after entering the UK on it) no Irish visa is needed. Holders of a UK Electronic Visa Waiver must travel to Ireland directly from the UK."
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "eu"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "eu"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "eu"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "eu"
+  },
+  {
+   "passport": "Macao",
+   "status": "free90"
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free90"
+  },
+  {
+   "passport": "Maldives",
+   "status": "free90"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "eu"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "visa"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free90"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Monaco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "waiver"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "eu"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "waiver"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "eu"
+  },
+  {
+   "passport": "Oman",
+   "status": "waiver",
+   "note": "Visa required. With a short-stay UK visa (after entering the UK on it) no Irish visa is needed. Holders of a UK Electronic Visa Waiver must travel to Ireland directly from the UK."
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "free90"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free90"
+  },
+  {
+   "passport": "Peru",
+   "status": "waiver"
+  },
+  {
+   "passport": "Philippines",
+   "status": "waiver"
+  },
+  {
+   "passport": "Poland",
+   "status": "eu"
+  },
+  {
+   "passport": "Portugal",
+   "status": "eu"
+  },
+  {
+   "passport": "Qatar",
+   "status": "waiver",
+   "note": "Visa required. With a short-stay UK visa (after entering the UK on it) no Irish visa is needed. Holders of a UK Electronic Visa Waiver must travel to Ireland directly from the UK."
+  },
+  {
+   "passport": "Romania",
+   "status": "eu"
+  },
+  {
+   "passport": "Russia",
+   "status": "visa"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "free90"
+  },
+  {
+   "passport": "Samoa",
+   "status": "free90"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "waiver",
+   "note": "Visa required. With a short-stay UK visa (after entering the UK on it) no Irish visa is needed. Holders of a UK Electronic Visa Waiver must travel to Ireland directly from the UK."
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "waiver"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free90"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "eu"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "eu"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "free90"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "eu"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "eu"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "eu"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "free90"
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "waiver"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "free90"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "waiver"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "free90"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free90"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free90"
+  },
+  {
+   "passport": "United States",
+   "status": "free90"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free90"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "waiver"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa",
+   "transitVisa": true
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free90"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "visa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "waiver"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa",
+   "transitVisa": true
+  }
+ ]
+}

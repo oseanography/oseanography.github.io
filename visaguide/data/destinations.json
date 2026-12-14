@@ -149,6 +149,11 @@
    "id": "pf",
    "name": "French Polynesia",
    "file": "data/frenchpolynesia.json"
+  },
+  {
+   "id": "ie",
+   "name": "Ireland",
+   "file": "data/ireland.json"
   }
  ]
 }

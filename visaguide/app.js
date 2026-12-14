@@ -1,6 +1,6 @@
 // Visa Guide: loads a list of destinations, then the data file for the chosen one.
 // To add a new destination: create data/<id>.json in the same format as data/uk.json,
-// then add it to data/destinations.json. No code changes needed.
+// then add it to data/destinations.json (with its "region"). No code changes needed.
 
 const els = {
   destination: document.getElementById("destination"),
@@ -41,10 +41,18 @@ async function start() {
   const topo = await fetch("data/world-50m.json").then(r => r.json());
   world = topojson.feature(topo, topo.objects.countries).features
     .filter(f => f.properties.name !== "Antarctica");
-  // The dropdown is sorted A-Z; the first destination in destinations.json stays the one shown at start.
+  // The dropdown is grouped by continent ("region" in destinations.json), each group sorted A-Z.
+  // A destination with no region goes in an "Other" group at the end.
+  // The first destination in destinations.json stays the one shown at start.
+  const regions = ["Asia", "Americas", "Europe", "Africa", "Oceania"];
   const sorted = [...list.destinations].sort((a, b) => a.name.localeCompare(b.name));
-  for (const d of sorted) {
-    els.destination.add(new Option(d.name, d.file));
+  for (const r of [...regions, "Other"]) {
+    const items = sorted.filter(d => (regions.includes(d.region) ? d.region : "Other") === r);
+    if (!items.length) continue;
+    const group = document.createElement("optgroup");
+    group.label = r;
+    for (const d of items) group.append(new Option(d.name, d.file));
+    els.destination.append(group);
   }
   if (list.destinations.length) els.destination.value = list.destinations[0].file;
   els.destination.addEventListener("change", () => load(els.destination.value));

@@ -3,157 +3,188 @@
   {
    "id": "uk",
    "name": "United Kingdom",
-   "file": "data/uk.json"
+   "file": "data/uk.json",
+   "region": "Europe"
   },
   {
    "id": "hk",
    "name": "Hong Kong",
-   "file": "data/hk.json"
+   "file": "data/hk.json",
+   "region": "Asia"
   },
   {
    "id": "us",
    "name": "United States",
-   "file": "data/us.json"
+   "file": "data/us.json",
+   "region": "Americas"
   },
   {
    "id": "schengen",
    "name": "Europe (Schengen area)",
-   "file": "data/schengen.json"
+   "file": "data/schengen.json",
+   "region": "Europe"
   },
   {
    "id": "th",
    "name": "Thailand",
-   "file": "data/thailand.json"
+   "file": "data/thailand.json",
+   "region": "Asia"
   },
   {
    "id": "jp",
    "name": "Japan",
-   "file": "data/japan.json"
+   "file": "data/japan.json",
+   "region": "Asia"
   },
   {
    "id": "ca",
    "name": "Canada",
-   "file": "data/canada.json"
+   "file": "data/canada.json",
+   "region": "Americas"
   },
   {
    "id": "au",
    "name": "Australia",
-   "file": "data/australia.json"
+   "file": "data/australia.json",
+   "region": "Oceania"
   },
   {
    "id": "nz",
    "name": "New Zealand",
-   "file": "data/newzealand.json"
+   "file": "data/newzealand.json",
+   "region": "Oceania"
   },
   {
    "id": "kr",
    "name": "South Korea",
-   "file": "data/southkorea.json"
+   "file": "data/southkorea.json",
+   "region": "Asia"
   },
   {
    "id": "cn",
    "name": "China (mainland)",
-   "file": "data/china.json"
+   "file": "data/china.json",
+   "region": "Asia"
   },
   {
    "id": "ae",
    "name": "United Arab Emirates",
-   "file": "data/uae.json"
+   "file": "data/uae.json",
+   "region": "Asia"
   },
   {
    "id": "in",
    "name": "India",
-   "file": "data/india.json"
+   "file": "data/india.json",
+   "region": "Asia"
   },
   {
    "id": "tw",
    "name": "Taiwan",
-   "file": "data/taiwan.json"
+   "file": "data/taiwan.json",
+   "region": "Asia"
   },
   {
    "id": "tr",
    "name": "Türkiye (Turkey)",
-   "file": "data/turkey.json"
+   "file": "data/turkey.json",
+   "region": "Asia"
   },
   {
    "id": "mx",
    "name": "Mexico",
-   "file": "data/mexico.json"
+   "file": "data/mexico.json",
+   "region": "Americas"
   },
   {
    "id": "my",
    "name": "Malaysia",
-   "file": "data/malaysia.json"
+   "file": "data/malaysia.json",
+   "region": "Asia"
   },
   {
    "id": "sg",
    "name": "Singapore",
-   "file": "data/singapore.json"
+   "file": "data/singapore.json",
+   "region": "Asia"
   },
   {
    "id": "mo",
    "name": "Macao",
-   "file": "data/macao.json"
+   "file": "data/macao.json",
+   "region": "Asia"
   },
   {
    "id": "br",
    "name": "Brazil",
-   "file": "data/brazil.json"
+   "file": "data/brazil.json",
+   "region": "Americas"
   },
   {
    "id": "vn",
    "name": "Vietnam",
-   "file": "data/vietnam.json"
+   "file": "data/vietnam.json",
+   "region": "Asia"
   },
   {
    "id": "id",
    "name": "Indonesia",
-   "file": "data/indonesia.json"
+   "file": "data/indonesia.json",
+   "region": "Asia"
   },
   {
    "id": "za",
    "name": "South Africa",
-   "file": "data/southafrica.json"
+   "file": "data/southafrica.json",
+   "region": "Africa"
   },
   {
    "id": "ma",
    "name": "Morocco",
-   "file": "data/morocco.json"
+   "file": "data/morocco.json",
+   "region": "Africa"
   },
   {
    "id": "eg",
    "name": "Egypt",
-   "file": "data/egypt.json"
+   "file": "data/egypt.json",
+   "region": "Africa"
   },
   {
    "id": "sa",
    "name": "Saudi Arabia",
-   "file": "data/saudiarabia.json"
+   "file": "data/saudiarabia.json",
+   "region": "Asia"
   },
   {
    "id": "ar",
    "name": "Argentina",
-   "file": "data/argentina.json"
+   "file": "data/argentina.json",
+   "region": "Americas"
   },
   {
    "id": "cl",
    "name": "Chile",
-   "file": "data/chile.json"
+   "file": "data/chile.json",
+   "region": "Americas"
   },
   {
    "id": "om",
    "name": "Oman",
-   "file": "data/oman.json"
+   "file": "data/oman.json",
+   "region": "Asia"
   },
   {
    "id": "pf",
    "name": "French Polynesia",
-   "file": "data/frenchpolynesia.json"
+   "file": "data/frenchpolynesia.json",
+   "region": "Oceania"
   },
   {
    "id": "ie",
    "name": "Ireland",
-   "file": "data/ireland.json"
+   "file": "data/ireland.json",
+   "region": "Europe"
   }
  ]
 }

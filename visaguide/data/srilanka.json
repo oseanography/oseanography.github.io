@@ -172,13 +172,13 @@
   },
   {
    "passport": "British National (Overseas)",
-   "status": "eta",
-   "note": "Apply for an ETA before travelling. Sri Lanka's free ETA list names the United Kingdom only, so expect to pay the standard fee. Check with a Sri Lankan embassy or consulate before travelling."
+   "status": "freeeta",
+   "note": "Free ETA for 30 days expected: Sri Lanka's free list names the United Kingdom, and BN(O) passports are issued by the UK. Check with the Sri Lankan authorities before travelling."
   },
   {
    "passport": "British Overseas Territories citizen",
-   "status": "eta",
-   "note": "Apply for an ETA before travelling. Sri Lanka's free ETA list names the United Kingdom only, so expect to pay the standard fee."
+   "status": "freeeta",
+   "note": "Free ETA for 30 days expected: Sri Lanka's free list names the United Kingdom, and BOTC passports are issued by the UK. Check with the Sri Lankan authorities before travelling."
   },
   {
    "passport": "Brunei",

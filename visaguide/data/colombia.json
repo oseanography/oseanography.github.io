@@ -202,7 +202,7 @@
   {
    "passport": "Cambodia",
    "status": "uscond",
-   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (a US C1 transit visa does not count)."
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa)."
   },
   {
    "passport": "Cameroon",
@@ -234,7 +234,7 @@
   {
    "passport": "China",
    "status": "uscond",
-   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (a US C1 transit visa does not count).",
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa).",
    "label": "China (mainland)"
   },
   {
@@ -409,7 +409,7 @@
   {
    "passport": "India",
    "status": "uscond",
-   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (a US C1 transit visa does not count).",
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa).",
    "transitVisa": true
   },
   {
@@ -596,7 +596,7 @@
   {
    "passport": "Myanmar",
    "status": "uscond",
-   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (a US C1 transit visa does not count)."
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa)."
   },
   {
    "passport": "Namibia",
@@ -622,7 +622,7 @@
   {
    "passport": "Nicaragua",
    "status": "uscond",
-   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (a US C1 transit visa does not count). Nicaraguans from the North or South Caribbean Coast Autonomous Regions are also exempt."
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa). Nicaraguans from the North or South Caribbean Coast Autonomous Regions are also exempt."
   },
   {
    "passport": "Niger",
@@ -824,7 +824,7 @@
   {
    "passport": "Taiwan",
    "status": "uscond",
-   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (a US C1 transit visa does not count)."
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa)."
   },
   {
    "passport": "Tajikistan",
@@ -838,7 +838,7 @@
   {
    "passport": "Thailand",
    "status": "uscond",
-   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (a US C1 transit visa does not count)."
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa)."
   },
   {
    "passport": "Timor-Leste",
@@ -914,7 +914,7 @@
   {
    "passport": "Vietnam",
    "status": "uscond",
-   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (a US C1 transit visa does not count)."
+   "note": "Visa required, unless you hold a US or Schengen visa valid for at least 180 more days on arrival, or a US or Schengen residence permit (except a US C1 visa)."
   },
   {
    "passport": "Yemen",

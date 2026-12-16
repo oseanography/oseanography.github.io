@@ -203,6 +203,12 @@
    "name": "Peru",
    "file": "data/peru.json",
    "region": "Americas"
+  },
+  {
+   "id": "ba",
+   "name": "Bosnia and Herzegovina",
+   "file": "data/bosnia.json",
+   "region": "Europe"
   }
  ]
 }

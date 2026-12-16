@@ -1,0 +1,880 @@
+{
+ "destination": "Albania",
+ "lastChecked": "2026-12-16",
+ "summary": "Rules for short visits to Albania. Visa-free visitors can stay up to 90 days in any 180-day period, unless a longer stay is shown. If you need a visa, you can still enter without one if you hold a valid multiple-entry Schengen, EU, UK or US visa that you have already used in the country that issued it, or a valid residence permit from one of these; you must leave Albania at least 3 days before it expires. Holders of a 10-year UAE residence permit with at least one year left can also enter without a visa. These exemptions do not apply to Iranian citizens. Otherwise apply for an e-Visa online (e-visa.al) before travelling. Albania accepts national ID cards from EU/EEA/Swiss and Western Balkan citizens.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: changing planes at Tirana airport without leaving the international transit area does not normally need a visa.",
+ "sources": [
+  {
+   "title": "Ministry for Europe and Foreign Affairs of Albania: Visa regime for foreign citizens",
+   "url": "https://punetejashtme.gov.al/en/?p=553"
+  },
+  {
+   "title": "Albania e-Visa portal",
+   "url": "https://e-visa.al/"
+  },
+  {
+   "title": "Trend News Agency: Albania ends visa-free travel with Kazakhstan from 17 January 2027",
+   "url": "https://www.trend.az/casia/kazakhstan/4252684.html"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Albania",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Albania"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Albanian citizens",
+   "colour": "#0f766e",
+   "description": "Albanian citizens enter freely."
+  },
+  "eu": {
+   "label": "Visa-free, ID card accepted",
+   "colour": "#2f5fb3",
+   "description": "No visa for up to 90 days in any 180-day period. A national ID card can be used instead of a passport."
+  },
+  "free1y": {
+   "label": "Visa-free 1 year",
+   "colour": "#0e7490",
+   "description": "No visa for up to one year."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#0b5d2e",
+   "description": "No visa for up to 90 days in any 180-day period."
+  },
+  "seasonal": {
+   "label": "Visa-free until 31 Dec 2026",
+   "colour": "#c98a12",
+   "description": "No visa for tourism from 15 April to 31 December 2026, with a valid passport."
+  },
+  "visa": {
+   "label": "e-Visa required",
+   "colour": "#c4352b",
+   "description": "Apply online for an e-Visa (e-visa.al) before travelling, unless you hold a Schengen, EU, UK or US visa or residence permit (see the summary above)."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "home"
+  },
+  {
+   "passport": "Algeria",
+   "status": "visa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free90"
+  },
+  {
+   "passport": "Angola",
+   "status": "visa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "free90"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free90"
+  },
+  {
+   "passport": "Armenia",
+   "status": "free90"
+  },
+  {
+   "passport": "Australia",
+   "status": "free90"
+  },
+  {
+   "passport": "Austria",
+   "status": "eu"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "free90"
+  },
+  {
+   "passport": "Bahamas",
+   "status": "free90"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "visa"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "visa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "free90"
+  },
+  {
+   "passport": "Belarus",
+   "status": "visa"
+  },
+  {
+   "passport": "Belgium",
+   "status": "eu"
+  },
+  {
+   "passport": "Belize",
+   "status": "visa"
+  },
+  {
+   "passport": "Benin",
+   "status": "visa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "visa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "visa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "eu"
+  },
+  {
+   "passport": "Botswana",
+   "status": "visa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free90"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free90"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free90"
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free90"
+  },
+  {
+   "passport": "Brunei",
+   "status": "free90"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "eu"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "visa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "visa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "visa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "visa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free90"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Chad",
+   "status": "visa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free90"
+  },
+  {
+   "passport": "China",
+   "status": "free90"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free90"
+  },
+  {
+   "passport": "Comoros",
+   "status": "visa"
+  },
+  {
+   "passport": "Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "free90"
+  },
+  {
+   "passport": "Croatia",
+   "status": "eu"
+  },
+  {
+   "passport": "Cuba",
+   "status": "visa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "eu"
+  },
+  {
+   "passport": "Czechia",
+   "status": "eu"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "eu"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "visa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "visa"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "visa"
+  },
+  {
+   "passport": "Egypt",
+   "status": "visa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "free90"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "visa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "eu"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "visa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "visa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "visa"
+  },
+  {
+   "passport": "Finland",
+   "status": "eu"
+  },
+  {
+   "passport": "France",
+   "status": "eu"
+  },
+  {
+   "passport": "Gabon",
+   "status": "visa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free90"
+  },
+  {
+   "passport": "Germany",
+   "status": "eu"
+  },
+  {
+   "passport": "Ghana",
+   "status": "visa"
+  },
+  {
+   "passport": "Greece",
+   "status": "eu"
+  },
+  {
+   "passport": "Grenada",
+   "status": "visa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "free90"
+  },
+  {
+   "passport": "Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "visa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "visa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "visa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "free90"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in any 180-day period."
+  },
+  {
+   "passport": "Hungary",
+   "status": "eu"
+  },
+  {
+   "passport": "Iceland",
+   "status": "eu"
+  },
+  {
+   "passport": "India",
+   "status": "visa"
+  },
+  {
+   "passport": "Indonesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Iran",
+   "status": "visa",
+   "note": "e-Visa required in all cases: holding a Schengen, EU, UK or US visa or residence permit does not exempt Iranian citizens."
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "eu"
+  },
+  {
+   "passport": "Israel",
+   "status": "free90"
+  },
+  {
+   "passport": "Italy",
+   "status": "eu"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "visa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "visa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free90"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "free90",
+   "note": "Visa-free until 16 January 2027. From 17 January 2027, a visa is required."
+  },
+  {
+   "passport": "Kenya",
+   "status": "visa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "visa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "eu"
+  },
+  {
+   "passport": "Kuwait",
+   "status": "free90"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "visa"
+  },
+  {
+   "passport": "Laos",
+   "status": "visa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "eu"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "visa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "visa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "visa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "eu"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "eu"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "eu"
+  },
+  {
+   "passport": "Macao",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in any 180-day period."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "visa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "visa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free90"
+  },
+  {
+   "passport": "Maldives",
+   "status": "visa"
+  },
+  {
+   "passport": "Mali",
+   "status": "visa"
+  },
+  {
+   "passport": "Malta",
+   "status": "eu"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "visa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "free90"
+  },
+  {
+   "passport": "Mexico",
+   "status": "free90"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "visa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free90"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free90"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "visa"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "eu"
+  },
+  {
+   "passport": "Morocco",
+   "status": "visa"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "visa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "visa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "visa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "visa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "visa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "eu"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free90"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "free90"
+  },
+  {
+   "passport": "Niger",
+   "status": "visa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "visa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "visa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "eu"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa"
+  },
+  {
+   "passport": "Norway",
+   "status": "eu"
+  },
+  {
+   "passport": "Oman",
+   "status": "visa"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Palau",
+   "status": "visa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "free90"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "free90"
+  },
+  {
+   "passport": "Peru",
+   "status": "free90"
+  },
+  {
+   "passport": "Philippines",
+   "status": "visa"
+  },
+  {
+   "passport": "Poland",
+   "status": "eu"
+  },
+  {
+   "passport": "Portugal",
+   "status": "eu"
+  },
+  {
+   "passport": "Qatar",
+   "status": "seasonal"
+  },
+  {
+   "passport": "Romania",
+   "status": "eu"
+  },
+  {
+   "passport": "Russia",
+   "status": "visa"
+  },
+  {
+   "passport": "Rwanda",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free90"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "visa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "visa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "visa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "visa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "seasonal"
+  },
+  {
+   "passport": "Senegal",
+   "status": "visa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "eu"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free90"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "visa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free90"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "eu"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "eu"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "visa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free90"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "eu"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "visa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "visa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "eu"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "eu"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "free90"
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "visa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "visa"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "visa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "visa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "free90"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "visa"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "free90"
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "visa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "visa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free90"
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free90"
+  },
+  {
+   "passport": "United States",
+   "status": "free1y",
+   "note": "Visa-free for up to one year. After a year, you must stay outside Albania for 90 days before coming back."
+  },
+  {
+   "passport": "Uruguay",
+   "status": "free90"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "visa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free90"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "free90"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "visa"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "visa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "visa"
+  }
+ ]
+}

@@ -221,6 +221,12 @@
    "name": "Serbia",
    "file": "data/serbia.json",
    "region": "Europe"
+  },
+  {
+   "id": "al",
+   "name": "Albania",
+   "file": "data/albania.json",
+   "region": "Europe"
   }
  ]
 }

@@ -1873,6 +1873,42 @@
      ]
     }
    ]
+  },
+  "rs": {
+   "manual": [
+    "visa-holder-rule",
+    "id-card-entry"
+   ],
+   "sources": [
+    {
+     "id": "rs-official-1",
+     "kind": "text",
+     "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-requirements",
+     "soft": true
+    },
+    {
+     "id": "rs-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Serbia&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Serbia",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "suspend",
+      "reintroduc"
+     ]
+    },
+    {
+     "id": "rs-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "Serbia"
+     ]
+    }
+   ]
   }
  }
 }

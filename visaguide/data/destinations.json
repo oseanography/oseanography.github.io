@@ -215,6 +215,12 @@
    "name": "Montenegro",
    "file": "data/montenegro.json",
    "region": "Europe"
+  },
+  {
+   "id": "rs",
+   "name": "Serbia",
+   "file": "data/serbia.json",
+   "region": "Europe"
   }
  ]
 }

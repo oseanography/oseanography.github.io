@@ -44,6 +44,7 @@ async function start() {
   const topo = await fetch("data/world-50m.json").then(r => r.json());
   world = topojson.feature(topo, topo.objects.countries).features
     .filter(f => f.properties.name !== "Antarctica");
+  world = splitShapes(world, mapNames._splitShapes || {});
   // The dropdown is grouped by continent ("region" in destinations.json), each group sorted A-Z.
   // A destination with no region goes in an "Other" group at the end.
   // The first option, "World map", is the start page: a map of every destination covered so far.
@@ -103,6 +104,28 @@ async function load(file) {
   render();
 }
 
+// Some map shapes include overseas parts (France's includes French Guiana, Martinique, ...).
+// Split those parts off as shapes of their own, named in map-names.json (_splitShapes).
+function splitShapes(features, rules) {
+  const out = [];
+  for (const f of features) {
+    const boxes = rules[f.properties.name];
+    if (!boxes || f.geometry.type !== "MultiPolygon") { out.push(f); continue; }
+    const parts = {};   // new shape name -> polygons
+    const rest = [];
+    for (const poly of f.geometry.coordinates) {
+      const [lon, lat] = poly[0][0];
+      const name = Object.keys(boxes).find(n => n !== "_about" &&
+        lon >= boxes[n][0] && lon <= boxes[n][1] && lat >= boxes[n][2] && lat <= boxes[n][3]);
+      if (name) (parts[name] = parts[name] || []).push(poly); else rest.push(poly);
+    }
+    out.push({ ...f, geometry: { type: "MultiPolygon", coordinates: rest } });
+    for (const [name, polys] of Object.entries(parts))
+      out.push({ type: "Feature", properties: { name }, geometry: { type: "MultiPolygon", coordinates: polys } });
+  }
+  return out;
+}
+
 // ---------- Start page: coverage map ----------
 // Covered destinations are coloured, everything else stays grey. Click a coloured place to open it.
 const COVERED = "#2f6fd6";
@@ -121,6 +144,11 @@ function showCoverage() {
   picked = null;
   const byShape = {};
   for (const d of destinations) for (const s of shapesFor(d)) byShape[s] = d;
+  // Places covered by another destination's page, e.g. Cyprus -> Europe (Schengen area).
+  for (const [shape, c] of Object.entries(mapNames._coverageLabels || {})) {
+    const d = destinations.find(d => d.id === c.destination);
+    if (d) byShape[shape] = d;
+  }
   const main = document.querySelector("main");
   main.classList.add("overview");
   main.classList.remove("searching");
@@ -228,7 +256,9 @@ function showTip(ev, p) {
   if (!data) {   // start page: name the destination, e.g. "Germany: Europe (Schengen area)"
     const label = (mapNames._mapLabels || {})[p.shapeName] || p.shapeName;
     const d = p.dest;
-    els.tip.textContent = !d ? `${label}: not covered yet`
+    const own = (mapNames._coverageLabels || {})[p.shapeName];
+    els.tip.textContent = own && d ? `${own.label}, click to open`
+      : !d ? `${label}: not covered yet`
       : (d.name === label ? `${label}: click to open` : `${label}: ${d.name}, click to open`);
     return;
   }

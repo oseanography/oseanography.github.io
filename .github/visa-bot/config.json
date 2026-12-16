@@ -1909,6 +1909,42 @@
      ]
     }
    ]
+  },
+  "al": {
+   "manual": [
+    "visa-holder-rule",
+    "id-card-entry"
+   ],
+   "sources": [
+    {
+     "id": "al-official-1",
+     "kind": "text",
+     "url": "https://punetejashtme.gov.al/en/?p=553",
+     "soft": true
+    },
+    {
+     "id": "al-wikipedia-changes",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_policy_of_Albania&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_policy_of_Albania",
+     "keywords": [
+      "visa-exempt",
+      "visa exemption",
+      "visa-free",
+      "suspend",
+      "reintroduc"
+     ]
+    },
+    {
+     "id": "al-wikipedia-bno",
+     "kind": "wiki-keywords",
+     "url": "https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_British_Nationals_(Overseas)&action=raw",
+     "page": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)",
+     "keywords": [
+      "Albania"
+     ]
+    }
+   ]
   }
  }
 }

@@ -21,6 +21,8 @@ const els = {
 let world = null;           // map shapes, loaded once
 let mapNames = {};          // map shape name -> passport name (data/map-names.json)
 let picked = null;          // passport chosen by clicking the map
+let lastSearch = "";        // what the search box held, kept when switching destination
+let lastPicked = null;      // passport picked on the map, kept when switching destination
 
 let data = null;            // the currently loaded destination file (null = start page coverage map)
 let destinations = [];      // data/destinations.json
@@ -82,8 +84,9 @@ async function load(file) {
   const loaded = await fetch(file, { cache: "no-cache" }).then(r => r.json());
   if (destinations.find(d => d.id === els.destination.value)?.file !== file) return;  // picked another one meanwhile
   data = loaded;
-  picked = null;
-  els.search.value = "";
+  // Keep the passport search from the previous destination, so visitors don't have to type it again.
+  picked = lastPicked && data.entries.some(e => e.passport === lastPicked) ? lastPicked : null;
+  els.search.value = picked || lastSearch;
   els.search.disabled = false;
   els.search.placeholder = "Type a country/territory/issuing authority, e.g. Japan";
   document.querySelector("main").classList.remove("overview");
@@ -302,6 +305,7 @@ function renderFilters() {
 }
 
 function render() {
+  lastSearch = els.search.value;
   const q = norm(els.search.value);
   const names = e => [e.passport, ...(aliases[e.passport] || [])];
   // Exact other-name hits (e.g. "USA", "UAE") go first, then any word starting with what was typed.
@@ -316,6 +320,7 @@ function render() {
     .sort((a, b) => codeRank(b) - codeRank(a) || exact(b) - exact(a));
 
   if (picked && els.search.value !== picked) picked = null;
+  lastPicked = picked;
   // While searching, show the matching cards above the map and hide the status buttons.
   document.querySelector("main").classList.toggle("searching", !!q);
   updateMap(shown);

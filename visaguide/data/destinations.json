@@ -227,6 +227,12 @@
    "name": "Albania",
    "file": "data/albania.json",
    "region": "Europe"
+  },
+  {
+   "id": "kz",
+   "name": "Kazakhstan",
+   "file": "data/kazakhstan.json",
+   "region": "Asia"
   }
  ]
 }

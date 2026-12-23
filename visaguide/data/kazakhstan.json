@@ -1,0 +1,935 @@
+{
+ "destination": "Kazakhstan",
+ "lastChecked": "2026-12-23",
+ "summary": "Rules for short visits to Kazakhstan. Most 30-day visa-free visitors can return as often as they like, but can stay no more than 90 days in total in any 180-day period. Kazakhstan is introducing QazETA, a free online entry permit for visa-free visitors: apply at qazeta.kz at least 72 hours before travelling. It is valid for 180 days. It is being phased in, and until 30 June 2027 nobody is refused entry for not having one. From 1 July 2027 it is mandatory. Children under 16, people aged 65 and over, and holders of a Kazakhstan visa or residence permit do not need one. The e-Visa needs an invitation from a host or tour operator in Kazakhstan, and can only be used at international airports. Your hotel or host must report your arrival to the authorities within 3 working days.",
+ "transitLabel": "Transit visa needed",
+ "transitNote": "Transit: changing planes without leaving the airport's international transit area does not need a QazETA.",
+ "sources": [
+  {
+   "title": "Ministry of Foreign Affairs of Kazakhstan: Visa regime for foreign citizens (table by country)",
+   "url": "https://www.gov.kz/org/mfa/activities/34747?parentId=3053&lang=en"
+  },
+  {
+   "title": "Government Resolution No. 890 of 10 October 2026: visa-free list and QazETA rules (in Russian)",
+   "url": "https://zakon.uchet.kz/rus/docs/P2600000890"
+  },
+  {
+   "title": "Ministry of Foreign Affairs of Kazakhstan: Electronic entry authorization (QazETA)",
+   "url": "https://www.gov.kz/org/mfa/press/article/details/253813?lang=en"
+  },
+  {
+   "title": "Embassy of Kazakhstan in Amman: How to get a QazETA",
+   "url": "https://www.gov.kz/org/mfa-amman/press/article/details/254014?lang=en"
+  },
+  {
+   "title": "Embassy of Kazakhstan in Malaysia: e-Visa and eligible countries",
+   "url": "https://www.gov.kz/memleket/entities/mfa-kuala-lumpur/press/article/details/139561?lang=en"
+  },
+  {
+   "title": "GOV.UK: Kazakhstan entry requirements",
+   "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/entry-requirements"
+  },
+  {
+   "title": "The Astana Times: Hong Kong and Macao visa-free stay to be extended (December 2026)",
+   "url": "https://astanatimes.com/2026/12/kazakhstan-and-china-strengthen-strategic-partnership-extend-visa-free-stay-in-hong-kong-and-macao/"
+  },
+  {
+   "title": "Qazinform: Visa-free agreement with Albania ends on 17 January 2027",
+   "url": "https://qazinform.com/news/albania-sets-date-for-ending-visa-free-travel-for-kazakh-citizens-5ef19b"
+  },
+  {
+   "title": "Wikipedia: Visa policy of Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Kazakhstan"
+  },
+  {
+   "title": "Wikipedia: Visa requirements for British Nationals (Overseas)",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_British_Nationals_(Overseas)"
+  },
+  {
+   "title": "Map shapes: Natural Earth (public domain), via world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  }
+ ],
+ "statuses": {
+  "home": {
+   "label": "Kazakhstan citizens",
+   "colour": "#0f766e",
+   "description": "Citizens of Kazakhstan enter freely."
+  },
+  "free90": {
+   "label": "Visa-free 90 days",
+   "colour": "#0b5d2e",
+   "description": "No visa for up to 90 days."
+  },
+  "free60": {
+   "label": "Visa-free 60 days",
+   "colour": "#2f5fb3",
+   "description": "No visa for up to 60 days."
+  },
+  "free30": {
+   "label": "Visa-free 30 days",
+   "colour": "#1a8a45",
+   "description": "No visa for up to 30 days per visit."
+  },
+  "free28": {
+   "label": "Visa-free 28 days",
+   "colour": "#5f9e2f",
+   "description": "No visa for up to 28 days."
+  },
+  "free14": {
+   "label": "Visa-free 14 days",
+   "colour": "#8a9a1f",
+   "description": "No visa for up to 14 days per visit."
+  },
+  "voa": {
+   "label": "Visa on arrival",
+   "colour": "#c98a12",
+   "description": "Get a visa on arrival in Kazakhstan."
+  },
+  "evisa": {
+   "label": "e-Visa",
+   "colour": "#d9772b",
+   "description": "Apply online for an e-Visa at vmp.gov.kz before travelling. You need an invitation from Kazakhstan first."
+  },
+  "refused": {
+   "label": "Entry refused",
+   "colour": "#6b4fa0",
+   "description": "This passport is not accepted for entry to Kazakhstan."
+  },
+  "visa": {
+   "label": "Visa required",
+   "colour": "#c4352b",
+   "description": "Apply for a visa at an embassy or consulate of Kazakhstan before travelling."
+  }
+ },
+ "entries": [
+  {
+   "passport": "Afghanistan",
+   "status": "visa"
+  },
+  {
+   "passport": "Albania",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days, but the visa-free agreement between Albania and Kazakhstan ends on 17 January 2027. Check with an embassy or consulate of Kazakhstan if travelling on or after that date."
+  },
+  {
+   "passport": "Algeria",
+   "status": "evisa"
+  },
+  {
+   "passport": "Andorra",
+   "status": "free90"
+  },
+  {
+   "passport": "Angola",
+   "status": "evisa"
+  },
+  {
+   "passport": "Antigua and Barbuda",
+   "status": "evisa"
+  },
+  {
+   "passport": "Argentina",
+   "status": "free30"
+  },
+  {
+   "passport": "Armenia",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in any 180-day period."
+  },
+  {
+   "passport": "Australia",
+   "status": "free30"
+  },
+  {
+   "passport": "Austria",
+   "status": "free30"
+  },
+  {
+   "passport": "Azerbaijan",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in any 180-day period."
+  },
+  {
+   "passport": "Bahamas",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bahrain",
+   "status": "free30"
+  },
+  {
+   "passport": "Bangladesh",
+   "status": "evisa"
+  },
+  {
+   "passport": "Barbados",
+   "status": "free28"
+  },
+  {
+   "passport": "Belarus",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in any 180-day period."
+  },
+  {
+   "passport": "Belgium",
+   "status": "free30"
+  },
+  {
+   "passport": "Belize",
+   "status": "evisa"
+  },
+  {
+   "passport": "Benin",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bhutan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bolivia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bosnia and Herzegovina",
+   "status": "evisa"
+  },
+  {
+   "passport": "Botswana",
+   "status": "evisa"
+  },
+  {
+   "passport": "Brazil",
+   "status": "free30"
+  },
+  {
+   "passport": "British citizens / United Kingdom",
+   "status": "free30"
+  },
+  {
+   "passport": "British National (Overseas)",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days per visit. The official list names only the United Kingdom and does not mention BN(O) passports. Wikipedia lists BN(O) as visa-free, but if you are unsure, check with an embassy or consulate of Kazakhstan before travelling."
+  },
+  {
+   "passport": "British Overseas Territories citizen",
+   "status": "free30",
+   "note": "Visa-free for up to 30 days per visit. The official list names only the United Kingdom and does not mention BOTC passports. If you are unsure, check with an embassy or consulate of Kazakhstan before travelling."
+  },
+  {
+   "passport": "Brunei",
+   "status": "evisa"
+  },
+  {
+   "passport": "Bulgaria",
+   "status": "free30"
+  },
+  {
+   "passport": "Burkina Faso",
+   "status": "evisa"
+  },
+  {
+   "passport": "Burundi",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cambodia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cameroon",
+   "status": "evisa"
+  },
+  {
+   "passport": "Canada",
+   "status": "free30"
+  },
+  {
+   "passport": "Cape Verde",
+   "status": "visa"
+  },
+  {
+   "passport": "Central African Republic",
+   "status": "evisa"
+  },
+  {
+   "passport": "Chad",
+   "status": "evisa"
+  },
+  {
+   "passport": "Chile",
+   "status": "free30"
+  },
+  {
+   "passport": "China",
+   "label": "China (mainland)",
+   "status": "free30"
+  },
+  {
+   "passport": "Colombia",
+   "status": "free30"
+  },
+  {
+   "passport": "Comoros",
+   "status": "evisa"
+  },
+  {
+   "passport": "Congo",
+   "status": "evisa"
+  },
+  {
+   "passport": "Costa Rica",
+   "status": "evisa"
+  },
+  {
+   "passport": "Croatia",
+   "status": "free30"
+  },
+  {
+   "passport": "Cuba",
+   "status": "evisa"
+  },
+  {
+   "passport": "Cyprus",
+   "status": "free30"
+  },
+  {
+   "passport": "Czechia",
+   "status": "free30"
+  },
+  {
+   "passport": "DR Congo",
+   "status": "visa"
+  },
+  {
+   "passport": "Denmark",
+   "status": "free30"
+  },
+  {
+   "passport": "Djibouti",
+   "status": "evisa"
+  },
+  {
+   "passport": "Dominica",
+   "status": "evisa"
+  },
+  {
+   "passport": "Dominican Republic",
+   "status": "free60"
+  },
+  {
+   "passport": "Ecuador",
+   "status": "free30"
+  },
+  {
+   "passport": "Egypt",
+   "status": "evisa"
+  },
+  {
+   "passport": "El Salvador",
+   "status": "evisa"
+  },
+  {
+   "passport": "Equatorial Guinea",
+   "status": "visa"
+  },
+  {
+   "passport": "Eritrea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Estonia",
+   "status": "free30"
+  },
+  {
+   "passport": "Eswatini",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ethiopia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Fiji",
+   "status": "evisa"
+  },
+  {
+   "passport": "Finland",
+   "status": "free30"
+  },
+  {
+   "passport": "France",
+   "status": "free30"
+  },
+  {
+   "passport": "Gabon",
+   "status": "evisa"
+  },
+  {
+   "passport": "Gambia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Georgia",
+   "status": "free90"
+  },
+  {
+   "passport": "Germany",
+   "status": "free30"
+  },
+  {
+   "passport": "Ghana",
+   "status": "evisa"
+  },
+  {
+   "passport": "Greece",
+   "status": "free30"
+  },
+  {
+   "passport": "Grenada",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guatemala",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guinea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guinea-Bissau",
+   "status": "evisa"
+  },
+  {
+   "passport": "Guyana",
+   "status": "evisa"
+  },
+  {
+   "passport": "Haiti",
+   "status": "evisa"
+  },
+  {
+   "passport": "Honduras",
+   "status": "evisa"
+  },
+  {
+   "passport": "Hong Kong",
+   "status": "free14",
+   "note": "Visa-free for up to 14 days. An agreement signed in December 2026 will extend this to 30 days, but it is not in force yet and the start date has not been announced."
+  },
+  {
+   "passport": "Hungary",
+   "status": "free30"
+  },
+  {
+   "passport": "Iceland",
+   "status": "free30"
+  },
+  {
+   "passport": "India",
+   "status": "free14",
+   "note": "Visa-free for up to 14 days per visit, and no more than 42 days in any 180-day period."
+  },
+  {
+   "passport": "Indonesia",
+   "status": "free30"
+  },
+  {
+   "passport": "Iran",
+   "status": "free14",
+   "note": "Visa-free for up to 14 days per visit, and no more than 42 days in any 180-day period."
+  },
+  {
+   "passport": "Iraq",
+   "status": "visa"
+  },
+  {
+   "passport": "Ireland",
+   "status": "free30"
+  },
+  {
+   "passport": "Israel",
+   "status": "free30"
+  },
+  {
+   "passport": "Italy",
+   "status": "free30"
+  },
+  {
+   "passport": "Ivory Coast",
+   "status": "evisa"
+  },
+  {
+   "passport": "Jamaica",
+   "status": "evisa"
+  },
+  {
+   "passport": "Japan",
+   "status": "free30"
+  },
+  {
+   "passport": "Jordan",
+   "status": "visa"
+  },
+  {
+   "passport": "Kazakhstan",
+   "status": "home"
+  },
+  {
+   "passport": "Kenya",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kiribati",
+   "status": "evisa"
+  },
+  {
+   "passport": "Kosovo",
+   "status": "refused",
+   "note": "Entry and transit are refused to holders of Kosovo passports, even without leaving the aircraft."
+  },
+  {
+   "passport": "Kuwait",
+   "status": "free30"
+  },
+  {
+   "passport": "Kyrgyzstan",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in any 180-day period."
+  },
+  {
+   "passport": "Laos",
+   "status": "evisa"
+  },
+  {
+   "passport": "Latvia",
+   "status": "free30"
+  },
+  {
+   "passport": "Lebanon",
+   "status": "evisa"
+  },
+  {
+   "passport": "Lesotho",
+   "status": "evisa"
+  },
+  {
+   "passport": "Liberia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Libya",
+   "status": "visa"
+  },
+  {
+   "passport": "Liechtenstein",
+   "status": "free30"
+  },
+  {
+   "passport": "Lithuania",
+   "status": "free30"
+  },
+  {
+   "passport": "Luxembourg",
+   "status": "free30"
+  },
+  {
+   "passport": "Macao",
+   "status": "free14",
+   "note": "Visa-free for up to 14 days. An agreement signed in December 2026 will extend this to 30 days, but it is not in force yet and the start date has not been announced."
+  },
+  {
+   "passport": "Madagascar",
+   "status": "evisa"
+  },
+  {
+   "passport": "Malawi",
+   "status": "evisa"
+  },
+  {
+   "passport": "Malaysia",
+   "status": "free30"
+  },
+  {
+   "passport": "Maldives",
+   "status": "free30"
+  },
+  {
+   "passport": "Mali",
+   "status": "evisa"
+  },
+  {
+   "passport": "Malta",
+   "status": "free30"
+  },
+  {
+   "passport": "Marshall Islands",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mauritania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Mauritius",
+   "status": "voa",
+   "note": "Visa on arrival, according to the Ministry of Foreign Affairs list. Check with an embassy or consulate of Kazakhstan before travelling."
+  },
+  {
+   "passport": "Mexico",
+   "status": "free30"
+  },
+  {
+   "passport": "Micronesia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Moldova",
+   "status": "free90"
+  },
+  {
+   "passport": "Monaco",
+   "status": "free30"
+  },
+  {
+   "passport": "Mongolia",
+   "status": "free90"
+  },
+  {
+   "passport": "Montenegro",
+   "status": "evisa"
+  },
+  {
+   "passport": "Morocco",
+   "status": "free30"
+  },
+  {
+   "passport": "Mozambique",
+   "status": "evisa"
+  },
+  {
+   "passport": "Myanmar",
+   "status": "evisa"
+  },
+  {
+   "passport": "Namibia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Naoero (Nauru)",
+   "status": "evisa"
+  },
+  {
+   "passport": "Nepal",
+   "status": "evisa"
+  },
+  {
+   "passport": "Netherlands",
+   "status": "free30"
+  },
+  {
+   "passport": "New Zealand",
+   "status": "free30"
+  },
+  {
+   "passport": "Nicaragua",
+   "status": "free30"
+  },
+  {
+   "passport": "Niger",
+   "status": "evisa"
+  },
+  {
+   "passport": "Nigeria",
+   "status": "evisa"
+  },
+  {
+   "passport": "North Korea",
+   "status": "evisa"
+  },
+  {
+   "passport": "North Macedonia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Northern Cyprus",
+   "status": "visa",
+   "note": "Passport not on any Kazakhstan list. Check with an embassy or consulate of Kazakhstan before travelling."
+  },
+  {
+   "passport": "Norway",
+   "status": "free30"
+  },
+  {
+   "passport": "Oman",
+   "status": "free30"
+  },
+  {
+   "passport": "Pakistan",
+   "status": "visa",
+   "note": "Visa required. The e-Visa is available for business visits only (category B3)."
+  },
+  {
+   "passport": "Palau",
+   "status": "evisa"
+  },
+  {
+   "passport": "Palestine",
+   "status": "visa"
+  },
+  {
+   "passport": "Panama",
+   "status": "evisa"
+  },
+  {
+   "passport": "Papua New Guinea",
+   "status": "evisa"
+  },
+  {
+   "passport": "Paraguay",
+   "status": "evisa"
+  },
+  {
+   "passport": "Peru",
+   "status": "evisa"
+  },
+  {
+   "passport": "Philippines",
+   "status": "free30"
+  },
+  {
+   "passport": "Poland",
+   "status": "free30"
+  },
+  {
+   "passport": "Portugal",
+   "status": "free30"
+  },
+  {
+   "passport": "Qatar",
+   "status": "free30"
+  },
+  {
+   "passport": "Romania",
+   "status": "free30"
+  },
+  {
+   "passport": "Russia",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in any 180-day period."
+  },
+  {
+   "passport": "Rwanda",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saint Kitts and Nevis",
+   "status": "free90"
+  },
+  {
+   "passport": "Saint Lucia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saint Vincent and the Grenadines",
+   "status": "evisa"
+  },
+  {
+   "passport": "Samoa",
+   "status": "evisa"
+  },
+  {
+   "passport": "San Marino",
+   "status": "free90"
+  },
+  {
+   "passport": "Sao Tome and Principe",
+   "status": "evisa"
+  },
+  {
+   "passport": "Saudi Arabia",
+   "status": "free30"
+  },
+  {
+   "passport": "Senegal",
+   "status": "evisa"
+  },
+  {
+   "passport": "Serbia",
+   "status": "free30"
+  },
+  {
+   "passport": "Seychelles",
+   "status": "free30"
+  },
+  {
+   "passport": "Sierra Leone",
+   "status": "evisa"
+  },
+  {
+   "passport": "Singapore",
+   "status": "free30"
+  },
+  {
+   "passport": "Slovakia",
+   "status": "free30"
+  },
+  {
+   "passport": "Slovenia",
+   "status": "free30"
+  },
+  {
+   "passport": "Solomon Islands",
+   "status": "visa"
+  },
+  {
+   "passport": "Somalia",
+   "status": "visa"
+  },
+  {
+   "passport": "South Africa",
+   "status": "evisa"
+  },
+  {
+   "passport": "South Korea",
+   "status": "free30"
+  },
+  {
+   "passport": "South Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Spain",
+   "status": "free30"
+  },
+  {
+   "passport": "Sri Lanka",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sudan",
+   "status": "visa"
+  },
+  {
+   "passport": "Suriname",
+   "status": "evisa"
+  },
+  {
+   "passport": "Sweden",
+   "status": "free30"
+  },
+  {
+   "passport": "Switzerland",
+   "status": "free30"
+  },
+  {
+   "passport": "Syria",
+   "status": "visa"
+  },
+  {
+   "passport": "Taiwan",
+   "status": "visa",
+   "note": "Visa required. Taiwan passports cannot be used for the e-Visa: apply at an embassy or consulate of Kazakhstan."
+  },
+  {
+   "passport": "Tajikistan",
+   "status": "free90"
+  },
+  {
+   "passport": "Tanzania",
+   "status": "evisa"
+  },
+  {
+   "passport": "Thailand",
+   "status": "free30"
+  },
+  {
+   "passport": "Timor-Leste",
+   "status": "visa"
+  },
+  {
+   "passport": "Togo",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tonga",
+   "status": "evisa"
+  },
+  {
+   "passport": "Trinidad and Tobago",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tunisia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Türkiye (Turkey)",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in any 180-day period."
+  },
+  {
+   "passport": "Turkmenistan",
+   "status": "evisa"
+  },
+  {
+   "passport": "Tuvalu",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uganda",
+   "status": "evisa"
+  },
+  {
+   "passport": "Ukraine",
+   "status": "free90",
+   "note": "Visa-free for up to 90 days in any 180-day period."
+  },
+  {
+   "passport": "United Arab Emirates",
+   "status": "free30"
+  },
+  {
+   "passport": "United States",
+   "status": "free30"
+  },
+  {
+   "passport": "Uruguay",
+   "status": "evisa"
+  },
+  {
+   "passport": "Uzbekistan",
+   "status": "free90"
+  },
+  {
+   "passport": "Vanuatu",
+   "status": "evisa"
+  },
+  {
+   "passport": "Vatican City",
+   "status": "free30"
+  },
+  {
+   "passport": "Venezuela",
+   "status": "evisa"
+  },
+  {
+   "passport": "Vietnam",
+   "status": "free30"
+  },
+  {
+   "passport": "Yemen",
+   "status": "visa"
+  },
+  {
+   "passport": "Zambia",
+   "status": "evisa"
+  },
+  {
+   "passport": "Zimbabwe",
+   "status": "evisa"
+  }
+ ]
+}

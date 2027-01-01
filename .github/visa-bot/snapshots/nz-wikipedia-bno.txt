@@ -1,0 +1,14 @@
+|-
+| {{flag|New Zealand}}
+| {{yes2|[[New Zealand Electronic Travel Authority|Electronic Travel Authority]]}}
+| 3 months
+|
+*May enter using [[SmartGate|eGate]].
+*Holders of a British non-citizen passport who can provide evidence of the [[Right of abode in the United Kingdom|right to reside permanently in the United Kingdom]] may be granted a Visitor Visa current for six months on arrival, subject to meeting character requirements and providing that the purposes of the visit do not include medical consultation or treatment.  [[New Zealand Electronic Travel Authority|Electronic Travel Authority]] must be obtained prior to departure.
+*Holders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the [[Trans-Tasman Travel Arrangement]]), subject to meeting character requirements and obtaining an [[New Zealand Electronic Travel Authority|Electronic Travel Authority]] prior to departure.
+|-
+| [[Antarctica]]
+| 
+| Special permits required for {{Flag|French Southern and Antarctic Lands}}, {{flag|Argentine Antarctica}}, {{flagicon|Australia}} [[Australian Antarctic Territory]], {{flagicon|Bouvet Island}} [[Bouvet Island]], {{flagicon|Antártica Chilena Province}} [[Chilean Antarctic Territory]], {{flagicon|Australia}} [[Heard Island and McDonald Islands]], {{flagicon|Norway}} [[Peter I Island]], {{flagicon|Norway}} [[Queen Maud Land]], {{flagicon|New Zealand}} [[Ross Dependency]].
+|}
+When in a country where there is no British embassy, British Nationals (Overseas) may get help from the embassy of any other [[Commonwealth of Nations|commonwealth]] country present in that country. There are also informal arrangements with some other countries, including New Zealand and Australia, to help British nationals in some countries.

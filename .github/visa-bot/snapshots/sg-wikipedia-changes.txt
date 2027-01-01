@@ -1,0 +1,172 @@
+However, citizens of certain countries and territories must obtain an [[electronic visa|e-Visa]].
+==Visa exemption==
+Citizens of the following countries and territories may enter Singapore without a visa for the following period:
+'''90 days'''
+{|
+|
+*{{flagdeco|EU}} All [[Member state of the European Union|European Union member states]]
+{|
+|
+*{{flag|Australia}}
+*{{flag|New Zealand}}
+*{{flag|Norway}}
+|valign="top"|
+*{{flag|South Korea}}
+*{{flag|Switzerland}}
+|valign="top"|
+*{{flag|United Kingdom}}{{bsup|1}}
+*{{flag|United States}}
+|
+|}
+|
+|}
+<sub>1 - Visa-free entry for holders of [[British passport]]s without proof of [[right of abode in the United Kingdom]] is shortened to 30 days.</sub>
+'''30 days'''
+{|
+|
+*{{flagdeco|ASEAN}} All [[Member states of the Association of Southeast Asian Nations|ASEAN member states]]
+*{{flagicon|GCC}} All [[Gulf Cooperation Council|Gulf Cooperation Council member states]]{{bsup|2}}<!-- (Please see talk page regarding the uncertain status of Saudi Arabia) -->
+{|
+|
+*{{flag|Albania}}
+*{{flag|Andorra}}
+*{{flag|Angola}}
+*{{flag|Antigua and Barbuda}}
+*{{flag|Argentina}}
+*{{flag|Bahamas}}
+*{{flag|Barbados}}
+*{{flag|Belize}}
+*{{flag|Benin}}
+*{{flag|Bhutan}}
+*{{flag|Bolivia}}
+*{{flag|Bosnia and Herzegovina}}
+*{{flag|Botswana}}
+*{{flag|Brazil}}
+*{{flag|Burkina Faso}}
+*{{flag|Burundi}}
+*{{flag|Cameroon}}
+*{{flag|Canada}}
+*{{flag|Cape Verde}}
+*{{flag|Central African Republic}}
+*{{flag|Chad}}
+*{{flag|Chile}}
+*{{flag|China}}{{bsup|1}}
+*{{flag|Colombia}}
+*{{flag|Comoros}}
+*{{flag|Congo}}
+*{{flag|DR Congo}}
+*{{flag|Costa Rica}}
+*{{flag|Cuba}}
+*{{flag|Djibouti}}
+*{{flag|Dominica}}
+*{{flag|Dominican Republic}}
+*{{flag|Ecuador}}
+*{{flag|El Salvador}}
+*{{flag|Equatorial Guinea}}
+*{{flag|Eritrea}}
+*{{flag|Eswatini}}
+*{{flag|Ethiopia}}
+|valign="top"|
+*{{flag|Fiji}}
+*{{flag|Gabon}}
+*{{flag|Gambia}}
+*{{flag|Ghana}}
+*{{flag|Grenada}}
+*{{flag|Guatemala}}
+*{{flag|Guinea}}
+*{{flag|Guinea-Bissau}}
+*{{flag|Guyana}}
+*{{flag|Haiti}}
+*{{flag|Honduras}}
+*{{flag|Hong Kong}}{{bsup|1}}
+*{{flag|Iceland}}
+*{{flag|Israel}}
+*{{flag|Ivory Coast}}
+*{{flag|Jamaica}}
+*{{flag|Japan}}
+*{{flag|Kenya}}
+*{{flag|Kiribati}}
+*{{flag|Lesotho}}
+*{{flag|Liberia}}
+*{{flag|Liechtenstein}}
+*{{flag|Macau}}{{bsup|1}}
+*{{flag|Madagascar}}
+*{{flag|Malawi}}
+*{{flag|Maldives}}
+*{{flag|Marshall Islands}}
+*{{flag|Mauritania}}
+*{{flag|Mauritius}}
+*{{flag|Mexico}}
+*{{flag|Micronesia}}
+*{{flag|Monaco}}
+*{{flag|Mongolia}}
+*{{flag|Montenegro}}
+*{{flag|Mozambique}}
+*{{flag|Namibia}}
+*{{flag|Nauru}}
+*{{flag|Nepal}}
+|valign="top"|
+*{{flag|Nicaragua}}
+*{{flag|Niger}}
+*{{flag|North Macedonia}}
+*{{flag|Palau}}
+*{{flag|Panama}}
+*{{flag|Papua New Guinea}}
+*{{flag|Paraguay}}
+*{{flag|Peru}}
+*{{flag|Rwanda}}
+*{{flag|Saint Kitts and Nevis}}
+*{{flag|Saint Lucia}}
+*{{flag|Saint Vincent and the Grenadines}}
+*{{flag|Samoa}}
+*{{flag|San Marino}}
+*{{flag|São Tomé and Príncipe}}
+*{{flag|Saudi Arabia}}
+*{{flag|Senegal}}
+*{{flag|Serbia}}
+*{{flag|Seychelles}}
+*{{flag|Sierra Leone}}
+*{{flag|Solomon Islands}}
+*{{flag|South Africa}}
+*{{flag|Sri Lanka}}
+*{{flag|Suriname}}
+*{{flag|Taiwan}}{{bsup|3}}
+*{{flag|Tanzania}}
+*{{flag|Togo}}
+*{{flag|Tonga}}
+*{{flag|Trinidad and Tobago}}
+*{{flag|Turkey}}
+*{{flag|Tuvalu}}
+*{{flag|Uganda}}
+*{{flag|Uruguay}}
+*{{flag|Vanuatu}}
+*{{flag|Vatican City}}
+*{{flag|Venezuela}}
+*{{flag|Zambia}}
+*{{flag|Zimbabwe}}
+|
+|}
+|
+|}
+<sub>1 - For [[Chinese citizens]] with [[People's Republic of China passports]], [[Hong Kong Special Administrative Region passports]] or [[Macao Special Administrative Region passports]] only.</sub><br />
+<sub>2 - Holders of [[Emirati passport|United Arab Emirates temporary passports]] are not eligible for visa exemption and must obtain a visa.</sub><br />
+<sub>3 - Holders of [[Taiwan passports]] who do not have the [[National without household registration|right of abode in Taiwan]] must hold a valid Taiwan re-entry permit to exempt visa requirement.</sub>
+|
+|}
+==Electronic visa (e-Visa)==
+Singapore categorises countries whose citizens require a visa to enter into two groups – Assessment Level I and Assessment Level II countries.
+===Assessment Level I Countries===
+Holders of normal passports or travel documents issued by Assessment Level I countries and territories may obtain an e-visa from the [[Immigration and Checkpoints Authority]] (ICA)'s online portal through a local Singaporean contact or a strategic partner in Singapore; if successful, the applicant can enter Singapore with a printout of the e-visa. Applicants may alternatively obtain a visa from one of its authorized visa agents outside Singapore, in which case a local Singaporean contact is not required.
+e-Visa and regular visa applications lodged by nationals of the following countries are processed in 3 working days, excluding the day the application was submitted. Visa requirement does not apply to holders of non-ordinary passports of these countries, with the exception of North Korea.
+e-Visa and regular visa applications lodged by holders of the following three travel documents are also processed in 3 working days, excluding the day the application was submitted:
+Holders of all passports or travel documents issued by Assessment Level II countries and territories may obtain an e-visa from the [[Immigration and Checkpoints Authority]] (ICA)'s online portal through a local Singaporean contact or a strategic partner in Singapore; if successful, the applicant can enter Singapore with a printout of the e-visa. Applicants may alternatively obtain a visa from one of its authorized visa agents outside Singapore – however, a "[[letter of introduction]] for Visa Application" to support the visa application is required, which can be issued by a local Singaporean contact or an authorised visa agent. e-Visa and regular visa applications lodged by nationals of the following countries and territories are processed in 3 working days, excluding the day the application was submitted.
+===Summary===
+{| class="wikitable" style="font-size: smaller"
+|+Summary of policies for visa-required countries
+! rowspan="2" |[[Nationality]]/document/identity
+! colspan="3" |Visa exemption by passport type
+! rowspan="2" |Transit without visa policy
+! colspan="2" |Visa application
+===Visa-Free Transit Facility (VFTF)===
+====Nationals of China and India====
+Nationals of {{CHN}}{{bsup|1}} and {{IND}} may enter Singapore without a visa for 96 hours if they are in transit to or from any third country by air, and possess a valid visa or long-term residence permit with validity of at least one month issued by [[Australia]], [[Canada]], [[Germany]], [[Japan]], [[New Zealand]], [[Switzerland]], [[United Kingdom]] or [[United States]]. [[Schengen visa]]s are also accepted if the visa allows entry into [[Germany]] or [[Switzerland]].

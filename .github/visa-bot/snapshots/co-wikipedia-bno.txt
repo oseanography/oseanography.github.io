@@ -1,0 +1,10 @@
+|- 
+| {{flag|Colombia}}
+| {{yes|Visa not required}}
+| 90 days 
+|
+*Extendable up to 180-days stay consecutively within a one-year period.
+|-
+| {{flagicon|Colombia}} [[San Andrés Island|San Andrés]] and [[Leticia, Amazonas|Leticia]]
+| {{yes-no|Tourist Card on arrival}}
+| Visitors arriving at [[Gustavo Rojas Pinilla International Airport]] and [[Alfredo Vásquez Cobo International Airport]] must buy tourist cards on arrival.

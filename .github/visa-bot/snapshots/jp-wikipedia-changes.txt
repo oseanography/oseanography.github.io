@@ -1,0 +1,266 @@
+==Visa policy map==
+[[File:Visa policy of Japan.svg|thumb|none|800px|Visa policy of Japan
+{{legend|#ED1C24|Japan}}
+{{legend|#008000|Visa not required - 90 days (extendable up to 6 months)}}
+{{legend|#22B14C|Visa not required - 90 days}}
+{{legend|#B5E61D|Visa not required - 30 days (pre-registration)}}
+{{legend|#DDF395|Visa not required - 15 days (pre-registration)}}
+{{legend|#9FD5BE|eVisa - 90 days}}
+{{legend|#C8D6D9|eVisa (conditional)}}
+{{legend|#C0C0C0|Visa-free for indirect landside transit (72 hours)}}
+{{legend|#000000|Admission refused}}]]
+==Visa exemption==
+[[File:Japan Landing Permission 90 Days 2011.jpg|thumb|200px|A Japanese temporary visitor landing permission sticker issued at the [[Haneda Airport]] on a [[Taiwan passport]] in 2011]]
+[[File:Japan Entry Passport Stamp, 2018.tif|thumb|200px|The Japanese temporary visitor landing permission stickers issued at the [[Narita Airport]] in 2018]]
+|- style="vertical-align:top;"
+|colspan="4"|'''90 days'''
+|-
+|colspan="4"|'''30 days'''
+|-
+|colspan="4"|'''15 days'''
+|-
+|
+{{Incomplete list|date=July 2017}}
+* Unknown: Barbados; 
+* 1 July 1955: West Germany (continues to apply to Germany)
+* 1 December 1955: France
+* 15 January 1956: Italy
+* 10 June 1956: Greece
+* 14 June 1956: Tunisia
+* 15 August 1956: Belgium and Denmark
+* 28 August 1956: Netherlands
+* 1 September 1956: Norway and Sweden
+* 15 April 1957: Liechtenstein and Switzerland
+* 19 April 1957: Dominican Republic
+* 5 January 1958: Turkey
+* 1 April 1958: Austria (previously also from 1 September 1928 to [[Anschluss|13 March 1938]])
+* 1 February 1959: Finland
+* 1 August 1960: Luxembourg
+* 1 January 1962: Argentina
+* 2 December 1962: United Kingdom
+* 20 September 1964: Canada
+* 15 April 1965: Spain
+* 1 September 1966: Ireland
+* 20 November 1966: Iceland
+* 1 June 1967: Yugoslavia (may continue to apply to Croatia and Slovenia)
+* 15 February 1968: San Marino
+* 15 November 1969: Chile
+* 15 June 1970: New Zealand
+* 1 October 1971: Israel
+* 1 January 1972: Singapore
+* 10 April 1972: Mexico
+* 25 February 1973: El Salvador
+* 1 March 1973: Malta
+* 1 April 1973: Cyprus
+* 1 March 1974: Portugal
+* 2 May 1974: Uruguay
+* 27 May 1974: Suriname
+* 1 June 1974: Honduras
+* 16 September 1974: Costa Rica
+* 1 January 1976: Guatemala
+* 15 July 1977: Lesotho
+* 1 July 1980: Mauritius
+* 1 October 1981: Bahamas
+* 20 June 1986: Brunei (14 days)
+* 15 December 1988: United States
+* 11 November 1996: Andorra
+* 1 April 1997: North Macedonia
+* 21 June 1997: Hungary
+* 10 September 1998: Czech Republic
+* 1 December 1998: Australia
+* 14 February 1999: Poland
+* 23 September 1999: Monaco
+* 1 December 1999: Estonia
+* 1 April 2000: Latvia and Lithuania
+* 22 March 2002: Slovakia
+* 1 April 2004: Hong Kong and British Nationals (Overseas)
+* 1 March 2005: South Korea
+* 25 March 2005: Macau
+* 1 May 2005: Bulgaria
+* 26 September 2005: Taiwan
+* 1 September 2009: Romania
+* 1 May 2011: Serbia
+* 1 July 2013: Malaysia (previously also from 1 March 1983 to 1 June 1993) and Thailand
+* 1 December 2014: Indonesia (for pre-registered passports)
+* 1 November 2022: United Arab Emirates (30 days; previously also from 1 July 2017 for pre-registered passports)
+* 2 April 2023: Qatar (for pre-registered passports)
+* 30 September 2023: Brazil
+* 1 April 2024: Panama
+* 10 December 2024: Brunei (extension to 30 days)
+* 1 June 2025: Paraguay, United Arab Emirates (extension to 90 days)
+* 1 July 2025: Peru (previously also from February 1972 to 15 July 1995)
+* 1 September 2025: Montenegro
+====Electronic Travel Authorization (JESTA)====
+{{Main|Japan Electronic System for Travel Authorization}}
+In June 2024, the Japanese government announced future plans to try and introduce an online travel authorization system called '''JESTA''' for visa-exempt visitors, as part of a [[Immigration to Japan|migration legislative reform]] by the year 2030.
+===Non-ordinary passports===
+[[File:Visa policy of Japan for holders of diplomatic and service category passports.png|800px|thumb|none|
+{{legend|#F44336|Japan}}
+{{legend|#559CD1|Visa exemption for diplomatic and official passports}}
+{{legend|#4FB7AD|Visa exemption for diplomatic passports}}]]
+Holders of diplomatic, official or service passports of the following countries may enter Japan without a visa for a maximum period of 90 days each visit (unless otherwise stated):
+|-
+|
+*{{flag|Albania}}
+*{{flag|Andorra}}
+*{{flag|Angola}}{{efn|name="d"|Only for holders of diplomatic passports.}}
+*{{flag|Argentina}}
+*{{flag|Australia}}
+*{{flag|Azerbaijan}}{{efn|name="d"}}
+*{{flag|Bahrain}}
+*{{flag|Bahamas}}
+*{{flag|Bangladesh}}{{efn|name="d"}}
+*{{flag|Bolivia}}
+*{{flag|Barbados}}
+*{{flag|Bosnia and Herzegovina}}
+*{{flag|Brazil}}
+*{{flag|Brunei}}{{efn|name=30d|For stays of up to 30 days.}}
+*{{flag|Cambodia}}
+*{{flag|Canada}}
+*{{flag|Chile}}
+*{{flag|Colombia}}
+*{{flag|Costa Rica}}
+*{{flag|Dominican Republic}}
+*{{flag|Ecuador}}{{efn|name="d"}}
+|valign="top"|
+*{{flag|El Salvador}}
+*{{flag|Georgia}}{{efn|name="d"}}
+*{{flag|Guatemala}}
+*{{flag|Honduras}}
+*{{flag|Iceland}}
+*{{flag|India}}{{efn|name="d"}}
+*{{flag|Indonesia}}{{efn|name="30d"|For stays of up to 30 days.}}
+*{{flag|Iran}}
+*{{flag|Israel}}
+*{{flag|Kazakhstan}}
+*{{flag|Kosovo}}
+*{{flag|Kuwait}}
+*{{flag|Kyrgyzstan}}
+*{{flag|Laos}}
+*{{flag|Lesotho}}
+*{{flag|Liechtenstein}}
+*{{flag|Malaysia}}
+*{{flag|Maldives}}
+*{{flag|Marshall Islands}}
+*{{flag|Mauritius}}
+*{{flag|Mexico}}{{efn|name="MX"|Citizens of Mexico are normally granted a visa exemption of up to 6 months. However, if they wish to stay in Japan for longer than 90 days, they are required apply for an extension of the Ministry of Justice before the period of permitted stay is to expire.}}
+|valign="top"|
+*{{flag|Moldova}}
+*{{flag|Monaco}}
+*{{flag|Mongolia}}{{efn|name="d"}}{{efn|name="30d"}}
+*{{flag|Montenegro}}
+*{{flag|Morocco}}
+*{{flag|Myanmar}}{{efn|name="d"}}
+*{{flag|Nauru}}
+*{{flag|New Zealand}}
+*{{flag|North Macedonia}}
+*{{flag|Norway}}
+*{{flag|Oman}}
+*{{flag|Palau}}
+*{{flag|Panama}}
+*{{flag|Papua New Guinea}}
+*{{flag|Paraguay}}
+*{{flag|Peru}}
+*{{flag|Philippines}}{{efn|name="d"}}
+*{{flag|Qatar}}
+*{{flag|Samoa}}
+*{{flag|San Marino}}
+*{{flag|Serbia}}{{efn|name="ICAO"|Visas are not required only for holders of ICAO-compliant e-Passports.}}
+|valign="top"|
+*{{flag|Saudi Arabia}}
+*{{flag|Singapore}}
+*{{flag|Solomon Islands}}
+*{{flag|South Korea}}
+*{{flag|Suriname}}
+*{{flag|Switzerland}}
+*{{flag|Thailand}}
+*{{flag|Tunisia}}
+*{{flag|Turkey}}
+*{{flag|Turkmenistan}}
+*{{flag|Ukraine}}{{efn|name="d"}}
+*{{flag|United Kingdom}}
+*{{flag|United Arab Emirates}}
+*{{flag|United States}}{{efn|name="exempt"|For citizens of the United States who visit Japan for sightseeing or private purposes (not for official purpose).}}
+*{{flag|Uruguay}}
+*{{flag|Uzbekistan}}{{efn|name="d"}}
+*{{flag|Vatican City}}{{efn|name="d"}}
+*{{flag|Vietnam}}
+|}
+Holders of diplomatic and official passports of other countries to whom a visa exemption applies when using an ordinary passport are also exempted from a visa, but are granted the status of residence as temporary visitors under the same conditions and maximum stay as with an ordinary passport. This exemption does not apply to holders of diplomatic and official passports of Taiwan, and to those of the United States traveling for official purposes.
+* In addition, all nationals of selected visa-exempt countries and territories entering Japan with a [[United Nations laissez-passer]] may enter Japan visa-free for up to the periods stated varying between 30 – 90 days under current reciprocal agreements.
+* In addition, [[Interpol Travel Document|all Interpol Passport Holders regardless of nationality]] may enter Japan visa-free for 90 days.
+===APEC Business Travel Card===
+Holders of passports of the following jurisdictions who also hold an [[APEC Business Travel Card]] (ABTC) containing the code "JPN" on the reverse may travel to Japan without a visa for business purposes for stays of up to 90 days:
+==Visa-free transit==
+[[File:Shore Pass.png|thumb|200px|A Shore Pass issued at [[Haneda Airport]], Japan]]
+[[File:Shore Pass Application Form at Haneda Airport, Tokyo, September 2023.jpg|thumb|200px|A Shore Pass application form for [[Haneda Airport]], Tokyo.]]
+==Electronic visa (e-Visa)==
+{{Infobox website
+| name            = Japan eVisa
+| website         = [https://www.evisa.mofa.go.jp evisa.mofa.go.jp]
+| logo            = Japanese eVisa logo.jpg
+| screenshot      = Japanese eVisa Issuance Notice.jpg
+| caption         = Sample of Japanese eVisa Issuance Notice
+| logo_size       = 150px
+| screenshot_size = 250px
+| owner           = [[Ministry of Foreign Affairs (Japan)|Ministry of Foreign Affairs]]
+}}
+Residents of the following countries, of any nationality, may apply online for an electronic visa (e-Visa), valid for a single entry for a stay of up to 90 days.
+Certain other foreign nationals may also apply for single-entry eVisas through accredited agencies:
+* Nationals of [[China]] residing in their own country may stay for up to 15 or 30 days
+* Residents of [[Hong Kong]], [[India]], [[Indonesia]], [[Macau]], [[Mongolia]], [[Singapore]], [[South Korea]] (excluding those under the jurisdiction of the Consulate General of Japan in Jeju) and [[United Arab Emirates]], of any nationality, for a stay of up to 90 days
+* Nationals of [[Philippines]] residing in their country may participate in package tours organized by designated travel agencies
+* Nationals of [[Vietnam]] residing in their country may participate in package tours organized by designated travel agencies and stay for up to 15 days
+The [[Ministry of Foreign Affairs (Japan)|Ministry of Foreign Affairs of Japan]] has also maintained special visa policies for nationals of China and the Philippines, requiring them to apply through an accredited travel agent or be invited by a Japanese citizen or resident. In 2014, a simplified process was introduced for nationals of the [[Philippines]] and [[Vietnam]] traveling in groups through registered travel agencies, allowing them to obtain entry visas for tourist visits up to 15 days with fewer required documents. Additionally, nationals of India, the Philippines, and Vietnam can obtain multiple-entry visas if they have previously visited Japan and other [[Group of Seven|G7 countries]] or demonstrate "sufficient financial capability."
+Starting in 2015, Chinese tourists traveling on approved cruise ships have been allowed to enter Japan without a visa, provided they embark and disembark the same specified ships. In 2016, Japan reportedly planned to further ease visa requirements for visitors from key markets such as India, China, and Vietnam. This new wave of visa liberalization policies began on 17 October 2016 for Chinese nationals and on 1 January 2018 for Indian nationals.
+In response to the [[COVID-19 pandemic]], Japan suspended visa exemptions for most countries beginning in March 2020 and later extended this suspension to all countries. These exemptions were subsequently restored on 11 October 2022. As of 2024, Japan has further expanded its visa policies by allowing Indian nationals and those residing in India to be eligible for e-Visas.
+However, the special re-entry permit system has specific exceptions. It does not apply to individuals whose resident status is in the process of revocation, those whose confirmation of departure is suspended, individuals who have received a written detention order, those who are in the process of applying for refugee status and staying with the resident status of "Designated Activities," or individuals specified by Japan's Ministry of Justice as threats to national interests or public order. Additionally, this permit is deemed necessary for the fair control of entries and departures.
+Japanese oversea missions in mainland China request all visa applications [[Guarantee|guaranteed]] and submitted by authorized [[travel agencies]] and do not accept direct submission. Visa applicants should choose travel agencies authorized by different Japanese oversea missions according to their address of [[Hukou|household registration]] or residence card:
+*[[Embassy of Japan, Beijing]]: [[Provincial-level divisions of China|areas unmentioned below]];
+*Consulate-General of Japan, Shanghai: [[Shanghai]], [[Anhui]], [[Zhejiang]], [[Jiangsu]], [[Jiangxi]];
+*Consulate-General of Japan, Guangzhou: [[Guangdong]], [[Hainan]], [[Fujian]], [[Guangxi]];
+*Consulate-General of Japan, Shenyang: [[Liaoning]] (except Dalian), [[Jilin]], [[Heilongjiang]];
+*Consular Office of Japan, Dalian: [[Dalian]];
+*Consulate-General of Japan, Chongqing: [[Chongqing]], [[Sichuan]], [[Guizhou]], [[Yunnan]];
+*Consulate-General of Japan, Qingdao: [[Shandong]].
+The qualification of travel agencies to submit visa applications may be suspended or revoked by Japanese overseas missions if their clients violate immigration rules in Japan (such as [[Illegal immigration|overstaying]] or [[Unreported employment|working illegally]]).
+|-
+| 
+*Validity: 3 months
+*Number of entry: single
+*Duration of stay: 15 days
+*Medium: [[Electronic visa|electronic]]
+*Fee<sup>*</sup>: [[CN¥]]715
+|
+*Have a certain level of financial capability (at least CN¥100,000 yearly income and/or enough assets);
+*Hold a [[credit card]] with gold or higher class;
+*Be a [[family member]] of person who meets conditions mentioned above;
+*Be a current or [[graduation|graduated]] (less than 3 years) full-time [[undergraduate]] or [[postgraduate]] student in a [[List of universities and colleges in China|college in mainland China]].
+|-
+|
+*Validity: 3 years
+*Number of entry: multiple
+*Duration of stay: 30 days
+*Medium: sticker
+*Fee<sup>*</sup>: CN¥1,430
+|
+*Have a sufficient level of financial capability (at least CN¥200,000 yearly income and/or enough assets);
+*Have a certain level of financial capability (at least CN¥100,000 yearly income and/or enough assets), and accommodate in [[Tōhoku region|Tohoku]] ([[Aomori Prefecture|Aomori]], [[Iwate Prefecture|Iwate]], [[Miyagi Prefecture|Miyagi]], [[Akita Prefecture|Akita]], [[Yamagata Prefecture|Yamagata]] or [[Fukushima Prefecture|Fukushima]]) for at least one night during the first trip after new visa being issued;
+*Have a certain level of financial capability (at least CN¥100,000 yearly income and/or enough assets), visited Japan in recent 3 years, and accommodate in [[Okinawa Prefecture|Okinawa]] for at least one night during the first trip after new visa being issued;
+*Be a family member of person who meets conditions mentioned above;
+*Visited Japan at least twice in recent 3 years with individual tourism visas issued in mainland China, visits with tourism visas for college students do not count.
+|-
+|
+*Validity: 5 years
+*Number of entry: multiple
+*Duration of stay: 90 days
+*Medium: sticker
+*Fee<sup>*</sup>: CN¥1,430
+|
+*Have a substantially high income (at least CN¥500,000 yearly income and/or enough assets);
+*Be a family member of person who meets conditions mentioned above.
+|}
+<sub>* - Visa fee is directly collected by Japanese oversea missions, service fee collected by travel agencies is not included.</sub>
+* [http://www.mofa.go.jp/j_info/visit/visa/short/novisa.html List of countries and regions that have visa exemption arrangements with Japan]
+* [http://www.mofa.go.jp/about/emb_cons/mofaserv.html List of Japanese diplomatic missions]
+* [http://www.mofa.go.jp/j_info/visit/visa/index.html Visa instructions]

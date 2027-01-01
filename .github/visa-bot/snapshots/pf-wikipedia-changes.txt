@@ -1,0 +1,119 @@
+==Visa exemptions==
+[[File:Visa policy of the French overseas departments and territories.png|right|thumb|600px|
+Visa exemptions for the French overseas departments and regions, overseas collectivities, and New Caledonia:
+{{legend|#1191E5|All territories, unlimited period or up to 90 days}}
+{{legend|#22B14C|All territories, up to 90 days}}
+{{legend|#79D343|All territories, up to 90, 30 or 15 days, or most territories, up to 90 days}}
+{{legend|#B5E61D|Some territories, up to 90 days}}
+{{legend|#FFE87B|Some territories, up to 15 days on organized trips}}]]
+[[File:French Guyana Exit Passport Stamp.jpg|thumb|French Guiana exit stamp]]
+[[File:Enreisestempel Guadeloupe.png|thumbnail|Guadeloupe entry stamp]]
+[[File:Einreisestempel Martinique.png|thumb|Martinique entry stamp]]
+[[File:Saint Barthelemy entry passport stamp.jpg|thumbnail|Saint Barthélemy entry stamp]]
+[[File:Saint-pierre-passport-stamp.jpg|thumb|Saint Pierre and Miquelon entry stamp]]
+[[File:New Caledonia - Entry.jpg|thumb|New Caledonia entry stamp]]
+[[File:French Polynesia entry stamp 2007 Tahiti-Faa'a.jpg|thumbnail|French Polynesia entry stamp]]
+Visa exemptions exist for the overseas departments and regions, overseas collectivities, and New Caledonia. Visits to the French Southern and Antarctic Lands and to Clipperton Island require specific authorizations.
+{|style=" border-radius:1em; box-shadow: 0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color: white; border: 1px solid white; padding: 5px;"
+|style=width:30em|
+*{{flag|European Union}} [[Member state of the European Union|member states]]{{efn|The EU treaties only apply to the French overseas departments and regions and Saint Martin, but the [[Code of Entry and Residence of Foreigners and of the Right to Asylum|French code of entry and residence of foreigners]] extends the right of nationals of EU member states to reside also in the other overseas collectivities and New Caledonia.}}
+*{{flagdeco|EFTA}} [[European Free Trade Association]] member states{{efn|The agreements with EFTA member states only apply to the French overseas departments and regions and Saint Martin, but the [[Code of Entry and Residence of Foreigners and of the Right to Asylum|French code of entry and residence of foreigners]] extends the right of nationals of EFTA member states to reside also in Saint Barthélemy and Saint Pierre and Miquelon. For New Caledonia, Wallis and Futuna, and French Polynesia, neither the code nor the ministerial orders explicitly mention visa exemptions for nationals of EFTA member states, but in practice the French government does not require visas from them for stays of up to 3 months in a 6-month period there.}}
+{{columns-list|colwidth=10em|gap=0|
+*{{flag|Andorra}}{{efn|The convention allowing nationals of Andorra to reside in France under the same conditions as nationals of other EU member states specifies that it applies to the [[departments of France]], and it is unclear whether the French government extends it to the overseas collectivities and New Caledonia. The French government website on visas states that nationals of Andorra may reside for an unlimited period without a visa in all French territories except the French Southern and Antarctic Lands, but the ministerial orders specify visa exemptions for nationals of Andorra only for stays of up to 90 days in a 180-day period or 3 months in a 6-month period.}}
+*{{flag|Monaco}}{{efn|The convention allowing nationals of Monaco to reside freely in France does not specify a territorial restriction. The ministerial orders specify visa exemptions for nationals of Monaco for an unlimited period in all overseas departments and regions, overseas collectivities, and New Caledonia.}}
+*{{flag|San Marino}}{{efn|The convention allowing nationals of San Marino to reside freely in France specifies that it only applies to [[metropolitan France]], but the ministerial orders specify visa exemptions for nationals of San Marino for an unlimited period in all overseas departments and regions, overseas collectivities, and New Caledonia.}} }}
+|}
+===Short stays===
+For stays of up to '''90 days in a 180-day period''' in all overseas departments and regions, Saint Barthélemy, Saint Martin, and Saint Pierre and Miquelon, and up to '''3 months in a 6-month period''' in New Caledonia, Wallis and Futuna, and French Polynesia, visa-free entry is granted to nationals of the following countries and territories, except as otherwise noted:
+{|style="border-radius:1em; box-shadow: 0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color: white; border: 1px solid white; padding: 5px"
+|style=width:57em|{{columns-list|colwidth=19em|gap=0|
+*{{flag|Albania}}
+*{{flag|Antigua and Barbuda}}
+*{{flag|Argentina}}
+*{{flag|Australia}}
+*{{flag|Bahamas}}
+*{{flag|Barbados}}
+*{{flag|Bolivia}}
+*{{flag|Bosnia and Herzegovina}}
+*{{flag|Brazil}}{{efn|For French Guiana, visa exemption for stays of up to '''30 days''' in a 180-day period, until 31 January 2027; up to '''15 days''' for trips organized by an approved travel agency; up to '''3 days''' when in transit to France (including all territories) or to Brazil; residents of [[Oiapoque]] holding a cross-border card, only for visits to [[Saint-Georges, French Guiana|Saint-Georges]] for up to '''72 hours'''; or members of emergency services.}}
+*{{flag|Brunei}}
+*{{flag|Canada}}
+*{{flag|Chile}}
+*{{flag|Colombia}}
+*{{flag|Costa Rica}}
+*{{flag|Dominica}}{{efn|name=caribbean15|For French Guiana, Guadeloupe, Martinique, Saint Barthélemy, and Saint Martin, visa-free up to '''15 days''' per stay, as long as the stays do not total more than 120 days in a 12-month period.}}
+*{{flag|East Timor}}
+*{{flag|El Salvador}}
+*{{flag|Grenada}}
+*{{flag|Guatemala}}
+*{{flag|Honduras}}
+*{{flag|Hong Kong}}
+*{{flag|Israel}}
+*{{flag|Japan}}
+*{{flag|Kiribati}}
+*{{flag|Macao}}
+*{{flag|Malaysia}}
+*{{flag|Marshall Islands}}
+*{{flag|Mauritius}}
+*{{flag|Mexico}}
+*{{flag|Micronesia}}
+*{{flag|Moldova}}
+*{{flag|Montenegro}}
+*{{flag|Nauru}}
+*{{flag|New Zealand}}
+*{{flag|Nicaragua}}
+*{{flag|North Macedonia}}
+*{{flag|Palau}}
+*{{flag|Panama}}
+*{{flag|Paraguay}}
+*{{flag|Peru}}
+*{{flag|Saint Kitts and Nevis}}
+*{{flag|Saint Lucia}}{{efn|name=caribbean15}}
+*{{flag|Saint Vincent and the Grenadines}}
+*{{flag|Samoa}}
+*{{flag|Serbia}}{{efn|Except with passport issued by the [[Coordination Directorate for Kosovo and Metohija]].}}
+*{{flag|Seychelles}}
+*{{flag|Singapore}}
+*{{flag|Solomon Islands}}
+*{{flag|South Korea}}
+*{{flag|Taiwan}}{{efn|With passport bearing identity card number.}}
+*{{flag|Tonga}}
+*{{flag|Trinidad and Tobago}}
+*{{flag|Tuvalu}}
+*{{flag|Ukraine}}{{efn|With biometric passport.}}
+*{{flag|United Arab Emirates}}
+*{{flag|United Kingdom}}{{efn|Including all classes of [[British nationality law|British nationality]].}}
+*{{flag|United States}}
+*{{flag|Uruguay}}
+*{{flag|Vatican City}}
+*{{flag|Venezuela}}{{efn|Except for Saint Barthélemy and Saint Martin.}} }}
+|}
+:{|style="border-radius:1em; box-shadow: 0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color: white; border: 1px solid white; padding: 5px"
+|style=width:30em|{{columns-list|colwidth=10em|gap=0|
+*{{flag|Bahrain}}
+*{{flag|China}}
+*{{flag|India}}
+*{{flag|Indonesia}}
+*{{flag|Kuwait}}
+*{{flag|Oman}}
+*{{flag|Qatar}}
+*{{flag|Saudi Arabia}}
+*{{flag|South Africa}}
+*{{flag|Thailand}} }}
+|}
+:Nationals of these countries traveling by [[cruise ship]] are also granted a visa exemption for a stay of up to 24 hours.
+===Additional exemptions for specific territories===
+For specific territories, nationals of the following countries are also granted visa-free stays of up to '''90 days in a 180-day period''', except as otherwise noted.
+For Réunion:
+{|style="border-radius:1em; box-shadow: 0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color: white; border: 1px solid white; padding: 5px"
+|style=width:20em|{{columns-list|colwidth=10em|gap=0|
+*{{flag|China}}{{efn|name=organized15|Visa-free entry of up to '''15 days''' for each stay, for trips organized by an approved travel agency.}}
+*{{flag|India}}{{efn|name=organized15}}
+*{{flag|Mozambique}}
+*{{flag|South Africa}} }}
+|}
+===Summary of visa exemptions===
+|-
+|[[Visa policy of the Schengen area#Visa exemptions|Schengen 'Annex II']]{{efn|Except Georgia, Kosovo and Venezuela.}} || {{yes}} || {{yes}} || {{yes}} || {{yes}} || {{yes}} || {{yes}} || {{yes}} || {{yes}}
+==Obtaining a visa==
+Foreign nationals who need a visa for a part of Overseas France can obtain one by lodging an application at a [[List of diplomatic missions of France|French embassy or consulate]] in their country of residence (or, in the case of foreign nationals already in a part of France, the local [[Prefectures in France|prefecture]]) for a fee of up to €99 (depending on the destination, length of stay, age and nationality).

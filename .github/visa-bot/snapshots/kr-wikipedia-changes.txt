@@ -1,0 +1,51 @@
+{{short description|Policy on permits required to enter South Korea}}
+{{Distinguish|Visa policy of North Korea}}
+{{pp-sock|small=yes}}
+{{Politics of South Korea|expanded=Foreign}} 
+Visitors to [[South Korea]] are required to obtain a visa from one of the [[List of diplomatic missions of South Korea|South Korean diplomatic missions]] unless they are citizens of one of the visa-exempt countries, in which case they may apply for a ''Korea Electronic Travel Authorization'' (K-ETA) instead. A few nationalities are exempted from the K-ETA requirement until 31 December 2027.
+==Visa policy map==
+[[File:Visa policy of South Korea.svg|thumb|none|800px|Visa policy of South Korea
+{{legend|#ED1C24|South Korea}}
+{{legend|#008000|Visa not required (6 months)}}
+{{legend|#22B14C|Visa not required / K-ETA  (90 days)}}
+{{legend|#79D343|K-ETA (60 days)}}
+{{legend|#B5E61D|Visa not required / K-ETA (30 days)}}
+{{legend|#CEEAA8|Visa not required for tour groups (15 days)}}
+{{legend|#C0C0C0|Visa required except for stays only in [[Jeju Province]] (30 days) or designated transit{{efn|name="transit"|Airside or landside}}}}
+{{legend|#999999|Visa required in all cases of entry or transit{{efn|name="transit"}}}}]]
+Citizens of the following countries and territories may enter South Korea without a visa or a Korea Electronic Travel Authorization (K-ETA) until 31 December 2027.
+South Korea has introduced a digital e-Arrival Card, which is mandatory for visa-exempt travellers without a K-ETA. Therefore, citizens of the countries listed below may still apply for a K-ETA to avoid completing the e-Arrival Card, if they choose to do so. The permitted length of stay is:
+===Korea Electronic Travel Authorization===
+{{Anchor|Visa-free entry (K-ETA: Korea Electronic Travel Authorization)|K-ETA}}
+The Korea Electronic Travel Authorization (K-ETA) is a mandatory requirement for visitors from visa exemption countries visiting South Korea, which came into effect on 1 September 2021. Visitors holding ordinary passports from eligible countries and territories must obtain a K-ETA before their departure to South Korea. If the K-ETA application is rejected, visitors have the option to apply for a visa instead.
+Holders of ordinary passports of the following countries and territories must apply for a K-ETA:
+'''Cancelled''':
+* Pakistan: 1 October 2001
+* Bangladesh: 15 July 2008
+* Egypt: 1 September 2018
+* Liberia: 18 July 2019
+===Tour groups===
+{|
+|class=nowrap style="padding:0 2em 0 0"|
+*{{flag|China}}{{bsup|*}}
+| Citizens of [[China]] may visit South Korea without a visa for up to 15 days as part of a tour group of 3 or more people accompanied by a representative of a tour operator registered in both countries.
+|}
+On 25 February 2026, South Korea announced that it will be expanding the tour group visa-free policy towards citizens of [[Indonesia]] in the future.
+<sub>* - In effect from 29 September 2025 to 31 December 2027.</sub>
+ABTCs are issued to citizens of:
+|-
+| {{flag|Papua New Guinea}}
+| Diplomatic, official
+| 29 May 2023
+The South Korean government has special visa waiver policies for passengers in transit, which are listed below.
+===Transit Tourism Program===
+Visitors who are in transit through [[Incheon International Airport]] can participate in an organized transit tour group within [[Seoul]].
+==Jeju Visa Waiver Program==
+The '''Jeju Visa Waiver Program''' allows all holders of ordinary passports, except of the following citizens of other countries and territories, to stay without a visa for 30 days in [[Jeju Province]].
+Visitors using this program must hold a [[K-ETA]] approval before their flight and enter Jeju via direct, international flights landing at [[Jeju International Airport]] only.
+==Group tours in designated areas==
+Tourist groups from the following countries can travel visa-free to [[Gangwon Province, South Korea|Gangwon]] province and the [[Seoul metropolitan area]] if arriving via [[Yangyang International Airport]]. This system is extended once a year from June of this year to May of the following year and the maximum stay period is 15 days.
+Additionally, tourist groups from those countries (except [[Mongolia]]) can travel visa-free to [[South Jeolla Province|South Jeolla]], [[North Jeolla Province|North Jeolla]] and [[Jeju Province|Jeju]] provinces if arriving via [[Muan International Airport]]. Likewise, this system is extended once a year from April of this year to March of the following year and the maximum stay period is 15 days.
+Citizens of [[China|mainland China]] who are traveling as part of a tourist group with an authorized travel agent may stay in [[Jeju Island|Jeju island]] for up to 15 days and in mainland South Korea for an additional 5 days if traveling to [[Jeju International Airport]] via [[Incheon International Airport|Seoul]], [[Gimhae International Airport|Busan]], [[Cheongju International Airport|Cheongju]], Muan or Yangyang. Besdies, groups of tourists that hold [[Visa policy of Japan|Japanese group tour visas]] may stay for 15 days. Student groups of Chinese primary or high schools may stay for 30 days, provided the groups are supervised by authorized members of the school staff.
+* [https://www.visa.go.kr/ Korea Visa Portal]
+* [https://www.k-eta.go.kr/ K-ETA]

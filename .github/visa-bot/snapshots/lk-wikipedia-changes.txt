@@ -1,0 +1,46 @@
+Most visitors to '''[[Sri Lanka]]''' must obtain an Electronic Travel Authorization (ETA).
+==Visa policy map==
+[[File:Visa policy of Sri Lanka.svg|thumb|800px|none|Visa policy of Sri Lanka
+{{legend|#ED1C24|Sri Lanka}}
+{{legend|#22B14C|Free Electronic Travel Authorization - ETA (90 days)}}
+{{legend|#79D343|Free Electronic Travel Authorization - ETA (30 days)}}
+{{legend|#B5E61D|Electronic Travel Authorization - ETA (30 days)}}
+{{legend|#BCEDBC|Electronic Travel Authorization - ETA (30 days) only through a local sponsor}}]]
+==Electronic Travel Authorization (ETA)==
+{{Infobox website
+| name            = Sri Lanka Electronic Travel Authorization System
+| website         = {{URL|https://eta.gov.lk}}
+| logo            = Sri Lankan ETA logo.png
+| screenshot      = Sri Lankan ETA Approval Notice.jpg
+| caption         = Sample of Sri Lankan ETA Approval Notice
+| logo_size       = 150px
+| screenshot_size = 250px
+| owner           = Department of Immigration & Emigration
+}}
+Citizens of the following countries are eligible to independently obtain a free Electronic Travel Authorization (ETA) to enter Sri Lanka for the following period:
+<sub>1 - For [[Chinese citizens]] with [[People's Republic of China passports]], [[Hong Kong Special Administrative Region passports]] or [[Macao Special Administrative Region passports]] only. When applying for an ETA, visitors with these passports should [[Chinese nationality law#Hong Kong and Macau|select China as nationality]] because Hong Kong / Macau is not available as a nationality option.</sub>
+Citizens of other countries, except those mentioned in the "Sponsor required" section,  may independently apply for an Electronic Travel Authorization (ETA) valid for 30 days, for a fee.
+===Sponsor required===
+Citizens of the following countries can not apply for ETA independently. They must obtain a visa through a Sri Lankan sponsor:
+The following documents should be submitted to the Head office of the Department of Immigration and Emigration Head Office, Battaramulla, through the Sri Lankan sponsor for consideration of the visa application:
+* Request letter from the Sri Lankan sponsor
+* Affidavit from the Sri Lankan sponsor signed before a Justice of the Peace or lawyer
+* Certified copy of the national identity card or passport photocopy of the Sri Lankan sponsor
+* Applicant's police clearance report (not required for citizens of [[Kosovo]] and [[Taiwan]])
+* Applicant's passport photocopy
+* Proof of accommodation
+|-
+| {{flag|Thailand}}
+| Ordinary
+| 22 November 2026
+|}
+==History==
+In 2012, Sri Lanka launched an [[Electronic Travel Authorisation]] (ETA) system, created and operated by Mobitel, a [[state-owned enterprise]].
+On 2 August 2024, the [[Supreme Court of Sri Lanka]] issued an interim order, which suspended the e-Visa system operated by VFS Global and ordered the restoration of the previous ETA system operated by Mobitel.
+On 4 August 2024, [[Ada Derana]] reported that the [[Ministry of Public Security (Sri Lanka)|Ministry of Public Security]] would make a final decision the next day, and noted that the suspension of the e-Visa system meant that tourists needed to obtain their visas on arrival.
+On 5 August 2024, the Department of Immigration and Emigration notified the [[List of diplomatic missions of Sri Lanka|Sri Lankan diplomatic missions]] around the world of the discontinuation of the e-Visa system. According to [[Minister of Public Security (Sri Lanka)|Minister of Public Security]] [[Tiran Alles]], the old ETA system has yet to be reinstated due to changes made to the Department of Immigration and Emigration's computer system.
+On 2 September 2024, Sri Lanka decided to implement visa-free access for citizens of 38 countries, including India, China, Thailand, the UK, the USA, and Indonesia. Although it was initially planned to be implemented on 1 October 2024, the decision was advanced due to the inconvenience caused to tourists at the visa-on-arrival counters, where overcrowding was a significant issue.
+==External links==
+* [http://www.mfa.gov.lk/ Ministry of Foreign Affairs]
+* [http://www.immigration.gov.lk/ Department of Immigration and Emigration]
+* [https://eta.gov.lk/ Official Sri Lanka ETA]

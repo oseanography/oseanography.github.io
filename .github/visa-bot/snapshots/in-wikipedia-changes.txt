@@ -1,0 +1,382 @@
+Visitors to [[India]] must obtain a [[visa (document)|visa]] from one of the [[List of diplomatic missions of India|Indian diplomatic missions]] unless they are citizens from one of the visa-exempt countries. Citizens of certain countries may obtain a visa on arrival or an [[electronic visa|e-Visa]].
+==Visa policy map==
+[[File:Visa policy of India.svg|thumb|800px|none|Visa policy of India
+{{legend|#002377|India}}
+{{legend|#1191E5|Freedom of movement}}
+{{legend|#22B14C|Visa not required (90 days)}}
+{{legend|#FFD000|Visa on arrival (60 days)}}
+{{legend|#88DDB0|eVisa (all categories, 30 to 180 days)}}
+{{legend|#C8E8BD|eVisa (limited categories)}}
+{{legend|#C0C0C0|Visa required}}
+{{legend|#999999|Admission refused}}]]
+===Overseas citizens of India and persons of Indian origin===
+Foreign nationals possessing either a valid [[Overseas Citizen of India|Overseas Citizen of India card]] or a [[Persons of Indian Origin Card]] are exempt from visa requirements and may live and work in India without any limit of stay.
+==Visa exemption==
+===Ordinary passports===
+{|
+|class=nowrap style="padding:0 2em 0 0"|
+* {{flag|Maldives}}
+| Since March 1979, nationals of the [[Maldives]] do not need a visa to enter India for a maximum stay of 90 days.
+|}
+==Visa on arrival==
+<imagemap>
+Image:India VOA New.svg|thumb|right|300px|Clickable map of airports that issue visas on arrival.
+circle 165 165 10 [[Indira Gandhi International Airport|Delhi airport]]
+circle 362 278 9 [[Netaji Subhas Chandra Bose International Airport|Kolkata airport]]
+circle 81 344 9 [[Chhatrapati Shivaji Maharaj International Airport|Mumbai airport]]
+circle 186 384 9 [[Rajiv Gandhi International Airport|Hyderabad airport]]
+circle 163 463 9 [[Kempegowda International Airport|Bengaluru airport]]
+circle 216 468 9 [[Chennai International Airport|Chennai airport]]
+</imagemap>
+Nationals of the following countries holding ordinary passports may apply for a visa on arrival (VOA) at certain airports:
+{|style=" border-radius:1em; box-shadow: 0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color: white; border: 1px solid white; padding: 5px; margin-bottom:10px;"
+|
+*{{flag|Japan}}
+*{{flag|South Korea}}
+*{{flag|United Arab Emirates}}{{efn|Only applicable to UAE nationals who had previously obtained an e-Visa or regular visa for India.}}
+|}
+The visa on arrival is issued to visitors for business, tourism, medical or conference purposes, for a stay of up to 60 days, at a cost of [[Indian rupee|₹]]2,000.
+Alternatively, foreign nationals eligible for a VOA can apply for an [[#e-Visa|e-Visa]] instead if they intend to enter the country through an entry point not covered by the VOA scheme.
+==<span class="anchor" id="e-Tourist Visa"></span>Electronic visa (e-Visa)==
+{{Infobox website
+| name         = Indian e-Visa
+| website      = [https://indianvisaonline.gov.in/evisa/tvoa.html indianvisaonline.gov.in]
+| logo         = Indian eVisa logo.png
+| screenshot   = Indian eVisa.jpg
+| caption      = Sample of Indian eVisa
+| logo_size    = 150px
+| screenshot_size = 250px
+| owner = [[Bureau of Immigration (India)|Bureau of Immigration]]
+}}
+Nationals of the following countries holding ordinary passports may apply for an [[electronic visa]] (e-Visa) online:
+|-
+|valign="top"|
+*{{flag|Albania}}
+*{{flag|Andorra}}
+*{{flag|Angola}}
+*{{flag|Antigua and Barbuda}}
+*{{flag|Argentina}}
+*{{flag|Armenia}}
+*{{flag|Australia}}
+*{{flag|Azerbaijan}}
+*{{flag|Bahamas}}
+*{{flag|Bahrain}}
+*{{flag|Barbados}}
+*{{flag|Belarus}}
+*{{flag|Belize}}
+*{{flag|Benin}}
+*{{flag|Bolivia}}
+*{{flag|Bosnia and Herzegovina}}
+*{{flag|Botswana}}
+*{{flag|Brazil}}
+*{{flag|Burundi}}
+*{{flag|Cameroon}}
+*{{flag|Canada}}
+*{{flag|Cape Verde}}
+*{{flag|Chile}}
+*{{flag|China}}{{efn|Including [[Hong Kong]] and [[Macau]]. Only for production investment e-Visa.}}
+*{{flag|Colombia}}
+*{{flag|Comoros}}
+*{{flag|Costa Rica}}
+*{{flag|Cuba}}
+*{{flag|Djibouti}}
+*{{flag|Dominica}}
+*{{flag|Dominican Republic}}
+*{{flag|Ecuador}}
+*{{flag|El Salvador}}
+*{{flag|Equatorial Guinea}}
+*{{flag|Eritrea}}
+*{{flag|Eswatini}}
+*{{flag|Fiji}}
+*{{flag|Gabon}}
+*{{flag|Gambia}}
+*{{flag|Georgia}}
+*{{flag|Ghana}}
+*{{flag|Grenada}}
+*{{flag|Guatemala}}
+|valign="top"|
+*{{flag|Guinea}}
+*{{flag|Guyana}}
+*{{flag|Haiti}}
+*{{flag|Honduras}}
+*{{flag|Iceland}}
+*{{flag|Israel}}
+*{{flag|Ivory Coast}}
+*{{flag|Jamaica}}
+*{{flag|Japan}}
+*{{flag|Jordan}}
+*{{flag|Kazakhstan}}
+*{{flag|Kenya}}
+*{{flag|Kiribati}}
+*{{flag|Kuwait}}
+*{{flag|Kyrgyzstan}}
+*{{flag|Lesotho}}
+*{{flag|Liberia}}
+*{{flag|Liechtenstein}}
+*{{flag|Madagascar}}
+*{{flag|Malawi}}
+*{{flag|Mali}}
+*{{flag|Marshall Islands}}
+*{{flag|Mauritania}}
+*{{flag|Mauritius}}
+*{{flag|Mexico}}
+*{{flag|Micronesia}}
+*{{flag|Moldova}}
+*{{flag|Monaco}}
+*{{flag|Mongolia}}
+*{{flag|Montenegro}}
+*{{flag|Morocco}}
+*{{flag|Mozambique}}
+*{{flag|Namibia}}
+*{{flag|Nauru}}
+*{{flag|New Zealand}}{{efn|The Indian government also lists the [[Cook Islands]] and [[Niue]] in addition to New Zealand, but they have the same [[New Zealand nationality law|nationality]] and [[New Zealand passport|passport]].}}
+*{{flag|Nicaragua}}
+*{{flag|Niger}}
+*{{flag|North Macedonia}}
+*{{flag|Norway}}
+*{{flag|Oman}}
+*{{flag|Palau}}
+*{{flag|Palestine}}
+*{{flag|Panama}}
+|valign="top"|
+*{{flag|Papua New Guinea}}
+*{{flag|Paraguay}}
+*{{flag|Peru}}
+*{{flag|Qatar}}
+*{{flag|Russia}}
+*{{flag|Rwanda}}
+*{{flag|Saint Kitts and Nevis}}
+*{{flag|Saint Lucia}}
+*{{flag|Saint Vincent and the Grenadines}}
+*{{flag|Samoa}}
+*{{flag|San Marino}}
+*{{flag|Saudi Arabia}}
+*{{flag|Senegal}}
+*{{flag|Serbia}}
+*{{flag|Seychelles}}
+*{{flag|Sierra Leone}}
+*{{flag|Solomon Islands}}
+*{{flag|South Africa}}
+*{{flag|South Korea}}
+*{{flag|Sri Lanka}}
+*{{flag|Suriname}}
+*{{flag|Switzerland}}
+*{{flag|Taiwan}}
+*{{flag|Tajikistan}}
+*{{flag|Tanzania}}
+*{{flag|Togo}}
+*{{flag|Tonga}}
+*{{flag|Trinidad and Tobago}}
+*{{flag|Tuvalu}}
+*{{flag|Uganda}}
+*{{flag|Ukraine}}
+*{{flag|United Arab Emirates}}
+*{{flag|United Kingdom}}{{efn|The Indian government also lists the [[Crown Dependencies]] of [[Guernsey]], [[Isle of Man]] and [[Jersey]], and the [[British Overseas Territories]] of [[Anguilla]], [[Cayman Islands]], [[Gibraltar]], [[Montserrat]] and [[Turks and Caicos Islands]], all of which have an individual version of the [[British passport]] different from the United Kingdom. The British Overseas Territories also have a different class of [[British nationality law|British nationality]].}}
+*{{flag|United States}}
+*{{flag|Uruguay}}
+*{{flag|Uzbekistan}}
+*{{flag|Vanuatu}}
+*{{flag|Vatican City}}
+*{{flag|Venezuela}}
+*{{flag|Zambia}}
+*{{flag|Zimbabwe}}
+|}
+E-Visas are issued for several categories, validity periods and fees, which also vary for some nationalities:
+{|class=wikitable
+! Category !! Validity !! Maximum stay !! Fee ([[United States dollar|USD]]){{efn|In addition to the e-Visa fee, there is a fee of 3% if the payment is made by credit or debit card, or 4% if made by [[PayPal]].}}
+Applications for e-Visas must be made between 4 and 120 days before arrival. All categories of e-Visas allow multiple entries.
+Applicants are not eligible for e-Visas if they or any of their parents or grandparents were born in or have permanently resided in Pakistan, in which case they may only apply for a visa at an [[List of diplomatic missions of India|Indian diplomatic post]].
+<imagemap>
+Image:India ETV New.svg|thumb|right|280px|Clickable map of entry points that allow entry with an e-Visa. {{legend|#D000F0|Airport}}{{legend|#0080F0|Seaport}}{{legend|#FF8000|Landport}}
+circle 123 108 6 [[Attari|Attari landport]]
+circle 132 104 6 [[Sri Guru Ram Das Ji International Airport|Amritsar airport]]
+circle 160 124 6 [[Chandigarh Airport|Chandigarh airport]]
+circle 165 168 6 [[Indira Gandhi International Airport|Delhi airport]]
+circle 356 202 6 [[Bagdogra Airport|Bagdogra airport]]
+circle 415 210 6 [[Lokpriya Gopinath Bordoloi International Airport|Guwahati airport]]
+circle 141 201 6 [[Jaipur International Airport|Jaipur airport]]
+circle 230 205 6 [[Chaudhary Charan Singh International Airport|Lucknow airport]]
+circle 242 181 6 [[Rupaidiha|Rupaidiha landport]]
+circle 298 199 6 [[Raxaul|Raxaul landport]]
+circle 338 209 6 [[Jogbani|Jogbani landport]]
+circle 375 199 6 [[Jaigaon|Jaigaon landport]]
+circle 412 198 6 [[Darrangamela|Darranga landport]]
+circle 265 230 6 [[Lal Bahadur Shastri Airport|Varanasi airport]]
+circle 300 243 6 [[Gaya Airport|Gaya airport]]
+circle 20 271 6 [[Mandvi|Mandvi seaport]]
+circle 30 272 6 [[Mundra Port|Mundra seaport]]
+circle 40 270 6 [[Tuna Port|Kandla–Tuna Tekra seaport]]
+circle 48 263 6 [[Kandla Port|Kandla–Deendayal seaport]]
+circle 39 281 6 [[Bedi, Gujarat|Jamnagar–Bedi seaport]]
+circle 29 282 6 [[Sikka, India|Jamnagar–Sikka seaport]]
+circle 28 295 6 [[Porbandar|Porbandar seaport]]
+circle 63 310 6 [[Port Pipavav|Rajula–Pipavav seaport]]
+circle 72 303 6 [[Alang Ship Breaking Yard|Alang seaport]]
+circle 74 293 6 [[Bhavnagar|Bhavnagar seaport]]
+circle 82 271 6 [[Ahmedabad Airport|Ahmedabad airport]]
+circle 138 280 6 [[Devi Ahilya Bai Holkar Airport|Indore airport]]
+circle 168 268 6 [[Raja Bhoj Airport|Bhopal airport]]
+circle 362 275 6 [[Netaji Subhas Chandra Bose International Airport|Kolkata airport]]
+circle 360 285 6 [[Port of Kolkata|Kolkata seaport]]
+circle 357 296 6 [[Haldia Dock Complex|Haldia seaport]]
+circle 372 281 6 [[Ghojadanga|Ghojadanga landport]]
+circle 372 270 6 [[Petrapole|Haridaspur–Petrapole landport]]
+circle 366 261 6 [[Gede, Nadia|Gede landport]]
+circle 424 227 6 [[Dawki|Dawki landport]]
+circle 411 253 6 [[Agartala|Agartala landport]]
+circle 463 241 6 [[Moreh, India|Moreh landport]]
+circle 85 294 6 [[Dahej Port|Dahej seaport]]
+circle 87 304 6 [[Surat Airport|Surat airport]]
+circle 81 312 6 [[Hazira Port|Surat–Hazira seaport]]
+circle 197 314 6 [[Dr. Babasaheb Ambedkar International Airport|Nagpur airport]]
+circle 318 328 6 [[Biju Patnaik Airport|Bhubaneswar airport]]
+circle 332 327 6 [[Paradip Port|Paradeep seaport]]
+circle 337 317 6 [[Dhamra Port|Dhamra seaport]]
+circle 80 338 6 [[Chhatrapati Shivaji Maharaj International Airport|Mumbai–Shivaji airport]]
+circle 88 346 6 [[Navi Mumbai International Airport|Mumbai–Navi airport]]
+circle 77 348 6 [[Mumbai Port|Mumbai seaport]]
+circle 84 356 6 [[Jawaharlal Nehru Port|Mumbai–Nhava Sheva seaport]]
+circle 102 361 6 [[Pune Airport|Pune airport]]
+circle 267 375 6 [[Alluri Sitarama Raju International Airport|Visakhapatnam airport]]
+circle 277 378 6 [[Visakhapatnam Port|Visakhapatnam seaport]]
+circle 255 391 6 [[Kakinada Port|Kakinada seaport]]
+circle 184 384 6 [[Rajiv Gandhi International Airport|Hyderabad airport]]
+circle 227 398 6 [[Vijayawada Airport|Vijayawada airport]]
+circle 90 417 6 [[Mormugao Port|Goa seaport]]
+circle 99 411 6 [[Manohar International Airport|Goa–Mopa airport]]
+circle 99 421 6 [[Dabolim Airport|Goa–Dabolim airport]]
+circle 215 442 6 [[Krishnapatnam Port|Nellore–Krishnapatnam seaport]]
+circle 118 465 6 [[Mangalore International Airport|Mangaluru airport]]
+circle 108 468 6 [[New Mangalore Port|Mangaluru seaport]]
+circle 125 487 6 [[Kannur International Airport|Kannur airport]]
+circle 168 464 6 [[Kempegowda International Airport|Bengaluru airport]]
+circle 202 455 6 [[Tirupati Airport|Tirupati airport]]
+circle 221 469 6 [[Chennai Port|Chennai seaport]]
+circle 213 464 6 [[Kamarajar Port|Chennai–Kamarajar seaport]]
+circle 221 458 6 [[Kattupalli Shipyard|Chennai–Kattupalli seaport]]
+circle 213 474 6 [[Chennai International Airport|Chennai airport]]
+circle 60 504 6 [[Agatti Island|Agatti seaport]]
+circle 137 504 6 [[Kozhikode International Airport|Kozhikode airport]]
+circle 126 503 6 [[Kerala Maritime Board|Kozhikode seaport]]
+circle 144 522 6 [[Cochin International Airport|Kochi airport]]
+circle 134 523 6 [[International Container Transshipment Terminal, Kochi|Kochi–Vallarpadam seaport]]
+circle 140 532 6 [[Cochin Port|Kochi seaport]]
+circle 142 546 6 [[Kollam Port|Kollam seaport]]
+circle 152 551 6 [[Thiruvananthapuram International Airport|Thiruvananthapuram airport]]
+circle 147 560 6 [[Vizhinjam Port|Thiruvananthapuram–Vizhinjam seaport]]
+circle 158 560 6 [[Vizhinjam International Seaport Thiruvananthapuram|Thiruvananthapuram–International seaport]]
+circle 154 506 6 [[Coimbatore International Airport|Coimbatore airport]]
+circle 174 529 6 [[Madurai Airport|Madurai airport]]
+circle 187 511 6 [[Tiruchirappalli International Airport|Tiruchirappalli airport]]
+circle 207 495 6 [[Cuddalore|Cuddalore seaport]]
+circle 209 505 6 [[Karaikal Port|Karaikal seaport]]
+circle 208 516 6 [[Nagapattinam Port|Nagapattinam seaport]]
+circle 175 551 6 [[V. O. Chidambaranar Port|Thoothukudi seaport]]
+circle 458 480 6 [[Port Blair Port|Port Blair seaport]]
+circle 456 491 6 [[Veer Savarkar International Airport|Port Blair airport]]
+</imagemap>
+E-Visas may only be used for arrival at the following entry points:
+Exit is possible via any authorized immigration check post. In case of e-Visas that allow multiple entries, there are reports that after the first entry at one of the allowed entry points, entry is possible at another time at any regular border entry point with that same e-Visa.
+{| class="wikitable collapsible collapsed" style="text-align: left; font-size: smaller; table-layout: fixed"
+!Date of e-Visa eligibility
+|-
+|
+*27 November 2014: Australia, Brazil, Cambodia, Djibouti, Fiji, Finland, Germany, Indonesia, Israel, Japan, Jordan, Kenya, Kiribati, Laos, Luxembourg, Marshall Islands, Mauritius, Mexico, Micronesia, Myanmar, Nauru, New Zealand (including Cook Islands and Niue), Norway, Oman, Palau, Palestine, Papua New Guinea, Philippines, Russia, Samoa, Singapore, Solomon Islands, South Korea, Thailand, Tonga, Tuvalu, Ukraine, United Arab Emirates, United States, Vanuatu, Vietnam
+*January 2015: Guyana
+*14 April 2015: Sri Lanka
+*1 May 2015: Antigua and Barbuda, Bahamas, Barbados, Belize, Canada, Chile, Costa Rica, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, France, Georgia, Grenada, Haiti, Honduras, Latvia, Liechtenstein, Lithuania, Montenegro, Nicaragua, North Macedonia, Paraguay, Saint Kitts and Nevis, Vatican City, and British Overseas Territories citizens of Anguilla, Cayman Islands and Montserrat
+*30 July 2015: China (including Hong Kong and Macau)
+*15 August 2015: Andorra, Argentina, Armenia, Belgium, Bolivia, Colombia, Cuba, East Timor, Guatemala, Hungary, Ireland, Jamaica, Malaysia, Malta, Monaco, Mongolia, Mozambique, Netherlands (including Aruba), Panama, Peru, Poland, Portugal, Saint Lucia, Saint Vincent and the Grenadines, Seychelles, Slovenia, Spain, Suriname, Sweden, Taiwan, Tanzania, United Kingdom, Uruguay, Venezuela, and British Overseas Territories citizens of Turks and Caicos Islands
+*26 February 2016: Albania, Austria, Bosnia and Herzegovina, Botswana, Brunei, Bulgaria, Cape Verde, Comoros, Croatia, Czech Republic, Denmark, Eritrea, Gabon, Gambia, Ghana, Greece, Guinea, Iceland, Ivory Coast, Lesotho, Liberia, Madagascar, Malawi, Moldova, Namibia, Romania, San Marino, Senegal, Serbia, Slovakia, South Africa, Swaziland, Switzerland, Tajikistan, Trinidad and Tobago, Zambia, Zimbabwe
+*1 April 2017: Angola, Azerbaijan, Burundi, Cameroon, Cyprus, Italy, Mali, Niger, Rwanda, Sierra Leone, Uzbekistan
+*July 2017: Uganda
+*February–June 2018: Iran
+*February 2018: Kazakhstan
+*26 April 2018: Kyrgyzstan
+*23 August 2018: Qatar
+*17 June 2019: Saudi Arabia
+*October 2019: Belarus, Benin
+*February 2020: Equatorial Guinea
+*August 2020: Togo
+*April 2021: removed Canada, China (including Hong Kong and Macau), Indonesia, Iran, Kazakhstan, Kyrgyzstan, Malaysia, Qatar, Saudi Arabia, Sri Lanka, Tajikistan, United Kingdom (except British Overseas Territories citizens), Uzbekistan
+*August 2021: Afghanistan, only for emergency e-Visa
+*December 2022: resumed Indonesia, Kazakhstan, Kyrgyzstan, Malaysia, Sri Lanka, Tajikistan, United Kingdom, Uzbekistan
+*20 December 2022: resumed Canada
+*9 March 2023: resumed Saudi Arabia
+*21 September 2023: suspended Canada
+*22 November 2023: resumed Canada
+*19 December 2023: British citizens of Guernsey, Isle of Man and Jersey, and British Overseas Territories citizens of Gibraltar
+*January 2024: Morocco
+*June 2024: Bangladesh, only for medical and attendant e-Visas
+*1 August 2024: resumed China (including Hong Kong and Macau), only for business e-Visa
+*June–December 2024: removed Bangladesh
+*16 February 2025: resumed Qatar
+*29 April 2025: replaced emergency e-Visa with six categories of electronic visas for nationals of Afghanistan
+*July 2025: Mauritania
+*9 July 2025: Bahrain
+*13 July 2025: Kuwait
+*December 2025: replaced business e-Visa with production investment for nationals of China (including Hong Kong and Macau)
+*May–June 2026: suspended Uganda
+*September 2026: resumed Uganda
+|}
+==History==
+===2013===
+In October 2013, India decided to initiate the process of extending visa-on-arrival access to 40 more nations. In January 2014, plans were confirmed by [[Minister of State for Parliamentary Affairs and Planning|Minister of State for Parliamentary Affairs and Planning of India]]. The sixteen different types of visa would also be reduced to three: work, business and tourism. The proposal initially met resistance from intelligence agencies and the possible problem of queues emerged.
+===2014===
+In February 2014 it was announced that Indian intelligence agencies had given their approval to visa-on-arrival for up to 180 countries, largely due to the new possibilities provided by the Immigration, Visa and Foreigners' Registration and Tracking (IVFRT) system. The system would not be a typical visa on arrival in order to avoid clutter at the airports, but a system based on a prior online application modelled after Australian [[Electronic Travel Authority (Australia)|Electronic Travel Authority]] system.
+In August 2014 it was revealed that ministries of Tourism, Home Affairs and External Affairs could not agree on the list of countries for the ETA. The [[Ministry of Tourism (India)|Ministry of Tourism]] proposed to allow the new system for the citizens of the 15 countries with the most visitors to India, the [[Ministry of External Affairs (India)|Ministry of External Affairs]] proposed to create a balanced list with some Asian and African countries, while the [[Ministry of Home Affairs (India)|Ministry of Home Affairs]] proposed to exclude all countries with high security concerns.
+In September 2014 Indian Prime Minister [[Narendra Modi]] announced that the [[United States]] would be added to the list of countries whose citizens may obtain a visa on arrival. However, in October 2014 the planned introduction of the new e-Visa system was pushed from 2 October 2014 to June 2015. It was also revealed that the list of visa on arrival countries was unlikely to be expanded in 2014.
+In November 2014 it was announced that the e-visa system might be rolled out for about 25 countries including the 13 countries that were already eligible for visa on arrival. Later that month it was announced that 28 countries would become eligible for an electronic visa on 27 November 2014 and that the list would include visa on arrival eligible countries as well as [[Brazil]], [[Germany]], [[Israel]], [[Jordan]], [[Mauritius]], [[Norway]], [[Palestine]], [[Russia]], [[Thailand]], [[Ukraine]], [[United Arab Emirates]], [[United States]].
+In November 2014, the Indian Prime Minister announced visa on arrival facility for nationals of all Pacific countries and Australia.
+===2015===
+The manual processing of the visa on arrival was discontinued in January 2015. Until 26 January 2015, citizens of the following countries holding ordinary passports were granted visa on arrival without obtaining an ETA (unless they were of Pakistani origin), for a single stay up to 30 days in India when traveling as a tourist or for visiting family or friends:
+In February 2015, the [[Ministry of Tourism (India)|Ministry of Tourism]] proposed extending the facility to citizens of [[China]], [[United Kingdom]], [[Spain]], [[France]], [[Italy]] and [[Malaysia]]. Subsequently, the [[Minister of Finance (India)|Minister of Finance]] announced that the facility would be extended, in stages, to citizens of 150 countries. In March 2015 it was announced that 53 nations were shortlisted for the second round of expansion of the system based on the number of tourist arrivals in the previous years.
+After the Government was criticised for naming the new policy "Visa on arrival" it decided to rename it to "e-Tourist Visa (eTV)" in April 2015.
+In May 2015, [[Ministry of External Affairs (India)|Indian Foreign Ministry]] announced that Chinese citizens would be able to apply for e-Tourist Visa facility in order to coordinate Prime Minister [[Narendra Modi]] visiting China between 14 and 16 May. Disputes about the [[Sino-Indian border dispute|Sino-Indian border]] and national security would be postponed.
+In September 2015 it was announced that the list would be expanded by another 37 countries.
+[[File:India e-Tourist Visa Entry Stamp.jpg|thumb|218px|Entry stamp for holder of an Indian e-Tourist Visa]]
+===2016===
+In January 2016 it was announced that the extension would take place by March 2016. In November 2015 it was announced that the visa validity would be extended to 180 days.
+In January 2016 it was announced that the multiple entries would become available and that e-Tourist Visa holders would receive a gift pack on arrival.
+The eTV list was extended for tourists from 37 more countries on 26 February 2016.
+In September 2016 it was announced that the electronic visa scheme would be reformed to include 27 visa codes denoting various visit purposes such as tourism, business or medical visits. It was also announced that the list of visa on arrival eligible countries would be expanded.
+On 30 November 2016 the Government of India approved further liberalization, simplification and rationalization of visa regime in India. It also announced that more countries would be added to the e-visa list. The e-visa would have a validity of 60 days and could be applied for by foreign nationals up to four months ahead of the visit. Five seaports – Mumbai, Kochi, Chennai, Goa and Mangaluru – would receive tourists coming with e-visa.
+===2017===
+From 1 April 2017 e-visas are granted under three categories of tourist, business and medical. The window for application under e-visa scheme was increased from 30 days to 120 days, and duration of stay on e-visa was increased from 30 days to 60 days, with double entry on e-tourist and e-business visa, and triple entry on e-medical visa. The list of eligible nationalities was also further expanded with 11 new countries, and the list of arrival ports was increased from 16 to 24 airports and 3 seaports.
+In July 2017 [[Uganda]] was added to the list of e-Visa eligible countries.
+===2018===
+During 2018, [[Iran]], [[Kazakhstan]], [[Kyrgyzstan]] and [[Qatar]] were added to the list of e-Visa eligible countries.
+===2019===
+In January 2019 the Indian government updated e-Visa rules for all eligible countries. The validity of Indian e-tourist and e-Business Visa was increased from 60 days with double entry to up-to 1 year with multiple entries. The validity count starts from the day of being granted the e-visa online and not from the day of physical entry as before.
+During 2019, [[Saudi Arabia]], [[Belarus]] and [[Benin]] were added to the list of e-Visa eligible countries.
+===2020===
+During 2020, Equatorial Guinea and Togo were added to the list of e-Visa eligible countries.
+===2021===
+In April 2021, Canada, the United Kingdom and 13 Asian countries and territories were removed from the e-Visa facility.
+In August 2021, the category of emergency e-Visa was introduced for nationals of Afghanistan.
+In December 2022, the e-Visa facility was resumed for nationals of Canada, the United Kingdom and seven Asian countries that had been removed in 2021.
+===2023===
+In March 2023, the e-Visa facility was resumed for nationals of Saudi Arabia, which had been removed in 2021.
+The e-visa facility was suspended for nationals of Canada from 21 September to 22 November 2023.
+In December 2023, the e-Visa facility was extended to British nationals from Gibraltar, Guernsey, Isle of Man and Jersey.
+===2024===
+In January 2024, the e-Visa facility was extended to nationals of Morocco.
+In June 2024, medical and attendant e-Visas were extended to nationals of Bangladesh, but were removed later in the same year.
+In August 2024, business e-Visa was resumed for nationals of China, including Hong Kong and Macau, which had been removed in 2021.
+===2025===
+In January 2025, e-Visa categories were added for students and their dependents.
+In February 2025, the e-Visa facility was resumed for nationals of Qatar, which had been removed in 2021.
+In April 2025, the emergency e-Visa was replaced by a separate module with six categories of electronic visas for nationals of Afghanistan.
+In July 2025, the e-Visa facility was extended to nationals of Bahrain, Kuwait and Mauritania.
+In November 2025, e-Visa categories were added for transit, mountaineering, film, and entry ([[Indian diaspora|people of Indian origin]] and their spouses).
+In December 2025, [[Ministry of Culture (India)|Minister of Culture]] and [[Ministry of Tourism (India)|Tourism]] [[Gajendra Singh Shekhawat]] announced plans to expand the visa-on-arrival facility to nationals of more countries based on [[reciprocity (international relations)|reciprocity]], and to simplify the e-Visa application.
+In December 2025, an e-Visa category was added for production investment. This category also replaced the business e-Visa for nationals of China, including Hong Kong and Macau.
+===2026===
+Due to the [[2026 Ebola epidemic]], the e-Visa facility was suspended for nationals of Uganda from June to September 2026. In November 2026, the Government of India announced reforms to its visa framework, reducing the number of main visa categories from 13 to 9 and sub-categories from 49 to 23, while simplifying application requirements by approximately 65–70%. The reforms aim to facilitate international travel for tourism, healthcare, education and business through a more streamlined visa system.
+==Pakistani passport holders and persons of Pakistani origin==
+Any person who has ever held Pakistani citizenship, or who has a parent or a spouse that has held Pakistani citizenship are ineligible for e-Visas, and therefore must apply to their local Indian mission for visas. Applicants who once held Pakistani citizenship require lengthy processing times, while foreign spouses and those of Pakistani origin who never held Pakistani citizenship typically experience shorter processing times. India also forbids Pakistani applicants with dual nationality from applying on their non-Pakistani passport. As of April 2025, India has cancelled visas allotted to Pakistani citizens with visa issuance suspended indefinitely.
+===Visa on arrival for persons over 65 years of age===
+As of 31 March 2013, Pakistani citizens over the age of 65 with the sole objective of meeting friends or family are granted a 45-day visa upon arrival at the Attari-Wagah Checkpoint, so long as the applicant provides a sponsorship certificate from their contacts in India attesting that they will be responsible for the visit of their Pakistani friend or relative, and which must also be countersigned by a DM, SP, SDM, Tehsildar, BDO, SHO, Groups A officer of State and Central Government, or principal/headmaster of a government college or government school who attest that they personally know the sponsor. This scheme does not apply to those who wish to visit [[Punjab]], [[Kerala]] and Restricted Areas, nor does it apply to those who have ever been denied an Indian visa before.
+In 2017 most e-Visas were issued to the following countries of nationality:
+|-
+! Nationality !! Issued e-Visas in 2017 !! Share

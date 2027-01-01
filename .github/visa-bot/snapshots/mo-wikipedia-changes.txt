@@ -1,0 +1,23 @@
+{{Short description|Policy on permits required to enter Macau}}
+{{About|the visa policy of the Macau SAR of the People's Republic of China|the visa policy of the mainland of China|Visa policy of mainland China|the visa policy of Hong Kong SAR|Visa policy of Hong Kong|the visa policy of Taiwan|Visa policy of Taiwan}}
+{{Politics of Macau}}
+Most visitors to '''[[Macau]]''' are issued a 30-day visa on arrival unless they are citizens from one of the visa-exempt countries.
+Under the [[one country, two systems]] policy, Macau maintains its immigration and visa policy independently from the rest of [[Visa policy of China|China]]. Consequently, entering Macau from [[mainland China]] or [[Hong Kong]] requires passing through immigration checkpoints of mainland China or Hong Kong. Whilst Hong Kong residents have visa-free access for short visits to Macau, mainland residents must obtain a [[Exit-Entry Permit for Travelling to and from Hong Kong and Macau|Two-way Permit (EEP)]] with the appropriate exit endorsement from the Chinese [[Ministry of Public Security (China)|Ministry of Public Security]] before visiting Macau.
+==Visa exemption==
+<!-- 24-hour self-service check-in machine address -->Citizens of the following countries and territories may enter Macau without a visa for the following period:
+|- style="vertical-align:top;"
+|
+*{{flag|Bangladesh}}
+*{{flag|Nepal}}<sup>1</sup>
+*{{flag|Nigeria}}
+*{{flag|Pakistan}}
+|valign=top|
+*{{flag|Sri Lanka}}<sup>1</sup>
+*{{flag|United States}}<sup>2</sup>
+*{{flag|Vietnam}}
+|
+|}
+<sub>1 - except for holders of diplomatic or official passports who are visa-exempt for up to 14 days.</sub><br/>
+<sub>2 - diplomatic passport only.</sub>
+===Future changes===
+Macau has signed visa exemption agreements with the following countries, but they have not yet entered into force:

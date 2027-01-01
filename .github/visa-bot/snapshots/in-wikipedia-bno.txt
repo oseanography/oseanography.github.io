@@ -1,0 +1,21 @@
+|- 
+| {{flag|India}}
+| {{yes2|eVisa}}
+| 30 days
+|
+* 30 days, 1 year and 5 years of eTourist visa is now available from Indian eVisa. However this service is not available for British citizens of Pakistani origin (i.e. someone with at least 1 Pakistani parent or grandparent).
+|-
+| {{flag|Myanmar}}
+| {{yes2|eVisa}}
+| 28 days
+|
+*eVisa holders must arrive via [[Yangon International Airport|Yangon]], [[Naypyidaw Airport|Nay Pyi Taw]] or [[Mandalay International Airport|Mandalay]] airports or via land border crossings with [[Thailand]] — [[Tachileik]], [[Myawaddy]] and [[Kawthaung]] or [[India]] — [[Rih Khaw Dar]] and [[Tamu, Myanmar|Tamu]].
+|-
+| colspan=2 | {{Flag|British Indian Ocean Territory}}
+| {{yes-no|Special permit required}}
+|
+|
+|-
+| {{flag|India}} PAP/RAP
+| {{yes-no|PAP/RAP required}}
+| Protected Area Permit (PAP) required for whole states of [[Nagaland]] and [[Sikkim]] and parts of states [[Manipur]], [[Arunachal Pradesh]], [[Uttaranchal]], [[Jammu and Kashmir (state)|Jammu and Kashmir]], [[Rajasthan]], [[Himachal Pradesh]]. Restricted Area Permit (RAP) required for all of [[Andaman and Nicobar Islands]] and parts of [[Sikkim]]. Some of these requirements are occasionally lifted for a year.

@@ -1,0 +1,49 @@
+{{short description|Policy on permits required to enter Saudi Arabia}}
+{{Politics of Saudi Arabia| expanded= Foreign}}
+Visitors to '''[[Saudi Arabia]]''' must obtain a [[visa (document)|visa]] from one of the [[List of diplomatic missions of Saudi Arabia|Saudi diplomatic missions]] unless they are citizens from one of the visa-exempt countries or citizens who may obtain either a visa on arrival or an [[electronic visa|e-Visa]].
+==Visa exemption==
+===Freedom of movement===
+Citizens of [[Gulf Cooperation Council]] (GCC) countries enjoy [[freedom of movement]] in Saudi Arabia and may enter with a national ID card.
+===Ordinary passports===
+{{sidebar | outertitle=Date of visa exemption | contentstyle=text-align: left | content1=
+{{timeline-start}}
+* {{Timeline-event |date={{Start date|2026|05|11}} |event=Russia}}
+{{timeline-end}}}}
+Russia is the first country, excluding GCC countries, to sign a visa exemption agreement with Saudi Arabia for ordinary passport holders.
+However, Visa is required to perform [[Hajj]] or [[Umrah]] during the Hajj season.
+===Future changes===
+Saudi Arabia has signed visa exemption agreements with the following countries, but they have not yet entered into force:
+|-
+| {{flag|Pakistan}}
+| Diplomatic , special
+| September 2026
+|-
+| {{flag|Paraguay}}
+| Diplomatic, special
+| September 2026
+|-
+| {{flag|Serbia}}
+| Diplomatic, special, service
+| September 2026
+==Visa on arrival / Electronic visa (e-Visa)==
+[[File:Saudi eVisa.jpg|thumb|220px|Sample of Saudi [[Umrah]] eVisa]]
+Saudi Arabia started to issue tourist visas online and on arrival from 28 September 2019. Holders of passports of the following countries or territories may obtain an e-Visa for a fee prior to arrival or on arrival to Saudi Arabia and this visa is valid for 90 days:
+==History==
+On 1 September 2022, a decree was announced allowing residents of GCC countries to apply for Saudi e-Visas online and residents of the United States, United Kingdom and European Union may apply for a visa on arrival.
+On 6 August 2023, Saudi Arabia announced the expansion of its visitor e-visa scheme to the nationals of eight countries:
+On 17 October 2023, Saudi Arabia added 6 new countries to e-visa pool:
+Saudi Arabia is considering issuing eVisas to [[Vietnam]]ese visitors to boost tourism.
+Saudi Arabia and Russia signed a mutual visa exemption agreement for 90 days on 1 December 2025 and which entered into force on 11 May 2026. The Russian Federation is the first country with which the Kingdom has signed a mutual visa exemption agreement that includes holders of regular passports.
+Since the introduction of the e-visa program in September 2019, the [[Ministry of Tourism (Saudi Arabia)|Ministry of Tourism]] mentions on their website that having an [[Israeli Stamp Stigma|Israeli stamp]] on the passport does not disqualify someone from visiting Saudi Arabia.
+|}
+==Development of tourist visas==
+{{update section|reason=Several passages about statements from years ago are cast inn future tense|date=January 2026}}
+In December 2013 Saudi Arabia announced its intention to begin issuing tourist visas for the first time in its history. The [[Council of Ministers of Saudi Arabia|Council of Ministers]] entrusted the [[Supreme Commission for Tourism and Antiquities]] with visa issuing on the basis of certain regulations approved by the Ministries of Interior and Foreign Affairs. A limited tourist visa programme was cancelled in March 2014. In December 2014 the Saudi Arabian authorities reiterated that tourist visas would not be reintroduced.{{cn|date=January 2026}} However, in April 2016, former Crown Prince [[Muhammad bin Nayef]] announced that plans to start issuing tourist visas as part of [[Saudi Vision 2030|Vision 2030]], which aims to diversify the Saudi economy and lead it away from oil dependence. Saudi Arabia has welcomed [[Uber]] and [[Six Flags]] parks in its initial steps towards amplifying the tourism sector. In November 2017 it was announced that Saudi Arabia would begin issuing tourist visas and online applications in 2018.
+On 25 September 2018, the General Sports Authority announced the "Sharek International Events Visa" (SIEV), an electronic visa issued concurrently with the purchase of a ticket for qualifying special sporting events, concerts or cultural festivals through [https://www.sharek.sa/ sharek.sa]. The "Sharek" visa allows visitors to enter Saudi Arabia in order to attend the event and its validity ranges from a few days before and after the event itself. Applicants will be able to obtain single-entry, single-exit 30-day visas online for 640 [[Saudi riyal|riyals]] ([[United States dollar|US$]]170.65) and enter from any port of entry. It was reported by the [[United Arab Emirates|UAE]] news agency ''WAM'' that the Kingdom is set to open the eVisa system to general visitors holding passports from the United States, all Schengen (EU) countries, Australia, Japan, South Korea, South Africa, Brunei, Malaysia and Singapore with more countries to be added later.
+On 5 March 2019, the ''[[Wall Street Journal]]'' reported that "Saudi officials plan to allow citizens of the U.S., much of Europe, Japan and China either visa-free access to the kingdom for tourism or a visa on arrival by the end of [2019]", according to people involved in the effort to introduce these visa reforms. "The effort is meant to make visiting Saudi Arabia about as easy as traveling to neighboring Arab tourist hot spots such as Dubai."<!--Market Watch source with incorrect URL removed-->
+On 27 September 2019, Saudi Arabia introduced an e-visa program, allowing people from 49 countries to visit, by applying for a visa ahead of their trip or on arrival. Single entry visa allows a full month stay, while multiple entry visas allow to stay for up to three months. The visa cost 440 Saudi riyals (US$117), including a health insurance fee. The tourists visiting the country will be obliged to follow the regulations that Saudi Arabia has mentioned on its travel website.
+* [https://www.visitsaudi.com/en/about-e-visa Saudi Visitors and eVisa Portal]
+* [http://www.saudia.com/TRAVEL-INFORMATION/About-Saudi-Arabia/Hajj-and-Umrah/Hajj-Visa Visa requirements for the Hajj]
+* [https://visa.visitsaudi.com/ The official website to apply for an electronic tourism visa in Saudi]
+{{Visa policy by country}}
+{{Visa Requirements}}

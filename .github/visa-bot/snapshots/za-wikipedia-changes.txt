@@ -1,0 +1,34 @@
+Visitors to '''[[South Africa]]''' must obtain a [[visa (document)|visa]] from one of the [[List of diplomatic missions of South Africa|South African diplomatic missions]] unless they are citizens from one of the visa-exempt countries or citizens who may obtain an Electronic Travel Authorisation (ETA).
+In September 2025, the [[Department of Home Affairs (South Africa)|Department of Home Affairs]] launched a new [[Electronic Travel Authorization]] (ETA) system. The ETA system is designed to simplify entry procedures into the country, and first went live in mid-October 2025, for the [[2025 G20 Johannesburg summit|G20 summit]] participants. In late November, the second phase extended the requirement to obtain an ETA to all passport holders from these countries entering South Africa for business or tourism only for these specified countries: Mainland China, India, Indonesia and Mexico. Over the next months the number of eligible countries has increased to 53, with plans to add more countries and visa types.
+==Visa exemption==
+===Ordinary passports===
+Citizens of the following countries and territories may enter South Africa without a visa for the following period:
+<sub>1 - Visa exemption applies to holders of ordinary passports only.</sub><br />
+<sub>2 - The maximum stay is 90 days per year for ordinary passport holders; this limit does not apply to non-ordinary passport holders.</sub><br />
+<sub>3 - The maximum stay is 90 days per year for all passport holders.</sub>
+|-
+|
+* 26 December 1996: Brazil
+* 29 April 2005: Mozambique
+* 30 March 2017: Russia
+* 1 December 2017: Angola
+* 15 August 2019: New Zealand (resumed), Qatar, Saudi Arabia, United Arab Emirates
+* 1 January 2023: Kenya
+* 24 September 2023: Palestine
+* 1 November 2023: Ghana 
+* 11 September 2025: Romania, Croatia
+* 15 September 2025: Estonia, Latvia
+* 16 October 2025: Bulgaria, Lithuania, Slovakia
+'''Cancelled:'''
+* Taiwan: 1 July 2005
+* Slovakia: 18 April 2016 (was resumed in 2025)
+* New Zealand: 16 January 2017 (was resumed in 2019)
+* France, Germany, Hong Kong, Italy, Portugal, Singapore, South Korea, Spain, Switzerland, United Kingdom, United States of America: 25 March 2020 (since restored)
+* Palestine: 7 December 2025
+|}
+<sub>1 - Visa-exempt.</sub>
+<!--
+==Electronic visa (e-Visa)==
+[[File:South African eVisa Grant Notice.jpg|thumb|South African eVisa Grant Notice]]
+Citizens of the following countries have the option to obtain an e-Visa:
+<sub>1 - Already visa-exempt.</sub>-->

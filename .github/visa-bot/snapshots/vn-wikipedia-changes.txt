@@ -1,0 +1,93 @@
+{{short description|Policy on permits required to enter Vietnam}}
+{{Use dmy dates|date=August 2023}}
+Visitors to '''[[Vietnam]]''' must obtain an [[electronic visa|e-Visa]] unless they are citizens of one of the visa-exempt countries.
+==Visa exemption==
+===Ordinary passports===
+Citizens of the following countries may enter Vietnam without a visa (including all [[Member states of the Association of Southeast Asian Nations|ASEAN member states]]).
+'''45 days'''
+{|
+|
+*{{flag|Belgium}}{{efn|name=tp2|Temporary visa-free regime from 15 August 2025 until 14 August 2028.}}
+*{{flag|Bulgaria}}{{efn|name=tp2|Temporary visa-free regime from 15 August 2025 until 14 August 2028.}}
+*{{flag|Croatia}}{{efn|name=tp2|Temporary visa-free regime from 15 August 2025 until 14 August 2028.}}
+*{{flag|Czechia}}{{efn|name=tp2|Temporary visa-free regime from 15 August 2025 until 14 August 2028.}}
+*{{flag|Denmark}}
+*{{flag|Finland}}
+*{{flag|France}}
+*{{flag|Germany}}
+*{{flag|Hungary}}{{efn|name=tp2|Temporary visa-free regime from 15 August 2025 until 14 August 2028.}}
+|valign="top"|
+*{{flag|Italy}}
+*{{flag|Japan}}
+*{{flag|Luxembourg}}{{efn|name=tp2|Temporary visa-free regime from 15 August 2025 until 14 August 2028.}}
+*{{flag|Netherlands}}{{efn|name=tp2|Temporary visa-free regime from 15 August 2025 until 14 August 2028.}}
+*{{flag|Norway}}
+*{{flag|Poland}}{{efn|name=tp2}}
+*{{flag|Russia}}
+*{{flag|Romania}}{{efn|name=tp2|Temporary visa-free regime from 15 August 2025 until 14 August 2028.}}
+|valign="top"|
+*{{flag|Slovakia}}{{efn|name=tp2|Temporary visa-free regime from 15 August 2025 until 14 August 2028.}}
+*{{flag|Slovenia}}{{efn|name=tp2|Temporary visa-free regime from 15 August 2025 until 14 August 2028.}}
+*{{flag|South Korea}}
+*{{flag|Spain}}
+*{{flag|Sweden}}
+*{{flag|Switzerland}}{{efn|name=tp2}}
+*{{flag|United Kingdom}}{{efn|Including all classes of [[British nationality law|British nationality]], except for [[British National (Overseas)]].}}
+|
+|}
+|-
+|
+*15 July 1985: Kyrgyzstan (signed as USSR)
+*1 April 2000: Philippines
+*9 July 2000: Thailand
+*21 November 2001: Malaysia
+*1 December 2003: Singapore
+*4 December 2003: Indonesia
+*1 January 2004: Japan
+*5 March 2004: Laos
+*1 July 2004: South Korea
+*1 May 2005: Denmark, Finland, Norway and Sweden
+*8 August 2007: Brunei
+*4 December 2008: Cambodia
+*1 January 2009: Russia (resumed)
+*26 October 2013: Myanmar
+*1 July 2015: Belarus (unilateral), France, Germany, Italy, Spain and United Kingdom
+*11 August 2017: Chile
+*1 January 2020: Myanmar (extended from 14 to 30 days)
+*15 January 2021: Panama
+*7 March 2024: Mongolia
+*25 May 2024: Kazakhstan
+*30 January 2025: Belarus (mutual)
+*1 March 2025: Switzerland, Czechia and Poland
+*15 August 2025: Belgium, Bulgaria, Croatia, Hungary, Luxembourg, Netherlands, Romania, Slovakia and Slovenia
+===Certificate of visa exemption===
+[[File:Vietnam certificate of visa exemption (specimen).gif|thumb|A certificate of visa exemption for an overseas Vietnamese citizen who holds a foreign passport]]
+Holders of certificates of visa exemption do not require a visa regardless of nationality. A certificate of visa exemption is valid for up to 5 years or up to 6 months before the passport expiration date (whichever is shorter). This is available for Vietnamese residing abroad or spouses or children of Vietnamese citizens or Vietnamese residing abroad.
+===Future changes===
+Vietnam has signed visa exemption agreements with the following countries, but they have not yet entered into force:
+|-
+| {{flag|Timor-Leste}}
+| Ordinary
+| 9 June 2026
+|-
+| {{flag|Lithuania}}
+| Diplomatic
+| 23 January 2019
+|-
+| {{flag|Cameroon}}
+| Diplomatic, service
+| December 2017
+In November 2023, the authorities in Vietnam proposed to abolish visas for citizens of [[China]] and [[India]]. In July 2024 Prime Minister of Vietnam instructed relevant ministries to work on expanding the list of visa exemption eligible countries.
+==Phu Quoc Island== 
+[[Phú Quốc|Phu Quoc Island]] has a special visa exemption for all foreign visitors arriving directly by air or sea from outside Vietnam. Visitors can stay within Phu Quoc for a duration of 30 days. Visitor's passport must be valid for 6 months since the arrival date.
+==Electronic visa (e-Visa)==
+[[File:Vietnamese eVisa.jpg|thumb|Vietnamese e-Visa]]
+[[File:Vietnam E Visa Stamp on Indian Passport.jpg|thumb|Vietnamese e-Visa Stamp]]
+Vietnam introduced a pilot electronic visa system on 1 February 2017.
+Starting from 15 August 2023, an e-Visa is issued to citizens of all countries and territories and is issued for single or multiple entry up to 90 days. The e-Visa costs 25 (single) or 50 (multiple) USD.
+The list of border crossings that allow foreigners to enter and exit on an e-Visa includes:
+e-Visa holders who present a [[Chinese_passport#Biometric_passport|Chinese biometric ordinary passport]] upon arrival must exchange their e-Visa for a free paper visa at the port of entry. This is because the passport contains a [[Territorial disputes in the South China Sea|disputed map of the South China Sea]], and the Vietnamese government refuses to stamp on it.
+==Phú Quốc Visa-free Program==
+Travellers who are not exempted from visa requirements may enter [[Phú Quốc]] without a visa for up to 30 days. They must arrive at Phú Quốc directly from a third country, or from airports in Hanoi or Ho Chi Minh City where they will clear immigration and proceed to the domestic terminals.
+* [https://evisa.gov.vn/ Vietnam e-visa application]
+* [https://omw.mofa.gov.vn/en-us/Pages/default.aspx List of Vietnamese diplomatic missions]

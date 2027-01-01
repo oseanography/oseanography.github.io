@@ -1,0 +1,17 @@
+|-
+| {{flag|Myanmar}}
+| {{yes2|eVisa}}
+| 28 days
+|
+*eVisa holders must arrive via [[Yangon International Airport|Yangon]], [[Naypyidaw Airport|Nay Pyi Taw]] or [[Mandalay International Airport|Mandalay]] airports or via land border crossings with [[Thailand]] — [[Tachileik]], [[Myawaddy]] and [[Kawthaung]] or [[India]] — [[Rih Khaw Dar]] and [[Tamu, Myanmar|Tamu]].
+|-
+| {{flag|Thailand}} 
+| {{yes|Visa not required}}
+| 30 days (as of April 1, 2023)
+|
+*If not arriving by air, British Nationals (Overseas) are only permitted two visits per year.
+*For longer periods up to 60 days, a Tourist visa is available online.
+|-
+| | {{flagicon|Vietnam}} [[Phú Quốc]]
+| {{yes|Visa not required}}
+| Can visit without a visa for up to 30 days.

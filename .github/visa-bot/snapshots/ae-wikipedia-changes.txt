@@ -1,0 +1,98 @@
+{{short description|Policy on permits required to enter the United Arab Emirates}}
+{{Politics of the United Arab Emirates|expanded=Foreign}}
+Visitors to the '''[[United Arab Emirates]]''' must obtain an [[electronic visa|Online Visa]] through Smart Service or airlines unless they are citizens from one of the visa-exempt countries.
+== Visa policy map ==
+[[File:Visa policy of the United Arab Emirates.svg|thumb|800px|none|Visa policy of the United Arab Emirates
+{{legend|#ED1C24|United Arab Emirates}}
+{{legend|#1191E5|Freedom of movement}}
+{{legend|#008000|Visa not required (180 days)}}
+{{legend|#22B14C|Visa not required (90 days)}}
+{{legend|#B5E61D|Visa not required (30 days)}}
+{{legend|#D9D9D9|Visa on arrival if holding a valid visa issued by any European Union member state, Canada, the UK or the US, or a residence permit issued by any European Union member state, Australia, Canada, Japan, New Zealand, Singapore, South Korea, the UK or the US; otherwise, Online Visa}}
+{{legend|#C0C0C0|Online Visa}}
+{{legend|#000000|Admission refused}}]]
+== Visa exemption ==
+=== Ordinary passports ===
+Citizens of the following countries and territories may enter the UAE without a visa for the following period:
+<sub>ID – May enter with an ID card.</sub><br/>
+<sub>1 – For holders of [[biometric passports]] without "Article 17" stamp.</sub><br/>
+<sub>2 – Days above are for holders of ordinary passports only, non-ordinary passports are visa-exempt for 90 days within any 180 days period instead.</sub><br/>
+<sub>3 - For [[Chinese citizens]] with [[People's Republic of China passports]], [[Hong Kong Special Administrative Region passports]] or [[Macau Special Administrative Region passports]] only.</sub><br />
+<sub>4 – For [[British citizens]] only.</sub><br/>
+{| class="wikitable collapsible collapsed"
+|-
+|
+{{Incomplete list|date=December 2017}}
+*6 May 2015: All European Union member states
+*16 July 2015: Seychelles
+*16 May 2017: Argentina
+*1 July 2017: Japan
+*16 December 2017: Chile
+*31 December 2017: Ukraine
+*16 January 2018: China
+*10 March 2018: Kazakhstan
+*31 March 2018: Montenegro
+*25 May 2018: Honduras
+*May 2018: Saint Vincent and the Grenadines 
+*29 April 2018: Uruguay 
+*2 June 2018: Brazil
+*1 July 2018: Barbados
+*31 October 2018: Mexico
+*January 2019: Paraguay
+*17 February 2019: Russia
+*6 May 2019: Serbia
+*16 August 2019: Paraguay
+*5 March 2020: Colombia
+*16 January 2021: Belarus
+*1 July 2021: Israel
+*20 April 2023: Albania
+*8 July 2023: Azerbaijan
+*6 November 2023: Bosnia and Herzegovina
+*28 December 2023: Mongolia
+*1 February 2024: Armenia
+*16 February 2024: Uzbekistan 
+*22 February 2024: Kosovo
+*8 December 2024: Ecuador
+*29 May 2025: North Macedonia
+*18 September 2024: Australia, Brazil, Canada, China, Japan, Singapore, the United Kingdom and the United States (maximum length of stay extended to 90 days within any 180 days)
+*5 September 2025: Moldova
+|}
+=== Non-ordinary passports ===
+In addition to countries whose citizens are visa-exempt, holders of diplomatic or official/service passports of [[Algeria]], [[Benin]], [[Burkina Faso]] (30 days), [[Cameroon]], [[Central African Republic]], [[Colombia]], [[Republic of the Congo|Congo]], [[Cuba]], [[Egypt]], [[Equatorial Guinea]], [[Ghana]], [[Grenada]], [[India]], [[Indonesia]] (30 days), [[Jamaica]], [[Jordan]], [[Liberia]], [[Morocco]], [[Rwanda]], [[Serbia]], [[Thailand]] (30 days), [[Tonga]], [[Tunisia]], [[Turkey]], [[Turkmenistan]], [[Vanuatu]], [[Vietnam]] (30 days) and holders of diplomatic passports of [[Armenia]], [[Chad]], [[Democratic Republic of the Congo|Congo DR]], [[Ethiopia]], [[Guinea]], [[Kyrgyzstan]], [[Mali]], [[Mauritania]], [[Niger]], [[Senegal]], [[Uzbekistan]] may enter the United Arab Emirates without a visa for up to 90 days (unless otherwise noted).
+=== Future changes ===
+The United Arab Emirates has signed visa exemption agreements with the following countries, but they have not yet been ratified or applied:
+|-
+| {{flag|Ghana}}
+| All
+| 6 August 2021
+|-
+| {{flag|South Sudan}}
+| Diplomatic 
+| 23 April 2019
+|-
+| {{flag|Kenya}}
+| Diplomatic
+| 25 February 2017
+|}
+== Visa on arrival ==
+=== Substitute visa ===
+Citizens of the following countries may obtain a visa on arrival for 14 days, which may be extended for an additional 14 days for one time only ([[United Arab Emirates dirham|AED]] 100) or may obtain a visa on arrival for 60 days straight away, which cannot be extended ([[United Arab Emirates dirham|AED]] 250) if holding a valid visa issued by any [[Member State of the European Union|European Union member state]], [[Canada]], the [[United Kingdom]] or the [[United States]], or a residence permit issued by any [[Member State of the European Union|European Union member state]], [[Australia]], [[Canada]], [[Japan]], [[New Zealand]], [[Singapore]], [[South Korea]], the [[United Kingdom]] or the [[United States]]:
+Citizens of the following countries may obtain a visa on arrival for 14 days, which may be extended for an additional 14 days for one time only ([[United Arab Emirates dirham|AED]] 100) or may obtain a visa on arrival for 60 days straight away, which cannot be extended ([[United Arab Emirates dirham|AED]] 250) if holding a residence permit issued by any [[Member State of the European Union|European Union member state]], [[Australia]], [[Canada]], [[Japan]], [[New Zealand]], [[Singapore]], [[South Korea]], the [[United Kingdom]] or the [[United States]]:
+All travellers in transit are exempt from entry fees for the first 48 hours; this short time may be extended for up to 96 hours for a fee of [[United Arab Emirates dirham|AED]] 50.
+== Admission restrictions ==
+=== Iran ===
+Due to [[2026 Iran war]], citizens of [[Iran]] are refused from entering or transiting UAE, even if not leaving the aircraft and proceeding on the same flight.
+=== South Sudan ===
+Citizens of [[South Sudan]] who hold a "business passport" are refused entry into the United Arab Emirates, but are allowed airside transit through the UAE without entry.
+== Use UAE visa or residence permit for other countries ==
+The UAE visa or residence permit is accepted as a substitute visa and this visa allows simplified entry into the following countries:
+* {{flag|Armenia}} – UAE residents may obtain a visa on arrival valid for up to 120 days.
+* {{flag|Azerbaijan}} – UAE residents may obtain a visa on arrival for a maximum stay of 30 days if they have a residence permit valid for at least 6 months from the arrival date.
+* {{flag|Egypt}} - UAE residents may obtain a visa on arrival for a maximum of 30 days.
+* {{flag|Georgia}} – Holders of UAE visa or UAE residents may enter Georgia without visa for 90 days within any 180-day period. UAE visa and/or a residence permit must be valid on the day of entry into Georgia.
+* {{flag|Kyrgyzstan}} – Citizens of Algeria, Bangladesh, Egypt, India, Jordan, Lebanon, Morocco, Nepal, Pakistan, Sri Lanka, Tunisia and Yemen who are UAE residents may obtain a short-term entry-exit visa under a simplified procedure.
+* {{flag|Kuwait}} - UAE residents may apply for an e-Visa.
+* {{flag|Morocco}} - UAE residents may apply for an e-Visa.
+* {{flag|Oman}} - UAE residents may enter Oman without a visa for up to 14 days.
+* {{flag|Philippines}} – UAE residents may apply for an e-Visa through the official Philippine eVisa website. They have to show their valid UAE residence visas when applying for e-Visas.
+* {{flag|Uzbekistan}} – UAE residents with a residency valid for at least 90 days may enter Uzbekistan without a visa for up to 30 days.

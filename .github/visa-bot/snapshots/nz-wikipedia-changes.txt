@@ -1,0 +1,123 @@
+Non–[[New Zealand citizen]]s wishing to enter the [[Realm of New Zealand]] must obtain a [[visa (document)|visa]] unless they are
+* a citizen or permanent resident of Australia or
+* a citizen of one of the 60 visa waiver eligible countries and territories
+* a holder of the [[United Nations laissez-passer]] or
+* eligible for visa-free travel under other specific provisions (visiting force, cruise ship passengers and crew, aircraft crew, etc.).
+[[File:New_Zealand_Passport_Stamp.tif|upright=0.9|thumb|A New Zealand general entry stamp issued to a temporary entry class visa holder.]]
+[[File:New Zealand Entry Stamp Hensley.png|upright=0.9|thumb|A New Zealand Visitor Visa stamp granted on arrival to a visa waiver traveller.]]
+[[File:New_Zealand_Resident_Visa_Stamp_on_Australian_Travel_Document.jpg|upright=0.9|thumbnail|A New Zealand Resident Visa stamp granted on arrival under the [[Trans-Tasman Travel Arrangement]] on an Australian travel document.  These stamps have been discontinued from 19 March 2018.]]
+==Visa policy map==
+[[File:Visa policy of New Zealand.svg|thumb|800px|none|Visa policy of New Zealand
+{{legend|#ED1C24|New Zealand}}
+{{legend|#1191E5|Visa not required for an indefinite period ([[Trans-Tasman Travel Arrangement]])}}
+{{legend|#22B14C|Electronic Travel Authority 6 months (NZeTA)}}
+{{legend|#B5E61D|Electronic Travel Authority 3 months (NZeTA)}}
+{{legend|#FFFF00|Electronic Travel Authority 3 months (NZeTA) if travelling directly from Australia excluding transit through Australia}}
+{{legend|#C0C0C0|Online Visa}}]]
+==Visa exemption==
+===New Zealand Electronic Travel Authority===
+{{anchor|NZeTA}}
+Since 1 October 2019, citizens of visa waiver countries/territories must apply for a New Zealand Electronic Travel Authority (NZeTA) prior to travel.
+The NZeTA is mandatory for all sea and air arrivals, including transit, unless exempt. When issued, it remains valid for the period of 2 years.
+As of 1 October 2019, the following people are eligible to travel without a visa but with an NZeTA:
+* people granted a visa waiver by special direction; 
+* members of a visiting force (including members of the civilian component of the visiting force) as defined in the [[Visiting Forces Act#New Zealand|Visiting Forces Act 2004]], but only if:
+** each person is travelling to New Zealand in the ordinary course of the person's duty or employment; 
+** each person is seeking a temporary entry class visa at an immigration control area; 
+** the craft transporting the visiting force is a commercial craft;  
+* cruise ship passengers; 
+* cruise ship crew travelling in the ordinary course of business of the ship; 
+* positioning cruise ship crew; 
+* aircraft crew of an aircraft on a flight between any other country and New Zealand in the course of a scheduled international service; 
+* positioning aircraft crew; 
+* {{flagicon|United Kingdom}} [[British citizens]], and any other [[British passport|British passport holder]] who can produce evidence of the [[Right of abode (United Kingdom)|right to reside permanently in the United Kingdom]], but only if the person concerned is seeking a Visitor Visa current for not more than 6 months and the purposes of the visit do not include medical consultation or treatment; 
+* citizens of the following countries, but only if the person concerned is seeking a Visitor Visa current for not more than three months and the purpose of the visit is not for medical consultation or treatment:
+{|style=" border-radius:1em; box-shadow: 0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color: white; border: 1px solid white; padding: 5px; margin-top:15px;"
+|- style="vertical-align:top;"
+|
+*{{flagicon|European Union}} All [[European Union countries|European Union member states]]{{ref|Estonia and Latvia|1}} {{ref|Portugal|4}}
+*{{flagicon|EFTA}} All [[European Free Trade Association]] member states
+*{{flag|Pacific Islands Forum}} member states (with Australian Visa)
+{|
+|
+*{{flag|Andorra}}
+*{{flag|Argentina}}
+*{{flag|Bahrain}}
+*{{flag|Brazil}}
+*{{flag|Brunei}}
+*{{flag|Canada}}
+*{{flag|Chile}}
+|valign="top"|
+*{{flag|China}} (with Australian Visa)
+*{{flag|Hong Kong}}{{ref|HongKong|2}}
+*{{flag|Israel}}
+*{{flag|Japan}}
+*{{flag|South Korea}}
+*{{flag|Macao}}{{ref|Macao|3}}
+*{{flag|Malaysia}}
+|valign="top"|
+*{{flag|Mauritius}}
+*{{flag|Mexico}}
+*{{flag|Monaco}}
+*{{flag|Oman}}
+*{{flag|Qatar}}
+*{{flag|San Marino}}
+*{{flag|Saudi Arabia}}
+|valign="top"|
+*{{flag|Seychelles}}
+*{{flag|Singapore}}
+*{{flag|Taiwan}}{{ref|Taiwan|5}}
+*{{flag|United Arab Emirates}}
+*{{flag|United States}}{{ref|USA|6}}
+*{{flag|Uruguay}}
+*{{flag|Vatican City}}
+|
+|}
+|
+|}
+* people with passports from {{flag|China}} and {{flag|Pacific Islands Forum}} countries can visit New Zealand from Australia without a visa. Instead of applying for a visa, if they have a valid eligible Australian visa, they will be able to travel to New Zealand on a New Zealand Electronic Travel Authority (NZeTA), and stay for up to 3 months. This does not include people transiting through Australia, and applicants will still need to meet the criteria for an NZeTA.This will be trialled for 12-months.
+* people travelling on a [[United Nations laissez-passer]] who are seeking a Visitor Visa current for not more than three months;
+* any other class of persons specified in the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010;
+===Exemption from NZeTA===
+The following visa waiver travellers are exempt from the requirement to hold a NZeTA before travelling to New Zealand:
+* Under the [[Trans-Tasman Travel Arrangement]], citizens of the [[Australia|Commonwealth of Australia]]
+**Holders of a current [[Visa policy of Australia|Permanent Residence Visa]] issued by the Government of Australia, and holders of a current [[Visa policy of Australia|Resident Return Visa]] issued by the Government of Australia do require an NZeTA but may obtain it free of charge
+* members of, or any person associated with, a scientific programme or expedition under a Contracting Party to the [[Antarctic Treaty System|Antarctic Treaty]] (within the meaning of the Antarctica Act 1960) or any person to whom section 5 of the Act applies, but only if:
+** the person concerned is seeking a temporary entry class visa; 
+** the application is made at an immigration control area;
+;Notes
+:#{{Note|Estonia and Latvia}} <small>Visa waiver does not apply to people travelling on alien's (non-citizen's) passports issued by Estonia and Latvia.</small>
+:#{{Note|HongKong}} <small>Residents of Hong Kong travelling on [[Hong Kong Special Administrative Region passport|Hong Kong Special Administrative Region]] or [[British National (Overseas) passport|British National (Overseas)]] passports.</small>
+:#{{Note|Macao}} <small>Residents of Macao travelling on [[Macao Special Administrative Region passport|Macao Special Administrative Region]] passports.</small>
+:#{{Note|Portugal}} <small>[[Portuguese passport]] holders must also have the right to live permanently in Portugal.</small>
+:#{{Note|Taiwan}} <small>Permanent residents of Taiwan travelling on a [[Taiwan passport]]. A [[National Identification Number#Taiwan|personal identity number]] printed within the visible section of the biographical page of the Taiwan passport demonstrates that the holder is a permanent resident of Taiwan.</small>
+:#{{Note|USA}} <small>Including [[United States nationality law#Nationals who are not citizens|nationals of the USA]].</small>
+Cancelled:  
+*Fiji, Samoa and Tonga: 18 February 1987
+*Indonesia: 21 October 1998
+*Czech Republic: 1 January 2001 (was resumed in 2003)
+*Thailand: 1 January 2001
+*Zimbabwe: 21 February 2003
+*Kiribati, Nauru and Tuvalu: 8 December 2003
+*South Africa: 21 November 2016
+*Kuwait: 13 November 2026 (3-month suspension)
+==Online Visa==
+New Zealand issues Online Visa for countries, that are not included of visa waiver countries.
+Any person who is not a New Zealand citizen may only travel to New Zealand if holding a valid visa or is a person to whom a visa waiver applies.
+Holding a visa, or taking advantage of a visa waiver, does not in itself entitle a person to enter New Zealand itself: it only entitles the person to travel to New Zealand and apply for entry permission.
+Holders of a temporary entry class visa, or visa waiver travellers seeking a Visitor Visa on arrival may receive [[passport stamp]]s if they enter through a staffed immigration counter instead of the automated eGates; however, [[Immigration New Zealand]] and the [[New Zealand Customs Service]] are investigating the possibility of removing passport stamps entirely.
+Transit passengers not passing through Auckland Airport, or who must leave the transit area of Auckland Airport, or who will remain in the transit area of Auckland Airport for longer than 24 hours are ineligible to enter New Zealand as a transit passenger and will need to obtain a Visitor Visa if they are not a [[#Visa waiver travellers|visa waiver traveller]].
+===Visa waiver transit===
+As of 20 June 2020, a visa waiver transit applies to, but is not limited to, the following people:
+* a New Zealand citizen or residence class visa holder; or
+* the holder of a temporary entry class visa with relevant travel conditions; or
+* a person to whom a [[#Visa waiver travellers|visa waiver]] applies, but only if they hold a transit or traveller [[#New Zealand Electronic Travel Authority|Electronic Travel Authority]], or are exempt from holding an Electronic Travel Authority; or
+* if travelling to or from [[Australia]]:
+** a person whose immediate or final destination after transiting through New Zealand is Australia, but only if they hold a current visa issued by the [[Government of Australia]] to enter Australia, and they hold a transit Electronic Travel Authority; or
+** a person travelling from Australia and holding a transit Electronic Travel Authority; or
+* a person that the [[Minister of Immigration (New Zealand)|Minister of Immigration]] has, by special direction, classified as a person to whom a transit visa waiver applies; or
+* citizens of the following countries; but only if a transit Electronic Travel Authority is held:
+==International Visitor Conservation and Tourism Levy==
+{{anchor|IVL}}
+Many tourists, people on working holidays, and some students and workers coming to New Zealand must pay an International Visitor Conservation and Tourism Levy (IVL) of NZ$100.
+This fee is payable at the time of applying for a visa or requesting an NZeTA.

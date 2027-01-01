@@ -1,0 +1,13 @@
+|-
+| {{flag|Vietnam}}
+| {{no|Visa required}}
+|colspan=2|
+* BN(O) citizens must obtain a traditional visa (sticker) or a "Landing Visa Approval Letter" before departure, and prepare two recent color photos and US$25 in cash (single entry). Upon arrival at the Vietnamese airport, they can obtain a visa on arrival.
+|-
+| | {{flagicon|Vietnam}} [[Phú Quốc]]
+| {{yes|Visa not required}}
+| Can visit without a visa for up to 30 days.
+|-
+| {{flagicon|Venezuela}} [[Margarita Island]]
+| {{yes|Visa not required}}
+| All visitors are fingerprinted.

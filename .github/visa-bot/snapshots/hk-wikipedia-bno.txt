@@ -1,0 +1,66 @@
+{{Short description|Entry restrictions}}
+{{Use British English|date=April 2021}}
+{{Use dmy dates|date=April 2021}}
+'''Visa requirements for British Nationals (Overseas)''' are administrative entry restrictions by the authorities of other states and territories placed on [[British National (Overseas) passport]] holders. British National (Overseas) status was available only to eligible Hong Kong residents who voluntarily registered before the 1997 handover. An estimated 2.9 million people are BN(O) status holders today, while the number of valid British National (Overseas) passports in circulation is significantly lower, at around 700,000, as many BN(O)s do not hold a current passport.
+Holders of [[British National (Overseas)]] status are [[British national]]s and [[Commonwealth citizen]]s, but not [[British nationality law|British citizen]]s. This nationality, by itself, does not grant  the [[right of abode]] anywhere in the world, including the United Kingdom or Hong Kong, but all BN(O)s possess either [[Right of abode in Hong Kong|right of abode or right to land in Hong Kong]] due to holding right of abode before 1997. BN(O)s are subject to British immigration controls and do not have the automatic right to live or work in the United Kingdom. From January 2021, they are eligible to apply for limited leave to remain to work or study in the UK with a path to citizenship, as a consequence of the [[2020 Hong Kong national security law|Chinese national security law]] imposed on Hong Kong, which the UK considers a violation of the [[Sino-British Joint Declaration]] signed in 1984.
+The British National (Overseas) status was created in 1985 in anticipation of the [[transfer of sovereignty over Hong Kong]] on 1 July 1997. This nationality was "tailor-made" for [[British Hong Kong]] residents with [[British Dependent Territories Citizen]] (BDTC) status by virtue of their connection with Hong Kong; it allowed the people of [[British Hong Kong]] to retain a relationship with the United Kingdom after the transfer of sovereignty over Hong Kong to [[China]]. BN(O)s enjoy consular protection as British nationals would when travelling outside Hong Kong. Since most BN(O)s also hold [[Chinese nationality law|Chinese nationality]], they do not enjoy consular protection in mainland China, Hong Kong and Macau. From 1 July 1987 to 30 June 1997, nearly 3.4 million of British Dependent Territories Citizens in Hong Kong successfully registered as a British National (Overseas). All BDTCs relate only to Hong Kong lost their BDTC status on 1 July 1997, and any BDTC who did not register as a BN(O) and without other nationality automatically acquired [[British Overseas Citizen]]ship.
+Starting from 31 January 2021, China no longer recognizes British National (Overseas) passports as valid travel documents. BN(O) passport holders need to use other identity documents such as their Hong Kong identity card for immigration clearance.
+|-
+| {{flag|Australia}}
+| {{yes|[[Electronic Travel Authority (Australia)|Electronic Travel Authority]]}}
+| 90 days
+| 
+*BN(O) citizens can apply for an Electronic Travel Authority (ETA) through the AustralianETA App on smart phone devices, which is valid for 12 months and allows BN(O) citizens to stay in Australia for 90 days per visit during the validity of the ETA. 
+* In response to the imposition of National Security Law on Hong Kong, Australia introduced a pathway for BN(O) citizens to obtain permanent residency. BN(O) citizens in the temporary skilled worker or graduate visa categories are eligible for a visa grant or extension for 5 years, with a pathway to permanent residency after 4 years of residence in Australia, or 3 years in regional Australia.
+|-
+| {{flag|Canada}}
+| {{yes|Visa not required}}
+| 6 months
+|
+* Canada introduced a new immigration scheme for British National (Overseas) after the enforcement of the national security law in Hong Kong: 3-year open work permits will be available for applicants who graduated within 10 years from either a recognised Canadian or overseas post-secondary institution. The pathway to permanent residency will be expedited under the scheme if the applicant accrues 1 year of Canadian legal work experience with any work permit. Alternatively, immediate permanent residency is available for current graduates from Canadian post-secondary institutions.
+*[[Electronic Travel Authorization (Canada)|eTA]] required if arriving by air.
+|-
+| {{flag|People's Republic of China|name=China}}
+| {{BLACK|style=color:white;|Admission refused}}
+|colspan=2|
+*BN(O) citizens who are also permanent residents of Hong Kong must enter China with a [[Mainland Travel Permit for Hong Kong and Macao Residents]]. Those who are also deemed Chinese citizens can stay in mainland China for the validity of the Travel Permit, they must apply for a separate resident permit if they stay for longer than six months, for employment or study. Those who are deemed non-Chinese citizens can only stay in China for up to 90 days as visitors, and must apply for an appropriate visa for other purposes using their other travel documents recognised by China.
+*BN(O) citizens who are not permanent residents of Hong Kong must use other travel documents recognised by China and apply for the appropriate visa to enter the country.
+|-
+| {{flag|Guyana}}
+| {{no|Visa required}}
+|colspan=2|
+*BN(O) citizen passport holders require visa to enter Guyana and who may be unable to apply at any of Guyana's missions or consulates, visas will be issued on arrival.
+|-
+| {{flag|United States}}
+| {{no|Visa required}}
+|colspan=2|
+*BN(O) citizens who do receive a visa are normally issued with 10-years multiple-entry combination B1/B2 visas, and each entry can stay for a maximum of 6 months (the period of stay is subject to the border immigration officer)
+* In response to the imposition of national security law on Hong Kong, certain BN(O) citizens who were present in the US as of 26 January 2023, and continuously meet the eligibility requirements are protected by Deferred Enforced Departure for 24 months from 26 January 2023, with full working right during this period.
+|-
+| {{flag|Hong Kong}}
+| {{free|Right of Abode or Right to Land Status Holder. Must use other identity documents in conjunction with the BN(O) passport for Hong Kong immigration clearance.}}
+| The Hong Kong SAR government does not recognise BN(O) passports as valid documents for immigration clearance and identification purposes. BN(O) citizens are instead entitled to a Hong Kong identity card which attests the passport holder the Right of Abode or Right to Land status in Hong Kong, implying BN(O) citizens the right to live, work or study in Hong Kong without any immigration controls.
+|-
+| {{flag|Macao}}
+| {{yes|Visa not required}}
+| The Macau SAR government has no official announcement regarding the admissibility/ inadmissibility of BN(O) passport holders. BN(O) citizens are able to visit Macau with their Hong Kong Identity Card for up to 1 year.
+(1) The place of birth shown in the passport is “Hong Kong” or “Macau”.; or
+(2) not born in Hong Kong or Macau but having previously traveled to Taiwan as Hong Kong or Macau permanent residents after 1983; or
+(3) holding a valid Exit & Entry Permit issued by the Republic of China (Taiwan) for Hong Kong and Macau residents.
+Upon approval, applicants must print the “Online Application for Temporary Entry Permit for Hong Kong and Macau Residents” on A4 paper in either black and white or colour; recycled paper is not permitted.[https://www.teco-hk.org/cp.aspx?n=23B1A3A6BA521F00&s=70EA5C099B0B29A3]
+|-
+| {{Flag|Northern Mariana Islands}}
+| {{yes|Visa not required}}
+| Visa not required under the [[Visa Waiver Program|Guam - CNMI Visa Waiver Program]], for 45 days. Must also present a [[Hong Kong identity card]].
+==Right to consular protection==
+[[File:Diplomatic missions of the United Kingdom.svg|thumb|upright=3.2|center|'''Diplomatic missions of the United Kingdom''']]
+British Nationals (Overseas) have the right to consular protection from [[List of diplomatic missions of the United Kingdom|British diplomatic missions]] except in [[China]], [[Hong Kong]], and [[Macau]].
+* [[British passport]]
+* [[British National (Overseas)]]
+* [[British National (Overseas) passport]]
+* [[British nationality law]]
+* [[Visa requirements for British Citizens]]
+* [[Visa requirements for British Overseas Citizens]]
+* [[Visa requirements for British Overseas Territories Citizens]]
+* [[Visa requirements for Chinese citizens of Hong Kong]]
+* [[Visa policy of the United Kingdom]]

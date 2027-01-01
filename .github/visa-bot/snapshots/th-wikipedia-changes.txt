@@ -1,0 +1,243 @@
+Visitors to '''[[Thailand]]''' must obtain an [[electronic visa|e-Visa]] unless they are citizens of one of the visa-exempt countries or citizens who may obtain a visa on arrival.
+[[File:Thailand Immigration Stamps.png|thumbnail|right|200px|Thai stamps of visa on arrival (up), entry (right), exit (middle) and overstay (left) on a [[Russian passport]]]]
+==Visa policy map==
+[[File:Visa policy of Thailand.svg|thumb|800px|none|Visa policy of Thailand
+{{legend|#ED1C24|Thailand}}
+{{legend|#22B14C|Visa not required (90 days)}}
+{{legend|#B5E61D|Visa not required (30 days)}}
+{{legend|#DDF395|Visa not required (15 days)}}
+{{legend|#E5FF80|Visa not required (14 days)}}
+{{legend|#FFD000|Visa on arrival (15 days) / eVisa (60 days)}}
+{{legend|#9FD5BE|eVisa (60 days)}}]]
+==Visa exemption==
+===Ordinary passports===
+Citizens of the following countries and territories may enter Thailand without a visa for tourist purposes for stays up to the duration listed below. Citizens entering Thailand under the visa exemption scheme will generally be permitted to cross a land border into the country no more than twice within a calendar year (except for citizens of Brunei, Indonesia, Malaysia and Singapore).
+|- style="vertical-align
+|
+'''90 days'''
+{|
+|
+*{{flag|Argentina}}<sup>B(90)</sup>
+*{{flag|Brazil}}<sup>B(90)</sup>
+*{{flag|Chile}}<sup>B(90)</sup>
+|valign="top"|
+*{{flag|South Korea}}<sup>B(90)</sup>
+*{{flag|Peru}}<sup>B(90)</sup>
+|
+|}
+'''30 days'''<sup>A</sup>
+*{{flagicon|ASEAN}} [[ASEAN|ASEAN member states]] (except Cambodia and Myanmar)<sup>#</sup>
+*{{flagicon|European Union}} All [[European Union countries|European Union member states]]
+*{{flagicon|EFTA}} All [[European Free Trade Association|European Free Trade Association member states]]
+*{{flagicon|GCC}} All [[Gulf Cooperation Council|Gulf Cooperation Council member states]]
+{|
+|
+*{{flag|Australia}}
+*{{flag|Bhutan}}
+*{{flag|Canada}}
+*{{flag|China}}<sup>B(30*) 1</sup>
+*{{flag|Fiji}}
+*{{flag|Georgia}}
+*{{flag|Hong Kong}}<sup>B(30) 1</sup>
+*{{flag|India}}
+|valign="top"|
+*{{flag|Israel}}
+*{{flag|Japan}}
+*{{flag|Jordan}}
+*{{flag|Kazakhstan}}<sup>B(30*)</sup>
+*{{flag|Kyrgyzstan}}
+*{{flag|Macau}}<sup>B(30) 1</sup>
+*{{flag|Maldives}}
+*{{flag|Mongolia}}<sup>B(30)</sup>
+|valign="top"|
+*{{flag|New Zealand}}
+*{{flag|Russia}}<sup>B(30)</sup>
+*{{flag|South Africa}}
+*{{flag|Taiwan}}
+*{{flag|Turkey}}
+*{{flag|Ukraine}}
+*{{flag|United Kingdom}}
+*{{flag|United States}}
+|
+|}
+'''15 days'''
+{|
+|
+*{{flag|Mauritius}}
+|valign="top"|
+*{{flag|Seychelles}}
+|
+|}
+'''14 days'''
+{|
+|
+*{{flag|Cambodia}}<sup>#</sup>
+|valign="top"|
+*{{flag|Myanmar}}<sup># 2</sup>
+|
+|}
+|}
+<sub>A - May apply to extend their stay for an additional 30 days.</sub><br />
+<sub>B(xx*) - Thailand has bilateral visa exemption agreements with countries with this mark for stays of xx days. In addition, the stay of countries with * sign are limited to a cumulative maximum stay of 90 days within any 180 days according to bilateral agreements.</sub><br />
+<sub># - Thailand has bilateral visa exemption agreements with [[Cambodia]] and [[Myanmar]] for stays of 14 days and all other [[ASEAN]] members for stays of 30 days.</sub><br />
+<sub>1 - For [[Chinese citizens]] with [[People's Republic of China passports]], [[Hong Kong Special Administrative Region passports]] or [[Macao Special Administrative Region passports]] only.</sub><br />
+<sub>2 - For air arrivals only.</sub>
+==== Thailand Digital Arrival Card ====
+Since 1 May 2025, non-Thai nationals entering Thailand have generally been required to submit a [[Thailand Digital Arrival Card]] (TDAC) before arrival. The TDAC is an online form replacing the paper arrival card. Submission is free of charge, must be made within 72 hours before entry, and is required separately for each entry. It applies to arrivals by air, land and sea, including travellers entering under a visa exemption, with a visa, or under the visa-on-arrival scheme. Airside transit passengers who do not pass through immigration and crew members are exempt.
+The TDAC followed an earlier proposal for an Electronic Travel Authorization (ETA). The Thai Cabinet approved the introduction of an ETA as a long-term measure on 28 May 2024. The Ministry of Foreign Affairs subsequently envisaged a pilot phase beginning on 1 December 2024 and full implementation by June 2025. The proposal initially centred on visa-exempt travellers arriving by air, land or sea; applications were to be free of charge, required for each trip, submitted through the electronic visa platform, and linked to a QR code for use at automated immigration gates. The proposed scope and exemptions were revised during 2024.
+The ETA launch was delayed beyond December 2024, and the system was not implemented. The TDAC instead took effect on 1 May 2025. Fragomen reported in July 2025 that the Thai government had replaced the ETA proposal with the TDAC, attributing the change to difficulties integrating the Ministry of Foreign Affairs' proposed ETA system with Immigration Bureau systems. In February 2026, the Government Public Relations Department likewise stated that the Immigration Bureau had developed the TDAC to replace the ETA system.
+Unlike the ETA proposal, the TDAC is not limited to visa-exempt travellers. It also applies to visa holders and visa-on-arrival entrants, including non-Thai holders of diplomatic passports.
+===APEC Business Travel Card===
+Holders of passports issued by the following countries who possess an [[APEC Business Travel Card]] (ABTC) containing "THA" on the back of the card may enter Thailand without a visa for business trips for up to 90 days.
+Holders of diplomatic, official or service passports issued by the following countries and territories are allowed to visit Thailand without a visa for a maximum period of up to 90 days (unless otherwise noted):
+<sub>D - Diplomatic passports only.</sub><br />
+<sub>1 - 30 days</sub>
+===Visa-free transit===
+Passengers transiting through Suvarnabhumi Airport for less than 12 hours do not require a visa, unless they are travelling on [[Air Cambodia]], [[Beijing Capital Airlines]], [[Cebu Pacific]], [[Eastar Jet]], [[IndiGo]], [[Jeju Air]], [[Pacific Airlines]], [[Jin Air]], [[Juneyao Air]], [[Scoot]], [[Shandong Airlines]], [[Sichuan Airlines]], [[SpiceJet]], [[Spring Airlines]], [[Trinity Airways]] or [[VietJet Air]].
+===Future changes===
+Thailand has signed visa exemption agreements with the following countries, but they have not yet entered into force:
+|-
+| {{flag|Sri Lanka}}
+| Ordinary
+| 22 November 2026
+|}
+==Visa on arrival / Electronic visa (e-Visa)==
+{{Infobox website
+| name         = Thai eVisa
+| website      = {{URL|https://www.thaievisa.go.th/}}
+| logo         = Seal of the Ministry of Foreign Affairs of Thailand.svg
+| screenshot   = Thai eVisa.jpg
+| caption      = Sample of Thai e-Visa
+| logo_size    = 150px
+| screenshot_size   = 250px
+| owner = [[Ministry of Foreign Affairs (Thailand)|Ministry of Foreign Affairs]]
+}}
+Besides traditional visa on arrival policy, from 21 November 2018 Thailand started issuing tourist visas valid for 15 days in a simplified procedure to visitors from the countries whose citizens are eligible for visa on arrival. It costs 2,000 [[Thai baht|THB]].
+{{ external media
+| width  = 200px
+| image1 = [https://www.google.com/maps/d/edit?mid=zn2lpfogc40k.kJY6gGqX9e1w Map of entry points with Visa on Arrival facility]
+}}
+{| class="wikitable"
+|-
+! Duration of stay 
+| colspan="2" |60 days
+| colspan="2" |15 days
+|-
+! Validity
+|6 Months
+|3 Months
+|30 days
+| N/A
+|-
+!Processing time
+| colspan="2" |3-10 working days
+|Standard: 24-72 hours
+Express: less than 24 hours
+|May take up to several hours (depends on how busy the visa office is at the moment)
+===Visa on arrival===
+Citizens of the following three countries may apply for a visa on arrival at one of the designated immigration checkpoints in Thailand:
+Travellers eligible for a visa on arrival may obtain it at one of the following 48 immigration checkpoints:
+|- style="vertical-align:top;"
+|
+'''International Airport'''
+{|
+|
+*[[Chiang Mai International Airport]]<sup>#</sup>
+*[[Chiang Rai International Airport]]
+*[[Don Mueang International Airport]]<sup>#</sup>
+*[[Hat Yai International Airport]]
+*[[Hua Hin Airport]]
+*[[Krabi International Airport]]
+*[[Phuket International Airport]]<sup>#</sup>
+|valign=top|
+*[[Samui Airport]]
+*[[Sukhothai Airport]]
+*[[Surat Thani Airport]]
+*[[Suvarnabhumi Airport]]<sup>#</sup>
+*[[Trang Airport]]
+*[[U-Tapao International Airport]]
+|
+|}
+<nowiki>#</nowiki> - Airport which accepts [[#eVisa on arrival|e-visa on arrival]]
+'''Land and harbor checkpoint'''
+{|
+|
+*[[Aranyaprathet]] Immigration Checkpoint
+*[[Na Thawi District|Ban Prakop]] Immigration Checkpoint
+*[[Bangkok Port|Bangkok Harbour]] Immigration Checkpoint
+*[[Betong, Thailand|Betong]] Immigration Checkpoint
+*[[Bueng Kan]] Immigration Checkpoint
+*[[Buketa]] Immigration Checkpoint
+*[[Chiang Khong District|Chiang Khong]] Immigration Checkpoint
+*[[Chiang Saen]] Immigration Checkpoint
+*[[Kanchanaburi Province|Kanchanaburi]] Land Border Checkpoint
+*[[Khlong Yai]] Immigration Checkpoint
+*[[Khuan Don District|Khuan Don]] Immigration Checkpoint
+*[[Khlong Yai]] (Hat Lek) Immigration Checkpoint
+*[[Ko Lipe]] Marine Port Checkpoint
+*[[Krabi]] Immigration Checkpoint
+*[[Mae Sai District|Mae Sai]] Immigration Checkpoint
+*[[Map Ta Phut]] Immigration Checkpoint
+*[[Mukdahan]] Immigration Checkpoint
+*[[Nakhon Phanom]] Immigration Checkpoint
+*[[Nan, Thailand|Nan]] Immigration Checkpoint
+|valign=top|
+*[[Nong Khai]] Immigration Checkpoint
+*[[Nong Khai]] Harbour Immigration Checkpoint
+*[[Padang Besar, Thailand|Padang Besar]] Immigration Checkpoint
+*[[Pattaya]] Immigration Checkpoint
+*[[Phibun Mangsahan District|Phibun Mangsahan]] Immigration Checkpoint
+*[[Phu Sing District|Phu Sing]] Land Border Checkpoint
+*[[Phuket Province|Phuket]] Immigration Checkpoint
+*[[Pong Nam Ron District|Pong Nam Ron]] Immigration Checkpoint
+*[[Sadao District|Sadao]] Immigration Checkpoint
+*[[Ko Samui|Samui]] Immigration Checkpoint
+*[[Mueang Samut Prakan District|Samut Prakan]] Immigration Checkpoint
+*[[Satun]] Immigration Checkpoint
+*[[Si Racha]] Immigration Checkpoint
+*[[Songkhla]] Harbour Immigration Checkpoint
+*[[Su-ngai Kolok]] Immigration Checkpoint
+*[[Tak Province|Tak]] Immigration Checkpoint
+*[[Tak Bai]] Immigration Checkpoint
+*[[Tha Li District|Tha Li]] Immigration Checkpoint
+|
+|}
+|}
+==Visa types==
+===General visa types===
+[[image:Thai Visa on a Chinese Passport.jpg|thumb|right|200px|Thai visa on a [[Chinese passport]] issued in 2021]]
+*Courte Upon official request, the Royal Thai Embassy may grant courtesy visas/laissez-passer to diplomats/UN officials/others who wish to enter the Kingdom on official duty and/or other purposes
+*Permanent resident: To qualify for this visa, you must have stayed in Thailand for 3 consecutive years with the one-year visa extensions. If married to a Thai for 5 years, one must be earning 30,000 baht/month. If single, your monthly income must be 80,000 baht minimum. 
+*Tourist: If an individual wishes to remain in Thailand for more than 30 days, he/she may wish to obtain a tourist visa at a Royal Thai Embassy or Consulate prior to arriving in Thailand. The tourist visa must be used within validity date, that varies with the number of entries purchased, and allows an initial stay of 60 days. After arrival in Thailand, a tourist visa or a visa exempt entry may be extended once for an additional 30 days according to immigration Bureau order 327/2557. There is a 1,900 baht fee for each extension.
+*Transit: This type of visa is issued to applicants who wish to enter the Kingdom for the following purposes: to travel in transit through the Kingdom in order to proceed to the country of destination or to re-enter his/her own country (category "TS"); the person in charge of or crew of a conveyance coming to a port, station, or area in the Kingdom (category "C")
+==History==
+[[File:Thai entry stamp on Chinese passport.jpg|thumb|A Thai entry stamp on a [[Chinese passport]], indicates the visitor may stay no more than 30 days in this entry]]
+In May 2014, there was a brief crackdown on [[Visa (document)#Visa run|visa run]]s during [[2014 Thai coup d'état]], meaning that if foreigners wish to re-enter Thailand after their visa-free or visa on arrival period has expired they have to obtain a visa in advance, or remain outside Thailand at least for one night.
+On 31 October 2018 it was announced that within 30 days (by the end of November 2018), overstay visas will no longer be allowed, and there will be no remaining overstayers in the kingdom by that date.
+Beginning 1 May 2025, all foreigners entering Thailand will be required to apply for the [[Thailand Digital Arrival Card]] (TDAC), a replacement of TM6 Form. It is neither a visa nor an ETA because it is required for all foreigners, regardless the visa status.
+As of June 2025, Thailand has reduced permitted stays of Cambodian nationals from 60 days to 7 days, as a reciprocity measure of [[2025 Cambodian–Thai border crisis]].
+In November 2025, Thailand again imposed stricter immigration rules in a bid to crack down on foreign criminals engaged in cybercrime. Foreign nationals exceeding the maximum limit of two visa-free entries per year without a valid reason will be denied entry into Thailand. However, the new rules were poorly publicised according to the [[Tourism in Thailand|Thai tourism industry]], which called on the Thai authorities to clarify the updated rules and ensure that the information reaches tourists planning to enter Thailand without a visa. In January 2026, it was clarified that there is no such rule that restricts foreign nationals to enter Thailand visa-free only twice per year.
+On 15 December 2025, Thailand implemented enhanced security measures at major Thai airports targeting two "high-risk groups", namely Cambodian nationals and suspected "mercenaries from Eastern Europe and Northern Asia" entering Thailand without a visa.
+On 19 May 2026, the Thai cabinet meeting resolved to cancel the 60-day visa-free scheme for more than 90 countries. All countries affected by the cancellation of the 60-day visa-free scheme will return to their previous visa categories.
+===Foreigners who are eligible to apply for visa extension and work permits===
+*Foreigner who is an executive or expert with privileges accorded to them by the following laws:
+*#Investment Promotion Act B.E. 2520 (1977);
+*#Petroleum Act B.E. 2514 (1971);
+*#Industrial Estate Authority of Thailand Act B.E. 2522 (1979);
+*Foreigner who is an investor.
+*#If investing not less than 2 million Baht, he or she will be granted a 1-year permit.
+*#If investing not less than 10 million Baht, he or she will be granted a 2-year permit.
+*Foreigner who is an executive or expert.
+*Foreigner's associated company should be registered with capital or possess asset of not less than 30 million Baht.
+*Foreigner who is a member of the foreign press must present a letter from the Ministry of Foreign Affairs and a copy of an ID Press Card issued by the Department of Public Relations.
+*Foreigner who is a researcher or developer on science and technology.  
+*Foreigner who is employed in a branch office of an overseas bank, foreign banking office of an overseas bank, provincial foreign banking office of an overseas bank or a representative office of the foreign bank in which all offices are certified by the Bank of Thailand.
+*Foreigner who works on the necessary and urgent basis for a period of no longer than 15 days.
+*Foreigner who is an official of the representative office for foreign juristic persons concerning the International Trading Business and Regional Office of Transnational Corporation in accordance to the Foreign Business Act B.E. 2542 (1999).
+*Foreigner who is an expert on information technology.
+*Foreigner who works at regional operating headquarters.
+* [http://www.immigration.go.th/ Thailand Immigration Bureau] {{Webarchive|url=https://web.archive.org/web/20170616121536/https://www.immigration.go.th/ |date=2017-06-16 }}
+* [http://thaievisa.go.th Thai Electronic Visa official website]
+* [http://www.mfa.go.th/main/ Thailand Ministry of Foreign Affairs] {{Webarchive|url=https://web.archive.org/web/20170621112400/http://www.mfa.go.th/main/ |date=2017-06-21 }}
+* [https://extranet.immigration.go.th/voaonline/voaonline/VoaonlineAction.do?language=EN Thailand Visa on Arrival]{{Dead link|date=August 2025 |bot=InternetArchiveBot |fix-attempted=yes }}
+* [https://www.thaievisa.go.th/ Official website of Thailand Electronic Visa]

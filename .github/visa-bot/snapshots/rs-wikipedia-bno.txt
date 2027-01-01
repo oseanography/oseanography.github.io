@@ -1,0 +1,11 @@
+|-
+| {{flag|Serbia}}
+| {{yes|Visa not required}}
+| 90 days
+|
+|-
+| {{flag|United Arab Emirates}}
+| {{yes2|eVisa}}
+|colspan=2|
+*Visitors normally require a sponsor but visas can also be arranged online through an airline if they are arriving on [[Air Arabia]], [[Air Astana]], [[Emirates (airline)|Emirates]], [[Etihad Airways|Etihad]] (and [[Air Baltic]] and [[Air Serbia]]), [[flydubai]], [[Turkish Airlines]] and [[IndiGo|Indigo Airlines]]
+*Issued free of charge.

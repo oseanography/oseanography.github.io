@@ -1,4 +1,4 @@
-47 passports read from https://en.wikipedia.org/wiki/Visa_policy_of_the_United_Kingdom
+48 passports read from https://en.wikipedia.org/wiki/Visa_policy_of_the_United_Kingdom
 eta | Andorra | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
 eta | Antigua and Barbuda | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
 eta | Argentina | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
@@ -46,3 +46,4 @@ eta | Tuvalu | under: Visa exemption / Electronic Travel Authorisation (ETA) / C
 eta | United States | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
 eta | Uruguay | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
 eta | Vatican City | under: Visa exemption / Electronic Travel Authorisation (ETA) / Citizens of the following countries may obtain an ETA valid for travel in the UK for up to 6 
+exempt | France | under: Visa exemption / Channel Islands day trip scheme

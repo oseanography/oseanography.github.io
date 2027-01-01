@@ -1,0 +1,9 @@
+|-
+| {{flag|Malaysia}}
+| {{yes|Visa not required}}
+| 1 month
+|
+|-
+| {{flagicon|Malaysia}} [[Sabah]] and [[Sarawak]]
+| {{yes|Visa not required}}
+| 1 month. These two Malaysian states have their own immigration authorities and a valid passport is required to travel between them, however the same Malaysian visa applies. Length of stay will not be extended for travel between Peninsular Malaysia and East Malaysia.

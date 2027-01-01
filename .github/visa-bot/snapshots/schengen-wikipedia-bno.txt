@@ -1,0 +1,193 @@
+|-
+| {{flag|Austria}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|- 
+| {{flag|Belgium|state<!--Use state flag-->}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Bulgaria}}
+| {{yes|Visa not required}}
+| 90 days
+|
+* 90 days within any 180-day period in the [[Schengen Area]].
+|-
+| {{flag|Croatia}}
+| {{yes|Visa not required}}
+| 90 days
+|
+* 90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Cyprus}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period
+|-
+| {{flag|Czech Republic}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Denmark}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]] (DK)
+|-
+| {{flag|Estonia}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Finland}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|France}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]] (in [[Regions of France]])
+|-
+| {{flag|Germany}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|- 
+| {{flag|Greece}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Hungary}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|- 
+| {{flag|Iceland}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Ireland}}
+| {{yes|Visa not required}}
+| 90 days
+|
+|-
+| {{flag|Italy}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Latvia}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Liechtenstein}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Lithuania}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Luxembourg}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Malta}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|- 
+| {{flag|Netherlands}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]] ([[European Netherlands]])
+|-
+| {{flag|Norway}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|- 
+| {{flag|Poland}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Portugal}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Romania}}
+| {{yes|Visa not required}}
+| 90 days
+|
+* 90 days within any 180-day period in the [[Schengen Area]].
+|-
+| {{flag|Slovakia}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Slovenia}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Spain}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Sweden}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Switzerland}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*90 days within any 180 day period in the [[Schengen Area]]
+|-
+| {{flag|Turkish Republic of Northern Cyprus}}
+| {{yes|Visa not required}}
+| 3 months
+|-
+| {{flagicon|United Nations}} [[United Nations Buffer Zone in Cyprus|UN Buffer Zone in Cyprus]]
+| {{yes-no|Access Permit required}}
+| Access Permit is required for travelling inside the zone, except Civil Use Areas.

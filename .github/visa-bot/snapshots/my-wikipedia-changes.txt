@@ -1,0 +1,42 @@
+However, citizens of certain countries must obtain an [[electronic visa|e-Visa]] or, if they are not eligible, obtain a [[visa (document)|visa]] from one of the [[List of diplomatic missions of Malaysia|Malaysian diplomatic missions]].
+==Visa exemption==
+According to [[Timatic]], citizens of the following countries and territories may enter Malaysia without a visa for the following period:
+'''14 days'''
+{|
+|
+*{{flag|Iran}}
+*{{flag|Macau}}{{bsup|3}}
+*{{flag|Myanmar}}
+|
+|}
+|}
+==Electronic visa (e-Visa)==
+{{Infobox website
+| name            = Malaysia Electronic Visa Facilitation & Services
+| website         = {{URL|https://malaysiavisa.imi.gov.my/}}
+| logo            = Malaysian eVisa logo.png
+| screenshot      = Malaysian ENTRI.jpg
+| caption         = Sample of ENTRI
+| logo_size       = 150px
+| screenshot_size = 250px
+| owner           = [[Immigration Department of Malaysia]]
+}}
+The eNTRI program is designed for Chinese and Indian passport holders and lasts until 31 December, 2020, while the e-Visa is intended for citizens of additional countries and is still available.
+e-Visa applications also applies to those seeking student or expatriate visas for entering Malaysia, although they must report to immigration authorities upon arrival in Malaysia in order to obtain their immigration passes.
+Citizens of the following countries can apply for an e-Visa:
+In addition, holders of [[Hong Kong Document of Identity for Visa Purposes]] are eligible for applying e-Visa regardless of their nationality.
+* Place of application: all countries and territories in the world except [[Israel]], [[Malaysia]] and [[North Korea]]
+** As of 22 February 2023, Single Entry Visa (SEV) and Multiple Entry Visa (MEV) applications are now available in [[Singapore]] for all nationalities that require an eVISA.
+** The website uses [[IP address]] detection. Applicants outside designated countries (see above) will be blocked from applying.
+* Fee: varies by nationality and applicant's location
+* Place of departure: no restrictions
+* Port of entry and exit: any port of entry
+* Valid for: 3 months (multiple entries for Indian nationals, single entry for others)
+* Duration of stay: 30 days for single-entry eVisa holders, 15 or 30 days for multiple-entry e-Visa holders
+* Visa review: 2 business day after application submitted, visa interview or extra proof materials may be requested
+==Direct airside transit==
+Nationals of non-visa-exempt countries can transit through [[Kuala Lumpur International Airport]] for a maximum of 24 hours in the transit area; however, they are not permitted to switch between the terminals of the airport unless they hold a valid visa.
+==Admission restrictions==
+* Citizens of [[Israel]] are required to obtain visa along with approval from the [[Ministry of Home Affairs (Malaysia)|Malaysian Ministry of Home Affairs]] in order to enter Malaysia. In addition, they are banned from participating in [[Malaysia My Second Home]] programme.
+* Citizens of [[North Korea]] are visa required since 6 March 2017 due to the diplomatic tensions caused by [[assassination of Kim Jong-nam]].
+* Citizens of [[Western Sahara]] are visa required and may enter by air only.

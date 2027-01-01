@@ -1,0 +1,158 @@
+The '''visa policy of mainland China''' sets out the conditions that a foreign citizen must satisfy in order to travel to, enter, and remain in the [[Mainland China|mainland]] of the [[People's Republic of China]]. Several categories of visas are available, depending on the purpose and length of stay. Chinese visas are issued outside China by [[List of diplomatic missions of China|Chinese diplomatic missions]], and within China by the exit and entry administrations (EEAs) of county-level [[Public security bureau (China)|public security bureau]]s (PSBs) under the guidance of the [[National Immigration Administration]]. Visa exemptions exist for citizens of certain countries, based on bilateral agreements and unilateral decisions.
+For the purposes of this policy, traveling to one of these regions is counted as exiting mainland China, and foreigners will pass through customs and immigration and receive an exit stamp when departing for these regions. When re-entering mainland China from one of these regions, a foreigner whose visa entries have been exhausted must obtain a new visa, and those with multiple-entry visas or visa-free privileges will have their entry date and stay duration reset, and their passport will receive a fresh entry stamp.
+==Visa exemption==
+===Ordinary passports===
+[[File:Visa_policy_of_China.svg|thumb|none|800px|Visa policy of China
+{{legend|#ED1C24|Mainland China}}
+{{legend|#F38EFF|Mainland Travel Permit required}}
+{{legend|#077300|Visa not required (90 days)}}
+{{legend|#22A14C|Visa not required (60 days)}}
+{{legend|#22D14C|Visa not required (30 days)}}
+{{legend|#FFD000|Visa not required for transit ([[#240-hour visa-free transit (10 days)|10 days]]) or stays in [[#Hainan Visa-free Program|Hainan]] (30 days)}}
+{{legend|#007FFF|Visa not required for transit ([[#24-hour Transit Without a Visa|24 hours]]) or stays in Hainan (30 days)}}
+{{legend|#C0C0C0|Visa required, except for transit (24 hours)}}]]
+Holders of ordinary passports of the following countries may travel to China without a visa as long as their visit does not last longer than the visa-free period listed below, unless they are allowed to extend their stay:
+Starting on January 4, 2027, China will introduce the Electronic Travel Authorization (C-ETA) system, requiring nationals of Japan, New Zealand, Peru and South Korea to complete an online declaration prior to entering the country.
+'''30 days'''
+{|
+|
+*{{flag|Antigua and Barbuda}}<sup>1</sup>
+*{{flag|Azerbaijan}}<sup>1</sup>
+*{{flag|Bahamas}}
+*{{flag|Barbados}}
+*{{flag|Belarus}}<sup>2</sup>
+*{{flag|Brunei}}
+*{{flag|Dominica}}
+*{{flag|Ecuador}}{{efn|While Ecuador has suspended the mutual visa exemption agreement unilaterally, it is still honored by the Chinese authorities at present.}}
+*{{flag|Fiji}}
+|valign="top"|
+*{{flag|Georgia}}<sup>1</sup>
+*{{flag|Grenada}}
+*{{flag|Kazakhstan}}<sup>1</sup>
+*{{flag|Maldives}}
+*{{flag|Malaysia}}<sup>1</sup>
+*{{flag|Mongolia}}{{efn|For holders of passports with series "E" or "PE".}}
+*{{flag|Qatar}}
+*{{flag|Serbia}}
+*{{flag|Samoa}}<sup>1</sup>
+|valign="top"|
+*{{flag|Solomon Islands}}<sup>1</sup>
+*{{flag|Seychelles}}
+*{{flag|Singapore}}
+*{{flag|Suriname}}
+*{{flag|Thailand}}<sup>1</sup>
+*{{flag|Tonga}}
+*{{flag|United Arab Emirates}}
+*{{flag|Uzbekistan}}<sup>1</sup>
+|}
+|-
+|
+*22 July 1985: San Marino (90 days)
+*1 July 2003: Brunei, Singapore (unilateral, 15 days; suspended Singapore from 1 July to 19 September 2008; suspended both from 28 March 2020 to 26 July 2023)
+*1 September 2003: Japan (unilateral, 15 days; suspended from 28 March 2020 to 30 November 2024)
+*26 June 2013: Seychelles
+*31 October 2013: Mauritius
+*12 February 2014: Bahamas
+*14 March 2015: Fiji
+*10 June 2015: Grenada
+*18 August 2016: Ecuador (Temporarily suspended unilaterally by Ecuador)
+*19 August 2016: Tonga
+*15 January 2017: Serbia
+*1 June 2017: Barbados
+*14 June 2017: Mauritius (extension to 60 days)
+*16 January 2018: United Arab Emirates
+*29 May 2018: Bosnia and Herzegovina (90 days)
+*10 August 2018: Belarus
+*21 December 2018: Qatar
+*19 January 2020: Armenia (90 days)
+*1 May 2021: Suriname
+*19 September 2022: Dominica
+*17 February 2023: Maldives
+*18 March 2023: Albania (90 days)
+*10 November 2023: Kazakhstan 
+*1 December 2023: France, Germany, Italy, Malaysia, Netherlands, Spain (unilateral, 15 days)
+*9 February 2024: Singapore (bilateral, 30 days)
+*1 March 2024: Thailand
+*14 March 2024: Austria, Belgium, Hungary, Ireland, Luxembourg, Switzerland (unilateral, 15 days)
+*11 May 2024: Antigua and Barbuda
+*28 May 2024: Georgia
+*1 July 2024: Australia, New Zealand, Poland (unilateral, 15 days)
+*15 October 2024: Cyprus, Greece, Portugal, Slovenia (unilateral, 15 days)
+*8 November 2024: Andorra, Denmark, Finland, Iceland, Liechtenstein, Monaco, Norway, Slovakia, South Korea (unilateral, 15 days)
+*30 November 2024: Bulgaria, Croatia, Estonia, Japan, Latvia, Malta, Montenegro, North Macedonia, Romania (unilateral, 30 days); all other unilateral waivers also extended to 30 days
+*28 December 2024: Solomon Islands
+*2 April 2025: Samoa
+*1 June 2025: Uzbekistan (bilateral); Argentina, Brazil, Chile, Peru and Uruguay (unilateral)
+*9 June 2025: Saudi Arabia, Oman, Kuwait, Bahrain (unilateral)
+*16 July 2025: Azerbaijan
+*17 July 2025: Malaysia (bilateral)
+*15 September 2025: Russia (unilateral)
+*10 November 2025: Sweden (unilateral)
+*17 February 2026: Canada, the United Kingdom (unilateral)
+|}
+|-
+| {{flag|Oman}}
+| TBA 
+| 29 March 2021
+|}
+==Visa-free transit==
+There are two types of transit-without-visa (TWOV) programs in mainland China: the 24-hour TWOV, available to passengers of most nationalities at most ports of entry, especially for airside transit; and the 240-hour (10 days) TWOV, available for certain nationalities and only through designated ports of entry.
+===240-hour visa-free transit (10 days)===
+China permits 240‑hour visa‑free transit for citizens of 57 countries who enter and exit via eligible ports and continue to a third country or territory within 240 hours. The arrival and onward destinations must be different.
+To use the policy, travelers must enter and depart mainland China through eligible ports, hold a passport valid for at least three months after arrival, and have an onward ticket or required visa for their next destination. For air departures, travelers must show a confirmed ticket leaving within 240 hours (10 days). For land or rail departures, proof of onward travel or booking may be required.
+Inbound and outbound transportation must arrive at and depart directly from any eligible port of entry. Traveling to and from a U.S. territory (such as [[Guam]]) doesn't qualify unless a flight includes a third country or Hong Kong/Macao/Taiwan stopover.
+Ineligible individuals include those with short-validity passports (less than 3 months left, or less than the passport validity required for entry into a third country or region), Chinese visa refusal stamps, past immigration or local law violations, failure to register with local authorities, or inadmissibility under Chinese law. Ship crews are also excluded (they benefit from a separate policy). Working illegally, overstaying, or cancelling original ticket without justifications may result in a five-year ban from visa-free transit.
+====Eligible ports====
+240-hour visa-free transit allows arrival and departure{{efn|Exits available at all open ports across Guangdong province}} through the following border crossing ports:
+====Eligible areas to stay====
+[[File:Maps of eligible areas to stay by TWOV in China.png|thumb|600px|center|{{color|green|'''The colored parts'''}} are eligible areas for 240-hour visa-free transit policy travelers stay in China]]
+Different from the previous policy, foreign nationals entering China through the visa-free transit policy can make cross-province travels within the eligible areas for visa-free transit travelers in these following areas:
+While the 24-hour TWOV is available to most nationalities, some individual airports may impose their own restrictions on certain nationalities. This policy differs from the 240-hour TWOV, which has more specific eligibility requirements.
+* [[Ürümqi Diwopu International Airport|Ürümqi Tianshan International Airport]] has implemented specific restrictions for transit passengers. Travelers are permitted to remain in the airport for a maximum of two hours, after which they must depart mainland China from Ürümqi on an international flight. Multi-stop transit is not allowed at this airport. Additionally, Ürümqi Tianshan International Airport maintains its own list of nationalities that are not eligible for visa-free transit.
+Citizens of the following countries are not eligible for 24-hour TWOV in Ürümqi Tianshan International Airport:
+{{Visa policy table
+| style = margin-top:10px; margin-bottom:10px;
+| columns1 = 2
+| list1 =
+* Afghanistan
+* Iran
+* Iraq
+*{{flagicon|Kyrgyzstan}} [[Kyrgyzstan]]
+*{{flagicon|Nigeria}} [[Nigeria]]
+* Pakistan
+* Sri Lanka
+* Syria
+* Turkey
+* Yemen
+}}
+===Hainan Visa-free Program===
+====Personal Visa-free Program====
+In 2010, China introduced a visa-free policy for citizens of 26 countries visiting [[Hainan]], allowing stays of up to 15 days in tour groups organized by qualified travel agencies. On 18 March 2018, the policy was expanded to 59 countries, effective 1 May 2018, permitting visa-free stays of up to 30 days without the tour group requirement. The requirement to select a travel agency and inform it of the itinerary has been removed since July 2019.
+In July 2019, the Ministry of Public Security and National Immigration Administration further expanded the visa-free entry options for foreign nationals in Hainan. Besides tourism, foreign citizens could now enter visa-free for various purposes, including business, trade, visiting, family reunification, medical treatment, conferences and exhibitions, and sports competitions (excluding work and study) for up to 30 days.
+On 17 December 2026, the National Immigration Administration announced that the Hainan visa-free entry policy would be extended to nationals of 20 more countries from 18 December 2026, bringing the total number of eligible countries to 81. From 1 February 2027, travellers eligible for the policy may also enter or leave via [[Guangzhou Baiyun International Airport]] and take a domestic flight to or from Hainan within 24 hours.
+====Tour Group Visa-free Program====
+Since 30 July 2024, foreign tour groups of two or more people from Hong Kong and Macau can entry Hainan Province without a visa for up to 144 hours (6 days).
+Since 15 May 2024, China's visa-exempt policy for cruise ship visitors is expanded. Non visa-exempt citizens traveling with tour groups on cruise ships may enter via all cruise ship ports along China's coastline, including [[Tianjin]], [[Dalian]], [[Lianyungang]], Shanghai, [[Zhoushan]], [[Wenzhou]], [[Xiamen]], [[Qingdao]], [[Guangzhou]], [[Shenzhen]], [[Beihai]], [[Haikou]] and [[Sanya]]. Visitors can visit all regions of coastal provinces, municipalities and autonomous regions and Beijing, for a maximum stay of 15 days.
+===Visa-free for ASEAN tour groups to Guilin and Xishuangbanna===
+Tourists from [[Member states of the Association of Southeast Asian Nations|ASEAN member states]] may visit [[Guilin|Guilin, Guangxi]] or [[Xishuangbanna|Xishuangbanna, Yunnan]] without a visa for a maximum of 6 days if they travel with an approved tour group and enter and exit China through [[Guilin Liangjiang International Airport]] or [[Xishuangbanna Gasa International Airport]], [[Mohan railway station|Mohan Railway Port]] and [[Mohan, Yunnan|Mohan Highway Port]]. They may not visit other parts of mainland China.
+{|style=" border-radius:1em; box-shadow: 0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color: white; border: 1px solid white; padding: 5px;"
+|style="vertical-align:top;"|
+|
+*{{flag|Brunei}}<sup>*</sup>
+*{{flag|Cambodia}}
+*{{flag|Indonesia}}
+*{{flag|Laos}}
+*{{flag|Malaysia}}<sup>*</sup>
+|valign="top"|
+*{{flag|Myanmar}}
+*{{flag|Philippines}}
+*{{flag|Singapore}}<sup>*</sup>
+*{{flag|Thailand}}<sup>*</sup>
+*{{flag|Vietnam}}
+|}
+===Visa-free for tour groups to Pearl River Delta from Special Administrative Regions===
+All visitors to [[Hong Kong]] or [[Macau]] are able to visit the surrounding [[Pearl River Delta]] without a visa as long as the following conditions are met:
+'''Angola'''<br />
+China and Angola had agreed, in principle, of issuing multiple-entry visas to citizens of both countries. Under the proposed agreement, citizens of Angola may stay for 90 days out of every 180-day period. The visa would have a 12-month validity and would be valid for multiple entries. The agreement is expected to be finalized in February 2018.
+==Police registration==
+All foreign nationals who stay in mainland China for more than 24 hours must register with the local [[Public security bureau (China)|public security bureau]]s (PSBs) or offices. When staying in a hotel or bed and breakfast, the registration is done as a part of the check-in process. When staying in a private home, however, the visitor should report to the local PSB, community police service office or foreigner service stations within 24 hours of arrival for cities or 72 hours for rural areas. Furthermore, in major cities like Beijing, an online accommodation registration service for foreign residents has been introduced. Foreigners staying in a private home can upload their identification documents, passport-sized photos, and housing information to complete their accommodation registration without the need to physically visit any government office. All visa-free passengers, including those in transit who stay for more than 24 hours, must adhere to the rule, as failure to comply can result in a warning, a fine or [[administrative detention#China|being detained by PSB]] for up to 15 days. Since January 2018, persons utilizing the 144-hour visa-free transit who failed to register with the local PSBs are banned from using visa-free transit for a period of 2 years from the day the offence was recorded.

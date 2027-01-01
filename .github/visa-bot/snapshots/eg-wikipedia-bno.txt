@@ -1,0 +1,5 @@
+|- 
+| {{flag|Egypt}}
+| {{Optional|eVisa / Visa on arrival}}
+| 30 days
+|

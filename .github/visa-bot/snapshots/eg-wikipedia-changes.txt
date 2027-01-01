@@ -1,0 +1,35 @@
+Visitors to '''[[Egypt]]''' must obtain a visa from one of the [[List of diplomatic missions of Egypt|Egyptian diplomatic missions]] unless they are citizens from one of the visa-exempt countries or citizens who may obtain either a visa on arrival or an [[electronic visa|e-Visa]].
+==Visa exemption==
+Citizens of the following countries and territories may visit Egypt without a visa for the following period:
+<sub># - Must hold a normal 5-year passport that does not contain a stamp from the "Jordanian Registration Office" on the reverse side cover of the passport on page 60. Holders of "T-series" passports are not eligible for visa exemption, and must obtain a visa before entering Egypt.{{refn|Male nationals aged between 19 and 39 who hold "T-series" passports must also obtain prior approval before entering Egypt.}}</sub>
+=== Conditional visa exemption ===
+In addition, citizens of the following countries in certain age groups and genders may also enter Egypt without a visa for the following period:
+<sub>1 - Visa exemption for female nationals.</sub><br/>
+<sub>2 - Visa exemption for male nationals aged below 18 or above 45 years old.</sub><br/>
+<sub>3 - Visa exemption for male nationals aged below 16 or above 50 years old.</sub><br/>
+<sub>4 - Visa exemption for all nationals aged below 16 or above 50 years old.</sub><br/>
+<sub>5 - Visa exemption for all nationals aged below 16 years old.</sub><br/>
+<sub>6 - Visa exemption for all nationals aged below 14 years old.</sub><br/>
+<sub>7 - Visa exemption for holders of VIP passports.</sub>
+=== Sinai Visa-free Program ===
+[[File:Egypt Taba Entry.JPG|thumb|200px|Sinai 15-day permission stamp]]
+=== Other visa exemption ===
+Furthermore, visa exemption also applies to citizens of the following countries under limited circumstances:
+*{{flag|Lebanon}} - if travelling to Alexandria and South Sinai; and if arriving at [[Borg El Arab Airport]], [[Hurghada Airport]] or [[Sharm el Sheikh Airport]] on a charter flight.
+*{{flag|Libya}} - for male nationals who are husbands or children of female Egyptians; for all nationals who hold an "Investment Authority approval" for those entering Egypt for business; and for Libyan students who hold an accreditation certificate or valid Egyptian University ID card for the current academic year.
+*{{flag|Palestine}} - for male nationals in transit to the [[Gaza Strip]] via [[Rafah Border Crossing]] if the border crossing at Rafah is confirmed to be open; for male nationals who hold an official invitation issued to participants of international and regional conferences; and for male nationals who hold an "Investment Authority approval" for those entering Egypt for business related to companies or projects in Egypt.
+*{{flag|Yemen}} - for nationals who are husbands, wives or children of Egyptians; and for nationals entering Egypt for medical reasons, provided they hold original supporting documents issued by an accredited Egyptian government hospital and are arriving directly from Yemen.
+A visa exemption also applies to sons and daughters born to an Egyptian father, to an Egyptian mother if born after 25 July 2004, and to wives of Egyptian nationals (except nationals of [[Afghanistan]], [[Iran]], [[Iraq]], [[Israel]], [[Morocco]], and [[Syria]]). To qualify for these visa exemptions, a copy of a birth certificate, passport or national ID card of the relative must be presented to prove the relationship.
+<sub>* - Not visa-exempt, but may obtain a visa on arrival.</sub><br />
+<sub>D - Diplomatic passports</sub><br />
+<sub>O - Official passports</sub><br />
+<sub>S - Service passports</sub><br />
+<sub>Sp - Special passports</sub><br />
+<sub>VIP - VIP passports</sub>
+===Future changes===
+Egypt has signed visa exemption agreements with the following countries, but they have not yet entered into force:
+==Electronic visa (e-Visa)==
+[[File:Egyptian eVisa.jpg|thumb|180px|Sample of Egyptian e-Visa]]
+Citizens of the following countries and territories are eligible to apply for business or tourist visas valid for 30 days through the e-Visa system:
+<sub>1 - Citizens of Iraq traveling as a tourist and who are aged between 16 years and 60 years may obtain an e-Visa.</sub>
+* [https://visa2egypt.gov.eg/ Egypt e-Visa Portal]

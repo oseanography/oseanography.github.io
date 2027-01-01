@@ -1,0 +1,129 @@
+Visitors to '''[[Argentina]]''' must obtain a [[visa (document)|visa]] from one of the [[List of diplomatic missions of Argentina|Argentine diplomatic missions]] unless they are citizens of one of the visa-exempt countries.
+==Visa exemption==
+Citizens of the following countries and territories may enter Argentina without a visa for the following period:{{AI-retrieved source|date=September 2026}}
+'''30 days'''
+{|
+|
+*{{flag|Grenada}}
+*{{flag|Jamaica}}<sup>5</sup>
+*{{flag|Kazakhstan}}<sup>4</sup>
+|valign="top"|
+*{{flag|Macau}}<sup>3</sup> <sup>9</sup>
+*{{flag|Malaysia}}<sup>5</sup>
+|
+|}
+|
+|}
+<sub>ID - May enter with an ID card if arriving from a Mercosur country.</sub><br />
+<sub>1 - 90 days within any 180-day period.</sub><br />
+<sub>2 - 90 days within a calendar year.</sub><br />
+<sub>3 - 30 days</sub><br />
+<sub>4 - 30 days within a calendar year.</sub><br />
+<sub>5 - 30 days for tourist purposes, 90 days for business purposes.</sub><br />
+<sub>6 - May enter with an expired passport or ID card.</sub><br />
+<sub>7 - Holders of [[British National (Overseas)]] passports granted 90 days visa-free access, visa-free access not applicable to holders of British subject or British Protected Person passports.</sub><br />
+<sub>8 - Residents of Hong Kong travelling on [[Hong Kong Special Administrative Region]] passports.</sub><br />
+<sub>9 - Residents of Macau travelling on [[Macau Special Administrative Region]] passports.</sub><br />
+|-
+|
+{{Incomplete list|date=September 2017}}
+*Unknown: Australia, Bolivia, Canada, Chile, Costa Rica, Cyprus, Dominica, Ecuador, Guatemala, Israel, Luxembourg, Monaco, New Zealand, Paraguay, Peru, South Korea, Sovereign Military Order of Malta, United States, Uruguay, Venezuela
+*15 July 1958: Netherlands
+*1 August 1958: Germany, Switzerland
+*29 September 1958: Liechtenstein
+*1 July 1959: Belgium
+*1 August 1960: Austria
+*1 January 1962: Denmark, Finland, Japan, Norway, Sweden
+*10 June 1965: Ireland
+*12 November 1965: Spain
+*21 May 1968: Italy
+*27 March 1969: Colombia
+*1972-1973: Mexico
+*31 January 1975: Greece
+*15 November 1979: Portugal
+*28 September 1984: Barbados
+*23 March 1988: El Salvador
+*November 1989: Yugoslavia (applies today to North Macedonia, Montenegro and Serbia)
+*8 June 1990: United Kingdom (resumed)
+*11 June 1990: Vatican City
+*21 November 1990: Poland
+*15 December 1990: Hungary
+*4 July 1991: Malta
+*25 March 1992: Nicaragua
+*8 August 1992: Turkey
+*23 February 1993: Hong Kong (as British dependent territory)
+*20 August 1993: San Marino
+*3 May 1994: Slovenia (resumed)
+*7 October 1994: Malaysia
+*24 December 1994: France (resumed)
+*1 March 1995: Croatia (resumed)
+*7 May 1996: Honduras
+*9 July 1996: Panama
+*15 August 1997: Jamaica
+*10 September 1997: Andorra
+*22 July 1998: South Africa
+*5 August 1999: Singapore
+*2 January 2000: Czech Republic
+*21 April 2000: Trinidad and Tobago
+*22 April 2000: Brazil
+*24 May 2001: Saint Lucia
+*25 July 2001: Grenada
+*28 September 2001: Iceland
+*15 October 2001: Slovakia
+*30 December 2003: Lithuania
+*7 January 2004: Estonia
+*14 January 2004: Hong Kong
+*3 February 2004: Latvia
+*17 June 2004: Saint Vincent and the Grenadines
+*19 June 2004: Guyana
+*19 April 2005: Saint Kitts and Nevis
+*30 December 2005: Romania
+*29 August 2006: Bulgaria
+*13 October 2006: Thailand
+*29 June 2009: Russia
+*2 October 2011: Ukraine
+*19 January 2012: Armenia
+*8 May 2012: Suriname
+*31 October 2014: Kazakhstan
+*5 September 2015: Georgia
+*16 May 2017: United Arab Emirates
+*19 May 2017: Belarus
+*10 January 2018: Fiji
+*19 February 2018: Mongolia
+*4 November 2018: Qatar
+*13 November 2019: Macau
+*19 September 2023: Bosnia and Herzegovina
+'''Cancelled:'''
+*United Kingdom: 2 April 1982 (was resumed in 1990)
+*France: 1 November 1982 (was resumed from 21 January 1985); 16 September 1986 (was resumed in 1994)
+*Algeria: 21 January 1995
+* Dominican Republic: 1 August 2012 
+*Haiti: 22 August 2018
+'''Reciprocity fee''':
+*United States: imposed 28 December 2009, removed 24 March 2016
+*Australia: imposed 28 December 2009, removed 1 July 2017
+*Canada: imposed 28 December 2009, removed 1 January 2018
+|}
+===Other visa exemption===
+====Special Regime====
+{||class=nowrap style="padding:0 2em 0 0"|
+|
+*{{flag|Venezuela}}
+| Native citizens of Venezuela who are outside Argentina may enter without a visa for up to 90 days as of 20 September 2024. They may enter using a valid or expired passport or ID card (expired for no more than 10 years). Those wishing to apply for temporary or permanent residency under the Special Regime may complete the formalities upon arrival by paying [[Argentine peso|ARS]] 50000 for the migration fee and [[Argentine peso|ARS]] 6000 for the Argentine Identity Card (DNI).
+|}
+====Visa-exempt with US Green Card or Visa====
+*{{#invoke:flag|China}} 
+*{{#invoke:flag|Dominican Republic}}
+*{{#invoke:flag|India}}
+Citizens of [[China]], [[Dominican Republic]] and [[India]] may enter Argentina with a valid U.S. visa issued in the categories of '''B1/B2, B2, J, B1, O, P (P1, P2 Y P3), E''' '''and H-1B''' or a valid permanent residency card (U.S. green card). Other categories of U.S. visas are not eligible. Under this measure, eligible travellers can enter for up to 90 days.
+====Entry with ID card in lieu of a passport for visa-exempt third-country nationals residing in Mercosur countries====
+Third-country nationals who hold the following resident status in [[Mercosur]] member states and associate states can enter Argentina using an identity card issued by their country of residence in lieu of a passport as long as they are of a visa-exempt nationality:
+==Electronic Travel Authorization==
+Citizens of most countries and territories that are not visa-exempt may apply for an Electronic Travel Authorization (or AVE) when travelling for tourism purposes.
+These countries must pay a fee of $400 to obtain the eVisa online.
+Regarding foreigners originating from countries that are visa-exempt for entry to the US, holders of valid and current ordinary, diplomatic, official or service passports, may process their AVE provided they demonstrate and are verifiable at least 1 entry to the aforementioned country, in the 2 years prior to the application or who have a valid permit issued by the Electronic System for Travel Authorization (ESTA) or B2 visas /J/B1/O/P (P1-P2-P3)/E/H-1B issued by the [[United States]].
+As of November 2019, citizens of countries that do not require a visa for the [[United States]] but who require a visa for Argentina may also apply for AVE if they had travelled to one of those two zones at least once in the past two years or if they hold and electronic authorization to travel issued by their authorities. [[Schengen visa]] holders were previously eligible to apply for an ETA; however, pursuant to Provision 538/2020 dated 27 January 2020, this eligibility has been temporarily suspended, and the suspension remains in effect as of June 2025.
+===Electronic Entry Processing (TIE 24 H)===
+The Electronic Entry Processing (TIE 24 H) system allows nationals from visa-exempt countries to apply online for authorization to engage in professional, artistic, business, or academic activities.
+|-
+| Electronic Entry Processing (TIE 24 H) || For nationals from visa-exempt countries engaging in professional, artistic, business, or academic activities. Processed online with subsequent consular contact.

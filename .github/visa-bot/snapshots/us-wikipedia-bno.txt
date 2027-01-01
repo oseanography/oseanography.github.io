@@ -1,0 +1,15 @@
+|-
+| {{flag|Dominican Republic}}
+| {{no|Visa required}}
+|colspan=2|
+*Holders of a B1/B2 visa issued by United States can obtain a Tourist Card on arrival for a maximum stay of 30 days.
+|-
+| {{flag|United States}}
+| {{no|Visa required}}
+|colspan=2|
+*BN(O) citizens who do receive a visa are normally issued with 10-years multiple-entry combination B1/B2 visas, and each entry can stay for a maximum of 6 months (the period of stay is subject to the border immigration officer)
+* In response to the imposition of national security law on Hong Kong, certain BN(O) citizens who were present in the US as of 26 January 2023, and continuously meet the eligibility requirements are protected by Deferred Enforced Departure for 24 months from 26 January 2023, with full working right during this period.
+|-
+| {{flagicon|US}} [[United States Minor Outlying Islands]]
+| {{no|Special permit required}}
+| Special permits required for [[Baker Island]], [[Howland Island]], [[Jarvis Island]], [[Johnston Atoll]], [[Kingman Reef]], [[Midway Atoll]], [[Palmyra Atoll]] and [[Wake Island]].

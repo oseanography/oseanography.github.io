@@ -1,0 +1,95 @@
+Visitors to '''[[Oman]]''' must obtain a [[Visa (document)|visa]] from one of the [[List of diplomatic missions of Oman|Omani diplomatic missions]] unless they are citizens from one of the visa-exempt countries or citizens eligible for an [[electronic visa|e-Visa]].
+In an effort to bolster the tourism sector, citizens from 103 countries are allowed to enter the sultanate for up to 14 days without securing a prior visa.
+==Visa exemption==
+===Ordinary passports===
+Citizens of the following countries and territories may enter Oman without a visa for the following period:
+'''30 days'''
+{|
+|
+*{{flag|Belarus}}<sup>1</sup>
+*{{flag|Brunei}}
+*{{flag|Kazakhstan}}
+|valign="top"|
+*{{flag|Russia}}<sup>1</sup>
+*{{flag|Turkey}}
+|
+|}
+'''14 days'''<sup>#</sup>
+{|
+|
+*{{flagicon|EU}} All [[Member state of the European Union|European Union member states]]
+{|
+|
+*{{flag|Albania}}
+*{{flag|Andorra}}
+*{{flag|Argentina}}
+*{{flag|Armenia}}
+*{{flag|Australia}}
+*{{flag|Bolivia}}
+*{{flag|Bosnia and Herzegovina}}
+*{{flag|Brazil}}
+*{{flag|Canada}}
+*{{flag|Chile}}
+*{{flag|China}}<sup>2</sup> 
+*{{flag|Colombia}}
+*{{flag|Ecuador}}
+*{{flag|Georgia}}
+*{{flag|Hong Kong}}<sup>2</sup>
+*{{flag|Iceland}}
+|valign="top"|
+*{{flag|Indonesia}}
+*{{flag|Iran}}
+*{{flag|Japan}}
+*{{flag|Lebanon}}
+*{{flag|Liechtenstein}}
+*{{flag|Macau}}<sup>2</sup> 
+*{{flag|Malaysia}}
+*{{flag|Moldova}}
+*{{flag|Monaco}}
+*{{flag|North Macedonia}}
+*{{flag|Norway}}
+*{{flag|Paraguay}}
+*{{flag|Philippines}}
+*{{flag|San Marino}}
+*{{flag|Serbia}}
+|valign="top"|
+*{{flag|Seychelles}}
+*{{flag|Singapore}}
+*{{flag|South Africa}}
+*{{flag|South Korea}}
+*{{flag|Suriname}}
+*{{flag|Switzerland}}
+*{{flag|Taiwan}}
+*{{flag|Thailand}}
+*{{flag|Ukraine}}
+*{{flag|United Kingdom}}
+*{{flag|United States}}
+*{{flag|Uruguay}}
+*{{flag|Uzbekistan}}
+*{{flag|Vatican City}}
+*{{flag|Venezuela}}
+|
+|}
+|
+|}
+|}
+===Non-ordinary passports===
+Holders of diplomatic, official / service passports of [[Albania]], [[Bangladesh]], [[Belarus]] (30 days), [[Brunei]] (30 days), [[China]] (30 days), [[Colombia]] (30 days), [[Cyprus]], [[Ecuador]], [[Egypt]] (30 days), [[Germany]], [[Iran]] (30 days), [[Japan]], [[Jordan]], [[Kazakhstan]] (30 days), [[Lebanon]] (30 days), [[Morocco]] (30 days), [[Portugal]], [[Romania]], [[Russia]], [[Singapore]] (30 days), [[South Korea]], [[Switzerland]], [[Syria]] (30 days) and [[Venezuela]] may enter Oman without a visa for up to 90 days (unless otherwise noted).
+===Future changes===
+Oman has signed visa exemption agreements with the following countries, but they have not yet been ratified:
+|-
+| {{flag|Pakistan}}
+| Diplomatic, official, service, special
+| 14 October 2026
+|-
+| {{flag|Maldives}}
+| Diplomatic, official, service, special
+| 11 December 2024
+|-
+| {{flag|China}}
+| Ordinary
+| 29 March 2021
+==Electronic visa (e-Visa)==
+Citizens of the following countries and territories, may obtain a single or multiple entry e-Visa valid for 30 days online.
+===Conditional e-Visa===
+Citizens of the following countries, including their spouses and children of another nationality, may obtain an e-Visa, if they hold a valid [[Australia|Australian]], [[Canada|Canadian]], [[Japan|Japanese]], [[Schengen Area|Schengen]], [[United Kingdom|UK]] or [[United States|US]] visa, or a residence permit issued by any [[Schengen Area|Schengen Area member state]], [[Australia]], [[Canada]], [[Japan]], the [[United Kingdom]] or the [[United States]].

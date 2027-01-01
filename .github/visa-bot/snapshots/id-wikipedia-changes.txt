@@ -1,0 +1,59 @@
+Visitors to '''[[Indonesia]]''' must obtain an [[electronic visa|e-Visa]] unless they are citizens of one of the visa-exempt countries or citizens who may obtain a visa on arrival (e-VOA). Citizens who are ineligible to apply online must secure an Indonesian guarantor to apply on their behalf.
+==Visa exemption==
+===Ordinary passports===
+The [[Directorate General of Immigration]] publishes a list of countries whose citizens are visa-exempt.
+Citizens of the following countries may enter Indonesia without a visa, for a maximum stay of 30 days with the biggest caveat being that one may not extend his/her stay at all past 30 days, and the following visitors get a 30 day e-VOA if they may need one extension:
+In addition, [[Permanent residency in Singapore|permanent residents of Singapore]] are eligible to enter [[Batam]], [[Bintan]] and [[Karimun Regency|Karimun]] for a maximum stay of 4 days without a visa.
+Citizens of a visa-exempt country may enter Indonesia through any of the designated [[border crossing]]s, comprising 15 airports, 91 seaports and 12 cross-border land posts.
+Holders of diplomatic or official / service category passports issued by the following countries may enter Indonesia without a visa for 30 days (unless otherwise noted):
+===Future changes===
+Indonesia has signed visa exemption agreements with the following countries, but they have not yet been ratified:
+|-
+| {{flag|Burkina Faso}}
+| Diplomatic, service
+| 25 September 2026
+|-
+| {{Flag|Libya}}
+| Diplomatic, service
+| 15 December 2025
+|-
+| {{flag|Syria}}
+| Diplomatic, service
+| 29 September 2024
+|-
+| {{flag|Iraq}}
+| Diplomatic, service
+| 23 September 2024
+|-
+| {{flag|Eswatini}}
+| Diplomatic, official
+| 2 September 2024
+|-
+| {{flag|Ukraine}}
+| Ordinary
+| 29 June 2022
+==Electronic visa (e-Visa)==
+{{Infobox website
+| name            = eVisa for Indonesia
+| website         = {{URL|https://evisa.imigrasi.go.id/}}
+| logo            = Logo Ditjen Imigrasi.webp
+| screenshot      = File:Indonesian eVisa.jpg
+| caption         = Sample of Indonesian eVisa
+| logo_size       = 150px
+| screenshot_size = 250px
+| owner           = [[Directorate General of Immigration]]
+}}
+Citizens of other countries that require a visa may obtain an e-Visa online.
+==History of visa policy reforms==
+#In March 2015, Indonesian authorities announced that from April 2015 visas would be waived for citizens of 30 other countries, namely [[Austria]], [[Bahrain]], [[Belgium]], [[Canada]], [[China]], [[Czech Republic]], [[Denmark]], [[Finland]], [[France]], [[Germany]], [[Hungary]], [[Italy]], [[Japan]], [[Mexico]], [[Netherlands]], [[New Zealand]], [[Norway]], [[Oman]], [[Poland]], [[Russia]], [[Qatar]], [[South Africa]], [[South Korea]], [[Spain]], [[Sweden]], [[Switzerland]], [[United Arab Emirates]], [[United Kingdom]] and the [[United States]]. For a visa waiver to enter into force Indonesian law stipulating mandatory reciprocity must be changed. In October 2015, the list was further extended by a new presidential decree with another 45 countries.
+#Indonesian Government expects additional US$1.3 billion revenue for the [[foreign-exchange reserves]] as a result of the visa waiver. 
+#In May 2015, Vice President [[Jusuf Kalla]] announced that the visa-waiver will be extended to 60-70 countries as soon as the reciprocity clause was removed from the immigration law. 
+#On June 12, 2015, the Indonesian Government announced that it formally waived visa requirements for the 45 countries listed above for 30 days but the visit permit cannot be extended or changed to other permits.
+#On September 19, 2015, Indonesian authorities release the name of 45 additional countries and regions that will be eligible for visa free travel to Indonesia by the end of September 2015, namely [[Algeria]], [[Angola]], [[Argentina]], [[Azerbaijan]], [[Belarus]], [[Bulgaria]], [[Croatia]], [[Cyprus]], [[Dominica]], [[Egypt]], [[Estonia]], [[Fiji]], [[Ghana]], [[Greece]], [[Iceland]], [[India]], [[Ireland]], [[Jordan]], [[Kazakhstan]], [[Kyrgyzstan]], [[Latvia]], [[Lebanon]], [[Liechtenstein]], [[Lithuania]], [[Luxembourg]], [[Maldives]], [[Malta]], [[Monaco]], [[Panama]], [[Papua New Guinea]], [[Portugal]], [[Romania]], [[San Marino]], [[Saudi Arabia]], [[Seychelles]], [[Slovakia]], [[Slovenia]], [[Suriname]], [[Taiwan]], [[Tanzania]], [[Timor Leste]], [[Tunisia]], [[Turkey]], [[Vatican City]] and [[Venezuela]].
+#On December 21, 2015, Indonesian Maritime Coordinator Minister, [[Rizal Ramli]] announced that the visa-waiver policy would be extended to 84 additional countries by the end of 2015. The complete list is [[Albania]], [[Antigua and Barbuda]], [[Armenia]], [[Australia]], [[Bahamas]], [[Bangladesh]], [[Barbados]], [[Belize]], [[Benin]], [[Bhutan]], [[Bolivia]], [[Bosnia and Herzegovina]], [[Botswana]], [[Brazil]], [[Burkina Faso]], [[Burundi]], [[Cameroon]], [[Cape Verde]], [[Chad]], [[Comoros]], [[Costa Rica]], [[Ivory Coast|Côte d'Ivoire]], [[Cuba]], [[Dominican Republic]], [[El Salvador]], [[Gabon]], [[Gambia]], [[Georgia (country)|Georgia]], [[Grenada]], [[Guatemala]], [[Guinea]], [[Guyana]], [[Haiti]], [[Honduras]], [[Jamaica]], [[Kenya]], [[Kiribati]], [[Lesotho]], [[Madagascar]], [[Malawi]], [[Mali]], [[Marshall Islands]], [[Mauritania]], [[Mauritius]], [[Moldova]], [[Mongolia]], [[Montenegro]], [[Mozambique]], [[Namibia]], [[Nauru]], [[Nepal]], [[Nicaragua]], [[North Korea]], [[North Macedonia]], [[Pakistan]], [[Palau]], [[Palestine]], [[Paraguay]], [[Rwanda]], [[Samoa]], [[São Tomé and Príncipe]], [[Senegal]], [[Serbia]], [[Solomon Island]], [[Somalia]], [[Sri Lanka]], [[St Kitts and Nevis]], [[St Lucia]], [[St Vincent and Grenadines]], [[Sudan]], [[Tajikistan]], [[Togo]], [[Tonga]], [[Trinidad & Tobago]], [[Turkmenistan]], [[Tuvalu]], [[Uganda]], [[Ukraine]], [[Uruguay]], [[Uzbekistan]], [[Vanuatu]], [[Zambia]], [[Zimbabwe]]. 174 countries that can enjoy visa-waiver policy to Indonesia.
+# [[President of Indonesia|President]] [[Joko Widodo]] signed a Presidential Decree on 2 March 2016 with regards to the revision of list of countries that were granted short-term visit visa-free facility. Out of 84 additional countries that were initially planned to be added, only 78 were passed. Citizens of [[Cameroon]], [[Guinea]], [[Montenegro]], [[North Korea]], [[Pakistan]], and [[Somalia]] would continue to require a visa prior to visit Indonesia.
+# On 5 August 2020, Indonesian Foreign Minister [[Retno Marsudi]] signed a visa exemption agreement with Colombian Foreign Minister [[Claudia Blum]] allowing ordinary passport holders from [[Colombia]] to enter Indonesia visa-free for up to 30 days. It went into effect on September 15, 2020.
+# The visa waiver system was suspended during the [[COVID-19 pandemic]]. Visa free entry was restored for only [[ASEAN]] and [[Timor Leste]] citizens in 2023. Citizens of 92 countries can obtain an e-VOA or a visa on arrival, essentially reverting to the pre-2015 system.
+# In December 2023, Minister for Tourism and Creative Economy [[Sandiaga Uno]] announced that the ministry is working to resume visa-free entry for nationals of 20 countries with "high spender" tourists, including Australia, China, France, Germany, India, Italy, Japan, the Netherlands, New Zealand, Qatar, Russia, Saudi Arabia, South Korea, Spain, Taiwan, United Arab Emirates, United States and United Kingdom.
+# The [[Joko Widodo|Jokowi administration]] signed the Presidential Regulation 95/2024 on 29 August 2024, which resumed visa-free access to tourists from [[Colombia]], [[Hong Kong]], and [[Suriname]], as well as granting visa-free entry to [[Batam]], [[Bintan Regency|Bintan]] and [[Karimun Regency|Karimun]] in the [[Riau Islands]] for [[Permanent residency in Singapore|Singapore permanent resident]] holders up to four days.
+# The [[Directorate General of Immigration]] announced on 2 July 2025 that it is resuming visa-free entry for tourists from [[Brazil]] and [[Turkey]]. The regulations are set to take into effect on the next day.

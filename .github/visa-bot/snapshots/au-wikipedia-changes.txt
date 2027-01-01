@@ -1,0 +1,101 @@
+Since 1994, Australia has maintained a [[universal visa regime]], under which every non-citizen present in Australia must hold a valid visa, whether obtained through an application or granted automatically by law. Australia does not operate a visa-on-arrival system, except that eligible [[New Zealand nationality law|New Zealand citizens]] are granted a [[Special Category Visa]] (subclass 444) on arrival pursuant to the [[Trans-Tasman Travel Arrangement]].
+Visitors holding [[Passport|passports]] from certain countries may obtain visas through streamlined processes:
+* Nationals of 36 countries, comprising the 27 [[EU member states]], the four [[EFTA]] member states, the [[United Kingdom]], and four [[European microstates]], may apply for an [[eVisitor]] visa (subclass 651) online without a visa application charge.
+* Nationals from 34 countries and territories may apply for an [[Electronic Travel Authority]] (subclass 601) using the Australian ETA mobile application upon payment of a service charge.
+Since 1 September 2015, Australia has ceased issuing visa labels as evidence of visa status, with all visas [[Electronic visa|issued and recorded electronically]]. Visa holders can access their visa records and conditions through Visa Entitlement Verification Online (VEVO), a [[Digital identity in Australia#Digital identity verification services|digital verification service]] provided by the [[Department of Home Affairs (Australia)|Department of Home Affairs.]]
+==Visa policy map==
+[[File:Visa policy of Australia.svg|thumb|none|800px|Visa policy of Australia
+{{legend|#ED1C24|Australia}}
+{{legend|#1191E5|[[Special Category Visa]]}}
+{{legend striped|#B5E61D|#DDF395|eVisa or Electronic Travel Authority{{in5}}}}
+{{legend|#DDF395|eVisa}}
+{{legend|#B5E61D|Electronic Travel Authority}}
+{{legend|#C0C0C0|Online Visa}}]]
+In 1996, the Electronic Travel Authority system (ETA) was launched. The system allows visas to be issued electronically and linked to the applicant's passport, eliminating paper application forms. Australia was the first country in the world to launch electronic visas.
+==Visa exemption==
+===Special purpose visa===
+A [[special purpose visa]] is a visa exemption given by operation of law to certain foreign nationals in Australia to whom standard visa and immigration clearance arrangements do not apply. It effectively exempts certain persons from the normal processes for entry into Australia. These include members of the Royal Family and the members of the Royal party, guests of Government, [[Status of forces agreement]] forces members including civilian component members, Asia‑Pacific forces members, Commonwealth forces members, foreign armed forces dependents, foreign naval forces members, airline positioning crew members and airline crew members, eligible transit passengers, persons visiting [[Macquarie Island]], eligible children born in Australia and Indonesian traditional fishermen visiting the [[Ashmore and Cartier Islands|Territory of Ashmore and Cartier Islands]].
+Holders of passports of the following countries can transit without a visa:
+A Transit visa is required for [[Gold Coast, Queensland|Gold Coast]] airport, and for [[Cairns]] airport and [[Sydney]] airport if staying overnight. Transit without a visa through [[Adelaide]] applies only to passengers departing on the same aircraft unless advance notice is given by the airline. In addition, those who need to leave the transit lounge for any reason must hold a valid Australian visa.
+==Online Visa==
+All Australian visas are [[electronic visa]]s since 2015, with details stored only in the Australian immigration database. Visa details are electronically linked to passport details. Physical labels or [[Passport stamp|stamps]] are no longer needed. Nearly all Australian visas can be applied for online.
+Short-term travellers with certain [[passport]]s benefit from reciprocal [[Travel visa#Visa exemption agreements|visa waiver agreements]] with [[Australia]]. These travellers still technically require a visa but obtain them through a streamlined online process, when staying for 3 months or less. Eligible visitors apply online for an [[Visa policy of Australia#Electronic Travel Authority (ETA) (subclass 601)|'''Electronic Travel Authority''' (ETA)]] or [[Visa policy of Australia#eVisitor (subclass 651)|'''eVisitor''']] visa depending on their nationality. Visitors eligible for an ETA may also apply through some [[travel agent]]s, [[airline]]s and specialist service providers. Many applications are granted in minutes, whereas others require further checking of information.
+===eVisitor (subclass 651)===
+The '''eVisitor''' was introduced on 27 October 2008, replacing an older eVisa system, to create a reciprocal short stay travel arrangement for nationals of Australia and the European Union, while still maintaining the universal visa system. On 23 March 2013 the business and tourist purpose {{proper name|eVisitors}} visas were merged into a single application.
+The eVisitor is issued free of charge and allows the holder to visit Australia for unlimited times, up to 3 months per visit, in a 12-month period for tourism or business purposes. Applicants must also satisfy the health and character requirements as for other visas.
+Holders of passports of the following countries may apply for eVisitor:
+{|style="border-radius:1em; box-shadow:0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color:white; border:1px solid white; padding:5px"
+|style=width:40em|
+*{{flagicon|EU}} All [[Member state of the European Union|European Union member states]]
+*{{flagicon|EFTA}} All [[European Free Trade Association]] member states
+{{columns-list|colwidth=12em|gap=0|
+*{{flag|Andorra}}
+*{{flag|Monaco}}
+*{{flag|San Marino}}
+*{{flag|United Kingdom}}{{efn|Only [[British citizens]] are eligible to apply for eVisitor.}}
+*{{flag|Vatican City}} }}
+|}
+The grant rate of eVisitor has been consistently high over the years, never dropping below 98.5%. In the second quarter of 2026 the lowest approval rates for tourism applications were for the nationals of [[Romania]] (82.1%), [[Lithuania]] (88.6%) with all other countries having a grant rate above 95% in 2026. There is still a major difference in approval rates between these 2 countries and the rest even 10 years after the European Commission was notified.
+The [[European Commission]] ruled that the eVisitor's 'autogrant' treatment is not an equivalent to the Schengen visa application procedures.  Applications for countries deemed high risk, i.e. not ETA, are routinely processed manually rather than via 'autogrant' and they are subject to additional documents prior to arrival, which is typical for a proper visa.
+Australia's SmartGate entry system for automatically processing through passport control at the time of introduction could only be used for countries on ETA list, not by countries on eVisitor list.
+According to HPI (Henley Passport Index) methodology pre-departure government approval, like eVisitor manual processing is not considered as visa free.
+The eVisitor in the last quarter of 2013 was granted automatically to 85.8% of applicants but the rates differed significantly among countries. The lowest automatically granted rates in the 4th quarter were for nationals of Bulgaria (16.2%), Romania (18.3%), [[Czech Republic]] (58.6%), Lithuania (59.3%), Latvia (62.4%) and [[Slovakia]] (66.3%) with all other countries having an automatic grant rate above 70%.
+===Electronic Travel Authority (ETA) (subclass 601)===
+{{see also|electronic travel authority}}
+Development of the ETA system commenced in January 1996. It was first implemented in Singapore on a trial basis on 11 September 1996, for holders of Singapore and US passports travelling on Qantas and Singapore Airlines. Implementation of online applications began in June 2001. The current ETA came into effect on 23 March 2013 replacing older ETAs (subclass 976, 977 and 956) while offering a single authorization for both tourist and business purposes.
+The ETA allows the holder to visit Australia for unlimited times, up to 3 months per visit, in a 12-month period for tourism or business purposes. The application requires a service charge of [[Australian dollar|A$]]20. Applicants must also satisfy the health and character requirements as for other visas.
+Holders of passports of the following countries and territories may apply for an ETA:
+Holders of passports of certain countries eligible for eVisitor may also apply for an ETA:
+{|style="border-radius:1em; box-shadow:0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color:white; border:1px solid white; padding:5px"
+|style=width:36em|{{columns-list|colwidth=12em|gap=0|
+*{{flag|Andorra}}
+*{{flag|Austria}}
+*{{flag|Belgium}}
+*{{flag|Denmark}}
+*{{flag|Finland}}
+*{{flag|France}}
+*{{flag|Germany}}
+*{{flag|Greece}}
+*{{flag|Iceland}}
+*{{flag|Ireland}}
+*{{flag|Italy}}
+*{{flag|Liechtenstein}}
+*{{flag|Luxembourg}}
+*{{flag|Malta}}
+*{{flag|Monaco}}
+*{{flag|Netherlands}}
+*{{flag|Norway}}
+*{{flag|Portugal}}
+*{{flag|San Marino}}
+*{{flag|Spain}}
+*{{flag|Sweden}}
+*{{flag|Switzerland}}
+*{{flag|United Kingdom}}{{efn|Only [[British citizens]] and [[British Nationals (Overseas)]] are eligible to apply for an ETA.}}
+*{{flag|Vatican City}} }}
+|}
+In recent years, reports have surfaced that Malaysian nationals are being screened more carefully, with some applicants required to submit additional documents, such as bank statements and proof of employment or to show ties to their country of origin. The ETA may not be granted within 72 hours in these cases.
+===Holiday/visitor visas===
+{{as of|August 2025}} there are six types of holiday visas. These include:
+* Visitor visa – for people who need to come to Australia for a short duration for tourism or business purposes. They are issued for periods up to three, six, or twelve months. Eligible Chinese Citizens can be issued 10-year visa as of 2017 only when applying from China. Eligible Citizens of [[Timor-Leste]] and all [[ASEAN|ASEAN Countries]] can be issued 10-year visa as of 2024.
+* [[Working Holidays in Australia|Working holiday visa]] (subclass 417){{efn|name=out}} – for people 18 to 30 years of age, who are interested to have an extended holiday while supplementing their funds with short-term work of up to 12 months (with a maximum of 6 months with one employer) and who come from Belgium, Canada, Cyprus, Denmark, Estonia, Finland, France, Germany, Hong Kong, Ireland, Italy, Japan, Malta, Netherlands, Norway, South Korea, Sweden, Taiwan or the United Kingdom.
+* Work and holiday visa (subclass 462){{efn|name=out}} – for people 18 to 30 years of age, who are interested to have an extended holiday while supplementing their funds with short-term work of up to 12 months (with a maximum of 6 months with one employer) and who come from Argentina, Bangladesh, Brazil, Chile, China, Czech Republic, Indonesia, Malaysia, Peru, Poland, Portugal, Slovakia, Slovenia, Spain, Thailand, Turkey, the US, Uruguay or Vietnam.
+===Other types of visa===
+* Partner, Fiancé and Family Members visa – for family members (partners, parents or children) of Australian citizens or permanent residents or of eligible New Zealand citizens. There is a large number in this group of visas, including Provisional Partner visa (subclass 309{{efn|name=out}} and subclass 820{{efn|name=inout}}) and Migrant Partner visa (subclass 100{{efn|name=out}} and subclass 801{{efn|name=inout}}), Fiancé, Prospective Marriage visa (subclass 300). Family Member visas including Child, Parent, Aged dependant relative, Remaining relative and Carer.
+*[[Australian Antarctic Territory]] – an environmental authorisation must be obtained, based on an environmental impact assessment (EIA) submitted by the organiser of the activity. In some cases, where an activity organised in another country party to the Treaty and Protocol, Australia will recognise an authorisation provided by that country. As well as an environmental authorisation, permits are required for certain activities.
+*[[Christmas Island]] – Passports and visas are not required when travelling from the Australian mainland. However, photographic identification must be produced for clearance through Customs and Immigration. Normal Australian Customs and Immigration procedures apply when entry is made from outside Australia.
+*[[Cocos (Keeling) Islands]] – Passports and visas are not required when travelling from the Australian mainland. However, photographic identification must be produced for clearance through Customs and Immigration. Normal Australian Customs and Immigration procedures apply when entry is made from outside Australia.
+*[[Heard Island and McDonald Islands]] – a ''permit to enter and undertake activities in the Territory of Heard Island and McDonald Islands'' is required and is issued by the [[Australian Antarctic Division]].
+*[[Macquarie Island]] – a written authorisation of the Director of National Parks and Wildlife is required.
+*[[Norfolk Island]] – From 1 July 2016 all movements between Norfolk Island and Australian mainland are considered as domestic movements, however all passengers are still required to carry passports or, for Australian citizens, some type of photographic identification and pass Customs and Immigration. Normal Australian Customs and Immigration procedures apply when entry is made from outside Australia. Passengers not carrying their passports are not eligible to purchase duty-free goods on Norfolk Island.
+==Overstaying visa==
+Foreign nationals who remain in Australia after their visa has expired are termed overstayers. Official government sources put the number of visa overstayers in Australia at approximately 50,000. This has been the official number of [[illegal immigrant]]s for about 25 years and is considered to be low. Other sources have placed it at up to 100,000, but no detailed study has been completed to quantify this number, which could be significantly higher.
+==Reciprocity issues==
+Whilst nationals of all member states of the [[European Union]] and [[Schengen Agreement|Schengen]] associated countries were entitled to use the eVisitor system since 27 October 2008, the [[European Commission]] assessed whether the eVisitor visa fully satisfied reciprocity requirements. In its ''Seventh report on certain third countries' maintenance of visa requirements in breach of the principle of reciprocity'' from 2012, the European Commission found that in principle, the eVisitor provided equal treatment of the nationals of all member states and Schengen associated countries. However, while the average autogrant rate was high (86.36%), the quarterly reports on eVisitor application statistics showed that applications by nationals of some member states were mainly processed manually. Autogrant rates for Bulgaria and Romania were at just 18% and 23%, as the majority of applications were sent for additional examination. The Commission therefore engaged to continue to closely monitor the processing of eVisitor applications. The Commission would submit its assessment of whether eVisitor was equivalent to the Schengen visa application process in a separate document in parallel with the assessment of the Final Rule on ESTA. The [[Schengen Area]] does not have visa requirements in place for short-term stays of Australian nationals. The [[United Kingdom]] and [[Republic of Ireland|Ireland]] are exempt from this particular EU policy, but still do not impose any short-term visa requirements on Australians.
+In 2014, [[Bulgaria]], [[Cyprus]] and [[Romania]] notified the [[European Commission]] that they considered Australia's low rate of automatically granted eVisitor authorisations for their nationals tantamount to a normal visa requirement for their nationals. Implications were that if the notification were accepted the EU might suspend the visa exemption for certain categories of Australian nationals, and at the latest six months after publication of the regulation, the Commission might decide to suspend the visa-free access to all Australian nationals.
+Some countries regard the ETA as being equivalent to visa-free travel when deciding whether to grant the same to Australians wishing to enter their territory. The [[United States]], for example, offers its [[Visa Waiver Program]] to Australian passport holders, and one of the conditions for joining this scheme is that "Governments provide reciprocal visa-free travel for U.S. citizens for 90 days for tourism or business purposes". However, the United States has required from January 2009 a similar ETA, called the [[Electronic System for Travel Authorization]], from nationals of Australia. As of December 1998, Japan also granted visa-free access to Australians. Other ETA eligible countries and territories [[Canada]], [[Hong Kong]], [[Malaysia]], [[Singapore]], [[South Korea]] and [[Taiwan]] also grant visa-free access to Australians while [[Brunei]] grants Australians a 30-day visa on arrival.
+* [https://www.homeaffairs.gov.au/ Department of Home Affairs]
+* ETA:
+** [https://www.eta.homeaffairs.gov.au/ETAS3/etas/ Australian Government - Electronic Travel Authority]
+** [https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601 Department of Home Affairs - ETA (Visitor) (Subclass 601)]
+* eVisitor:
+** [https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651 Department of Home Affairs - eVisitor]

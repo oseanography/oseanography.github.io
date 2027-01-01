@@ -1,0 +1,189 @@
+{{short description|none}}
+{{Use Canadian English|date=September 2026}}
+{{Use dmy dates|date=September 2026}}
+Visitors to [[Canada]] must obtain a [[Travel visa|visa]] from one of the [[List of diplomatic missions of Canada|Canadian diplomatic missions]] unless they are citizens from one of the visa-exempt countries.
+All visa-exempt travellers to Canada (except [[United States citizens]] and [[green card|permanent residents]]) have been required to obtain an [[Electronic Travel Authorization]] (eTA) when arriving in Canada by air since 10 November 2016. Travellers were able to apply early as of 1 August 2015.
+==Visa policy map==
+[[File:Visa policy of Canada.svg|thumb|none|800px|Visa policy of Canada
+{{legend|#ED1C24|Canada}}
+{{legend|#008000|Visa not required, eTA not required (6 months)}}
+{{legend|#B5E61D|eTA required for travel by air, not required by land or sea. For travel by sea from Saint Pierre and Miquelon, an eTA is still required (6 months)}}
+{{legend|#D9D9D9|Visitors who held a Canadian visa within the last 10 years or currently hold a valid U.S. non-immigrant visa do not need a visa for air travel, but an eTA is required. For travel by land or sea, a visa is required}}
+{{legend|#C0C0C0|Visa required}}]]
+==Visa exemption==
+Holders of ordinary passports issued by the following countries and territories are able to visit Canada without a visa for a period of up to 6 months. They are required to obtain an eTA if they arrive by air, except for U.S. citizens, U.S. [[green card|permanent residents]], and citizens of France residing in [[Saint Pierre and Miquelon]] arriving directly from the territory, who are exempt from the eTA requirement and are barred from applying for an eTA. Citizens of certain countries must arrive by air when not holding a Canadian visa.
+{|style=" border-radius:1em; box-shadow: 0.1em 0.1em 0.5em rgba(0,0,0,0.75); background-color: white; border: 1px solid white; margin:10px 0px; padding: 5px;"
+|colspan="3"|
+*{{flagicon|European Union}} All [[Member state of the European Union|European Union member states]]{{efn|For [[Romania]]n citizens, the visa exemption is only applicable to holders of [[biometric passport]]s.}}
+*{{flagicon|EFTA}} All [[European Free Trade Association]] member states
+|-
+|
+*{{flag|Andorra}}
+*{{flag|Australia}}
+*{{flag|Bahamas}}
+*{{flag|Barbados}}
+*{{flag|Brunei}}
+*{{flag|Chile}}
+*{{flag|Hong Kong}}{{efn|For holders of [[Hong Kong Special Administrative Region passport]]s.}}
+*{{flag|Israel}}{{efn|For holders of [[Israeli passport|national Israeli passports]] only.}}
+|valign="top"|
+*{{flag|Japan}}
+*{{flag|Monaco}}
+*{{flag|New Zealand}}
+*{{flag|Papua New Guinea}}
+*{{flag|Qatar}}
+*{{flag|Samoa}}
+*{{flag|San Marino}}
+*{{flag|Singapore}}
+|valign="top"|
+*{{flag|Solomon Islands}}
+*{{flag|South Korea}}
+*{{flag|Taiwan}}{{efn|For holders of ordinary passports issued by the [[Ministry of Foreign Affairs (Taiwan)|Ministry of Foreign Affairs]] in Taiwan that include their [[National identification card (Taiwan)|national identification number]].}}
+*{{flag|United Arab Emirates}}
+*{{flag|United Kingdom}}{{efn|For [[British citizen]]s; [[British Overseas Territories citizen]]s of [[Anguilla]], [[Bermuda]], [[British Virgin Islands]], [[Cayman Islands]], [[Falkland Islands]], [[Gibraltar]], [[Montserrat]], [[Pitcairn Islands]], [[Saint Helena]], and [[Turks and Caicos Islands]]; [[British Nationals (Overseas)]]; [[British subject]]s with [[right of abode in the United Kingdom]]; and [[British Overseas citizen]]s readmissible to the United Kingdom.}}
+*{{flag|United States}}{{efn|For [[United States nationality law|U.S. nationals]] holding any proof of nationality; and U.S. permanent residents holding a [[green card]] or a valid alien documentation identification and telecommunication (ADIT) stamp, in addition to a valid passport, [[U.S. re-entry permit]] or U.S. refugee travel document.}}
+*{{flag|Vatican City}}
+|}
+|-
+|
+{{Incomplete list|date=July 2017}}
+* Unknown: Andorra, Cyprus, Liechtenstein, Portugal, Switzerland, Vatican
+*Australian, Barbados, British, Irish, New Zealand, Papua New Guinean, Samoa, Singaporean, Solomon Islands and United States citizens have never needed a visa to gain access to Canada
+[[File:Visa policy of Canada in 1978.png|thumb|right|450px|Visa policy of Canada in March 1978 {{legend|#ff0000|Canada}}{{legend|#2196f3|Visa free access}}]]
+*February 1949: Turkey (cancelled in 1987)
+*1 July 1949: Sweden
+*15 October 1949: Denmark
+*1 December 1949: Belgium and Luxembourg
+*1 January 1950: Netherlands
+*1 April 1950: Norway
+*1 May 1950: France?
+*15 April 1952: Monaco?
+*9 November 1952: Italy
+*1 May 1953: Germany?
+*1956: Austria
+*1 January 1959: Finland
+*30 October 1959: Greece (?)
+*25 January 1960: Spain (?)
+*1 November 1962: Iceland
+*15 November 1962: San Marino
+*20 September 1964: Japan
+*9 March 1984: Israel
+*1 November 1984: Brunei
+*1 May 1994: South Korea
+*1 August 1995: Slovenia
+*1 July 1997: Hong Kong
+*27 September 2006: Estonia
+*31 October 2007: Czech Republic (resumed), Latvia
+*29 February 2008: Hungary (resumed), Lithuania, Poland and Slovakia
+*28 March 2009: Croatia
+*22 November 2010: Taiwan
+*14 November 2013: Czech Republic (resumed)
+*22 November 2014: Chile (resumed)
+*1 December 2016: Mexico (resumed)
+*1 December 2017: Bulgaria and Romania
+*5 June 2018: United Arab Emirates
+*25 November 2025: Qatar
+*N/A: South Africa
+*28 September 1978: Cuba, Ecuador, El Salvador, Ghana and Uganda
+*1 December 1978: Iran
+*20 December 1979: Chile (was resumed on 1 February 1995)
+*25 September 1980: Haiti
+*15 October 1981: India
+*7 September 1983: Bangladesh and Sri Lanka
+*14 March 1984: Guatemala, Guyana, Jamaica and Peru
+*21 November 1985: Dominican Republic
+*17 July 1986: Portugal (was resumed)
+*7 January 1987: Gambia, Sierra Leone, Mauritius, Tanzania, Turkey
+*6 July 1987: Brazil
+*18 September 1987: Bolivia and Honduras
+*4 December 1987: Fiji
+*7 September 1988: Panama
+*28 November 1988: Nicaragua
+*11 December 1988: Trinidad and Tobago
+*6 August 1990: Argentina and Kenya
+*16 May 1991: Tonga
+*4 May 1992: Belize, Lesotho, Malawi, Paraguay, Seychelles, Suriname, Uruguay and Zambia
+*1 August 1995: Venezuela
+*5 June 1996: Chile (was resumed in 2014)
+*8 October 1997: Czech Republic (was resumed in 2007 until 13 July 2009)
+*5 December 2001: Dominica, Grenada, Hungary (was resumed in 2008), Kiribati, Nauru, Tuvalu, Vanuatu, Zimbabwe
+*5 September 2002: Saudi Arabia
+*24 September 2002: Malaysia
+*11 May 2004: Costa Rica
+*13 July 2009: Czech Republic (was resumed in 2013) and Mexico (was resumed in 2016 until 29 February 2024)
+*13 September 2012: Botswana, Eswatini,  Namibia, Saint Lucia, and Saint Vincent and the Grenadines
+*22 November 2014: Saint Kitts and Nevis
+*27 June 2017: Antigua and Barbuda
+*29 February 2024: Mexico
+|}
+===Electronic Travel Authorization (eTA)===
+In December 2013, the Canadian government announced intention to introduce a system named Electronic Travel Authorization (eTA), similar to the U.S. [[Electronic System for Travel Authorization]] (ESTA), as part of an action plan to establish a common approach to screening visa-exempt foreign nationals. The [[Privacy Commissioner of Canada]] expressed concern over the plan.  Travellers were able to apply as early as August&nbsp;1, 2015 and the scheme went into full effect on November&nbsp;10, 2016.
+Visitors can apply through the website of [[Immigration, Refugees and Citizenship Canada]] (IRCC) and are required to pay a cost recovery fee of {{CAD|7}}. Visitors have to provide biographic details, passport and background information which includes additional citizenship, available funds, employment information and contact details. Applicants also have to answer questions about their health, immigration history and on any convictions they may have. Unlike a visa application, there are fewer questions in general and no question on their detailed travel plan. Following a risk assessment of the applicant, an eTA valid for multiple entries to Canada over a period of up to five years or until the passport's expiration date, whichever is shorter, should be issued.
+====Visa-exempt citizens====
+An eTA is mandatory for all visa-exempt citizens when arriving by air (except for U.S. citizens and U.S. permanent residents). However, an eTA is not necessary for overland entry via one of the [[List of Canada–United States border crossings|land border crossings with the U.S.]] or entry by sea, except entry by sea (excluding cruise ships) from Saint Pierre and Miquelon, in which case an eTA is still required. Following arrival at a port of entry, admission into Canada is given at the discretion of the [[Canada Border Services Agency]].
+====Substitute Visa====
+Citizens of the following countries who have held a Canadian visa in the past 10 years or who hold a valid non-immigrant U.S. visa may apply for an eTA, instead of a visa, to travel to Canada by air. However, a valid Canadian visa is still required for them to travel to Canada by land or sea.
+Most people using a UN refugee travel document to travel to Canada need a visitor visa.
+====eTA exemption for foreign nationals====
+The following foreign citizens are exempted from obtaining an eTA:
+* holders of a valid Canadian refugee travel document;
+* [[French nationality law|French citizens]] who reside in [[Saint Pierre and Miquelon]] and enter Canada directly from the territory;
+* holders of valid Canadian visas;
+* visitors, students or workers with valid temporary resident status who return after visiting only the United States or St. Pierre and Miquelon, provided that they return before the end of their authorized period of stay;
+* Foreign nationals who transit through a Canadian airport under the Transit Without Visa Program (TWOV) or China Transit Program (CTP);
+* Visiting armed force members from a designated state;
+* Air Crew members;
+* Persons who are conducting inspections of flight operation procedures or cabin safety of a commercial air carrier operating international flights and holding sufficient proof of valid documentation;
+* Holders of a valid diplomatic, official or service passport issued by [[#Visa exemption|one of the Visa-Exempt Countries and Territories]].
+In addition, persons on a flight that originates from or travels to the United States and stops in Canada for refuelling do not need an eTA, nor do those on a flight that has made an [[emergency landing]] in Canada.
+The following persons do not require an eTA to enter Canada by air, and are, in fact, barred from applying for an eTA:
+*{{flagicon|CAN}} [[Canadian citizens]] (including dual citizens)
+*{{flagicon|CAN}} [[Permanent residency in Canada|Permanent residents of Canada]] (including those who have not formally renounced their permanent residency)
+*{{flagicon|USA}} [[United States nationality law|U.S. citizens and nationals]]
+*{{flagicon|USA}} [[Green card|Lawful permanent residents of the U.S.]]
+====Canadian citizens and permanent residents====
+[[Canadian nationality law|Canadian citizens]] and [[Canada permanent resident card|permanent residents]] do not need a visa or an eTA to enter Canada. However, the travel documents required to enter Canada differ depending on their status.
+* [[Canadian citizens]], including [[dual citizens]], need a valid [[Canadian passport]] when travelling to Canada by air. Dual Canadian-American citizens can travel with a valid Canadian or U.S. passport. Other dual Canadian citizens cannot use a foreign passport alone to board a flight to or transit through Canada. Those required to use a foreign passport to enter or leave another country should travel with both passports.
+* Canadian [[Canada permanent resident card|permanent residents]] need a valid permanent resident card or permanent resident travel document as well as their valid foreign passport when travelling to Canada by commercial transportation.
+Canadian citizens who also have citizenship or nationality of a visa-exempt country (except the United States) and do not have a valid [[Canadian passport]] are barred from applying for an eTA and are required to enter Canada with a Canadian passport when arriving in Canada by air. However, those who have a flight to Canada in 10 days and meet the requirements can apply for a one-time special authorization online, which is valid for a maximum of 4 days from the applicants' travel starting date and a single entry to Canada. To be eligible, they must meet one of the following requirements:
+The special authorization does not apply to Canadian citizens who do not meet the requirements, or those who are entering Canada by land or sea. As U.S. passport holders are not required to apply for an eTA under any circumstances, this measure also does not apply to them, and they can continue to travel to Canada with their U.S. passports by air even if they do not have a Canadian passport.
+Permanent residents of Canada from visa-exempt countries are also barred from applying for an eTA and must travel with their valid [[Canada Permanent Resident Card|PR card]] or a one-time permanent resident travel document (PRTD) when travelling to Canada by air unless they hold a U.S. passport. Those without valid PR cards or PRTDs are not allowed to board a flight to Canada and, if they no longer wish to maintain their permanent resident status, must renounce it first in order to be eligible for an eTA. Alternatively, they may enter Canada by land or sea.
+During the early stages of the eTA system's rollout, Canadian dual citizens travelling without a Canadian or U.S. passport and Canadian permanent residents regularly had issues checking in for flights to Canada online as the airline systems could not find their eTA confirmation. These travellers were thus forced to check in at the airport. In some cases, travellers were denied boarding due to incorrect implementation of the eTA exemptions by airlines.
+==Transit==
+Foreign citizens who need to transit through Canada to reach their final destination and are not yet authorized to travel to Canada as visitors (with a visa, eTA or exemption) need a transit visa, unless they fulfil one of the conditions listed below.
+===Special waivers for travellers to and from the United States===
+The Transit Without Visa Program (TWOV) and the China Transit Program (CTP) allow certain non-visa-exempt nationals to transit through Canada on their way to and from the [[United States]] without a Canadian transit visa and without applying to obtain the eTA. To be eligible, they must fulfil the following criteria:
+Except for visitors who may enter Canada with proof of citizenship, an eTA or a temporary resident visa depending on their nationality, all other temporary residents must hold valid permits while in Canada, which must be applied before arrival, on arrival or after arrival. They may also need an eTA or a temporary resident visa in order to re-enter Canada.
+====Study permit on arrival====
+Holders of passports issued by Greenland and the United States, permanent residents of the United States, French citizens residing in St. Pierre and Miquelon and nationals of visa-exempt countries are eligible to apply for a study permit on arrival if holding sufficient documentations.
+Parents and grandparents of Canadian citizens or permanent residents can apply for the parent and grandparent super visa which allows them to stay for up to five years in Canada without renewing their status. Citizens of a visa-exempt country and U.S. permanent residents may also apply and receive the same benefit, but will not be given a visa label in their passport. Instead, they must also apply for an eTA after their application is approved in order to travel to Canada.
+Canadian citizens and persons who have been granted permanent residency (unless they have formally lost their permanent residence) are exempt from biometrics collection. The following categories of persons are also exempt:
+* U.S. citizens and nationals (not exempt if applying for permanent residence);
+* Citizens of visa-exempt countries and U.S. lawful permanent residents visiting Canada temporarily and holding a valid eTA;
+* Persons under 14 or over 79 years of age (not exempt for asylum applicants over 79);
+* Diplomats, cabinet ministers and heads of state;
+* Eligible persons transiting through Canada under the TWOV or CTP and holding a U.S. visa.
+On 24 September 2002, visa restrictions were reintroduced for [[Malaysia]]n citizens travelling to Canada because "the Malaysian passport and passport issuing system are vulnerable to abuse".
+On 26 March 2009, visa requirements were lifted for [[Croatia]]n citizens travelling to Canada because "immigration violation and visa application refusal rates for Croatian nationals have steadily decreased over the past five years, while the number of refugee claims and removals has remained low".
+Canadian citizens enjoy visa-free access to the [[Schengen Area]], which includes the [[Czech Republic]]. When the Czech Republic joined the European Union with 9 other countries in 2004, the [[European Union]] started a dialogue with the [[Government of Canada|Canadian government]] to lift visa requirements for citizens of these countries to receive ''visa reciprocity'' between all Schengen countries and Canada. The result was the lifting of visa requirements for Czech citizens in October 2007. However, on 16 July 2009, Canada reintroduced visa requirements for Czech citizens as the overstay percentage was very high because many [[Romani people|Roma]] filed for asylum. The EU urged Canada that "This highly regrettable situation should be brought to an end as soon as possible." In October 2013, following a contentious reform of the refugee determination system that significantly brought down the number of false asylum claims, Canada lifted visa requirement for Czech citizens effective immediately on November 14, 2013.
+On 12 May 2014, Canadian government sources announced a possible removal of visa requirements for Chilean citizens, following its participation as the 38th member of the US [[Visa Waiver Program]]. Visa requirements were finally lifted on 22 November 2014.
+In October 2014, it was reported that the [[Comprehensive Economic and Trade Agreement]] with the [[European Union]] might not be ratified by [[Bulgaria]] and [[Romania]] unless the visa requirement was lifted for their citizens by Canada. Under Canadian legislation, for a country to be added to the visa waiver list there should be less than 3% immigration violations and visa refusal rate of less than 3% over 3 years. For Bulgarians the immigration violation rate was 4.4% in 2013 and the average 3 year visa refusal rate was 15.76%. For Romanians the immigration violation rate was 2.7% in 2013 and the average 3 year visa refusal rate was 15%. Even though the thresholds are not absolute, Canadian authorities notified the EU that political manoeuvre is not possible when the difference between the threshold and rates is too big.
+Incumbent Prime Minister of Canada, [[Justin Trudeau]], committed to abolish visa requirements for Mexicans visiting Canada. On 28 June 2016, Trudeau announced that the visa requirements for Mexican nationals would be lifted on 1 December 2016, although many government officials were critical of the plan and advised against it. The risks identified include Mexico's weak passport controls, a potential rise in fake asylum claims, the increase of human and illegal drug trafficking, and the involvement of organized crime of some travellers. In addition, the U.S. can potentially tighten border controls which may slow the cross-border trades between the two countries and harm Canada's economy. Opposition parties criticized that the move was "a completely political [[quid pro quo]]" in exchange for the Mexican government to lift the ban on Canadian beef since 2003.
+On 31 October 2016, the Canadian government announced that Canada intended to lift visa requirement for Romanian and Bulgarian citizens on 1 December 2017.
+According to [[CBC News]], sources confirmed that after [[Donald Trump]] had been [[2016 United States presidential election|elected]] to the U.S. presidency on 8 November 2016, high-level meetings took place between officials at IRCC and other departments in order to prepare for a potential surge of asylum seekers and overstayers from Mexico, although the visa requirements will still be dropped on 1 December as planned. Some officials did state that Canada will reintroduce visa requirements if the number of asylum seekers is too high.
+On 24 November 2016, the Canadian government announced that starting from 25 November 2016, Mexican nationals can apply for the eTA online. However, Mexicans entering Canada before 1 December would continue to need a visa. On the same day, Mexican nationals could no longer apply for a visa online and had to apply on paper through a visa application centre. The visa requirement was lifted on 1 December as planned and the issuance of visas to Mexican nationals ceased, although [[Statistics Canada]] predicts that the net cost of lifting the visa requirement is over {{CAD|262 million}} in the next decade, which includes the additional immigration enforcement resources and the extra costs of processing asylum claims.
+As of 27 June 2017, holders of Antigua and Barbuda passports need a visa to enter Canada due to concerns regarding the integrity of Antigua and Barbuda's travel documents.
+On 1 December 2017, visa requirements were lifted for Bulgarian and Romanian citizens travelling to Canada.
+On 5 June 2018, visa requirements were lifted for Emirati citizens travelling to Canada.
+On 5 June 2018, the Canadian government announced that due to "a substantial increase in asylum claims and non-bona fide travel from Romania, with a concerning number of travellers using temporary and other non-electronic passports", Canada has immediately imposed visa restrictions on Romanian citizens who do not hold biometric passports and who did not obtain an eTA prior to 1 December 2017. These people's eTAs, if issued on or after 1 December 2017, are cancelled, and they must apply for a visa at their nearest Canadian visa application centres (VACs) or, if holding booking confirmation for travels booked prior to 5 June 2018 and depart before or on 18 June 2018, in person at a Canadian embassy in Bucharest, London, Rome or Vienna for same-day visa processing. Persons whose eTA was issued prior to 1 December 2017 or those who hold Romanian biometric passports are not affected by this restriction.
+On 6 June 2023, nationals of Antigua and Barbuda, Argentina, Costa Rica, Morocco, Panama, Philippines, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Seychelles, Thailand, Trinidad and Tobago, and Uruguay who had a Canadian visa in the previous 10 years or who held a valid U.S. non-immigrant visa became eligible to apply for an eTA instead of a visa to travel to Canada by air.
+On 29 February 2024, visa restrictions were reintroduced for [[Mexico|Mexican]] citizens visiting Canada as there was an increase in many asylum claims made by Mexican citizens that were rejected. In addition, there was a sharp increase in the number of Mexican nationals at the illegal crossings between Canada and the United States, using Canada as a transit point.
+On 25 November 2025, Canada lifted the visa requirement for citizens of Qatar.
+On 26 May 2026, nationals of Indonesia and Malaysia who had a Canadian visa in the previous 10 years or who held a valid U.S. non-immigrant visa became eligible to apply for an eTA instead of a visa to travel to Canada by air.
+* [[Visa requirements for Canadian citizens]]
+* [[Immigration to Canada]]
+* [https://www.canada.ca/en/services/immigration-citizenship.html Immigration, Refugees and Citizenship Canada]
+* [https://www.canada.ca/eta Electronic Travel Authorization (eTA) application]
+* [https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/offices/international-visa-offices.html List of visa offices outside Canada]
+{{Visa policy by country}}
+{{Visa Requirements}}

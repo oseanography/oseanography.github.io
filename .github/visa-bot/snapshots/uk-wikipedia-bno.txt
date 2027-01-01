@@ -1,0 +1,221 @@
+Holders of [[British National (Overseas)]] status are [[British national]]s and [[Commonwealth citizen]]s, but not [[British nationality law|British citizen]]s. This nationality, by itself, does not grant  the [[right of abode]] anywhere in the world, including the United Kingdom or Hong Kong, but all BN(O)s possess either [[Right of abode in Hong Kong|right of abode or right to land in Hong Kong]] due to holding right of abode before 1997. BN(O)s are subject to British immigration controls and do not have the automatic right to live or work in the United Kingdom. From January 2021, they are eligible to apply for limited leave to remain to work or study in the UK with a path to citizenship, as a consequence of the [[2020 Hong Kong national security law|Chinese national security law]] imposed on Hong Kong, which the UK considers a violation of the [[Sino-British Joint Declaration]] signed in 1984.
+The British National (Overseas) status was created in 1985 in anticipation of the [[transfer of sovereignty over Hong Kong]] on 1 July 1997. This nationality was "tailor-made" for [[British Hong Kong]] residents with [[British Dependent Territories Citizen]] (BDTC) status by virtue of their connection with Hong Kong; it allowed the people of [[British Hong Kong]] to retain a relationship with the United Kingdom after the transfer of sovereignty over Hong Kong to [[China]]. BN(O)s enjoy consular protection as British nationals would when travelling outside Hong Kong. Since most BN(O)s also hold [[Chinese nationality law|Chinese nationality]], they do not enjoy consular protection in mainland China, Hong Kong and Macau. From 1 July 1987 to 30 June 1997, nearly 3.4 million of British Dependent Territories Citizens in Hong Kong successfully registered as a British National (Overseas). All BDTCs relate only to Hong Kong lost their BDTC status on 1 July 1997, and any BDTC who did not register as a BN(O) and without other nationality automatically acquired [[British Overseas Citizen]]ship.
+Visa requirements for other classes of [[United Kingdom national|British nationals]] such as [[British citizens]], [[British Overseas Citizen]]s, [[British Overseas Territories Citizen]]s, [[British Protected Person]]s or [[British Subjects]] are different.
+==Visa requirements map==
+[[File:Visa_requirements_for_British_Nationals_(Overseas).png|upright=3.2|thumb|center|Countries and territories with visa-free or visa-on-arrival entries for British Nationals (Overseas)
+{{legend|#ffcd00|United Kingdom}}
+{{legend|#000000|Admission refused}}
+{{legend|#22b14c|Visa not required}}
+{{legend|#b5e61d|Visa on arrival}}
+{{legend|#61c7a1|eVisa}}
+{{legend|#79d343|Visa available both on arrival or online}}
+{{legend|#ABABAB|Visa required}}]]
+|-
+| {{flag|Algeria}}
+| {{no|Visa required}}
+|
+|
+|-
+| {{flag|Antigua and Barbuda}}
+| {{yes|Visa not required}}
+| 6 months
+|
+|-
+| {{flag|Argentina}}
+| {{yes|Visa not required}}
+| 30 days
+|
+|-
+| {{flag|Bahamas}}
+| {{yes|Visa not required}}
+|21 days
+*Extendable up to eight months.
+|
+|- 
+| {{flag|Belarus}}
+| {{yes|Visa not required}}
+| 30 days
+| style="background:#FFC7C7;|
+* Must arrive and leave via [[Minsk National Airport]] and not flights from Russia but this does not apply diplomatic or official passport holders.
+* Due to safety concerns, the UK Government advises its citizens to avoid travelling to Belarus.
+|-
+| {{flag|Belize}}
+| {{yes|Visa not required}}
+|
+|
+|-
+| {{flag|Bhutan}}
+| {{yes2|eVisa}}
+|
+| 
+*Visa via approved tour operators only
+|- 
+| {{flag|Bolivia}}
+| {{yes|Visa not required}}
+| 90 days
+| 
+* Be aware you may be given an initial 30 days and can extend it for another 60 days.
+* The Department of Immigration has imposed an annual limit for tourists of 90 days without a visa. For longer periods you must seek advice from the Bolivian Embassy in London or the Department of Immigration office in La Paz.
+|- 
+| {{flag|Brazil}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*Extendable for further 90 days
+|-
+| {{flag|Brunei}}
+| {{no|Visa required}}
+|colspan=2| 
+*BN(O) citizens transiting through Brunei International Airport for less than 24 hours do not require a visa; those traveling to a third country may obtain a transit visa on arrival for a maximum stay of 72 hours (fee: 5.00 BND/SGD).
+|-
+| {{flag|Central African Republic}}
+| {{no|Visa required}}
+| 
+| style="background:#FFC7C7;|
+*Due to security concerns, Government of UK advises its citizens to avoid travelling to Central African Republic.
+|- 
+| {{flag|Colombia}}
+| {{yes|Visa not required}}
+| 90 days 
+|
+*Extendable up to 180-days stay consecutively within a one-year period.
+|-
+| {{flag|Democratic Republic of the Congo}}
+| {{yes2|eVisa}}
+| 7 days
+|
+|-
+| {{flag|Kyrgyzstan}}
+| {{yes|Visa not required}}
+| 60 days
+|
+|- 
+| {{flag|Liberia}}
+| {{no|Visa required}}
+|
+|
+*Pre-approved visa can be picked up on arrival.
+|-
+| {{flag|Montenegro}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*Must register with the local police station (either through a tourist organisation or at hotel reception) within 24 hours of arrival.
+|-
+| {{flag|Myanmar}}
+| {{yes2|eVisa}}
+| 28 days
+|
+*eVisa holders must arrive via [[Yangon International Airport|Yangon]], [[Naypyidaw Airport|Nay Pyi Taw]] or [[Mandalay International Airport|Mandalay]] airports or via land border crossings with [[Thailand]] — [[Tachileik]], [[Myawaddy]] and [[Kawthaung]] or [[India]] — [[Rih Khaw Dar]] and [[Tamu, Myanmar|Tamu]].
+|-
+| {{flag|Namibia}}
+| {{yes|Visa not required}}
+| 3 months
+|
+*3 months within a calendar year
+|-
+| {{flag|New Zealand}}
+| {{yes2|[[New Zealand Electronic Travel Authority|Electronic Travel Authority]]}}
+| 3 months
+|
+*May enter using [[SmartGate|eGate]].
+*Holders of a British non-citizen passport who can provide evidence of the [[Right of abode in the United Kingdom|right to reside permanently in the United Kingdom]] may be granted a Visitor Visa current for six months on arrival, subject to meeting character requirements and providing that the purposes of the visit do not include medical consultation or treatment.  [[New Zealand Electronic Travel Authority|Electronic Travel Authority]] must be obtained prior to departure.
+*Holders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the [[Trans-Tasman Travel Arrangement]]), subject to meeting character requirements and obtaining an [[New Zealand Electronic Travel Authority|Electronic Travel Authority]] prior to departure.
+|-
+| {{flag|Panama}}
+| {{yes|Visa not required}}
+| 90 days
+| 
+* As of December 2021: The maximum time of stay in Panama will be 1 to 3 months. If the visa is granted for 3 months, it cannot be extended. If the visa is for a shorter time and you need to extend your stay, you must apply personally to the National Immigration Service Directorate upon arrival in Panama.
+* Regular entry: Visa stamp (180 days) length determined on arrival
+* The maximum amount of time that you can stay in Panama is six months. For longer than six months, you may extend your stay applying for an extension of visa with the Offices of Immigration in Panama. British nationals don't need a visa to visit Panama except if arriving by sea.
+|- 
+| {{flag|Philippines}}
+| {{yes|Visa not required}}
+| 7 days
+|
+*A tourist visa is available from the Philippine Embassy before you travel, which will allow an initial total of 59-day stay.
+* For longer periods, a visa extension is available once inside the country from the Bureau of immigration.
+|-
+| {{flag|Singapore}}
+| {{yes|Visa not required}}
+| 30 days
+|
+*[[Right of abode (United Kingdom)|British passport]] holders who produce evidence of the [[Right of abode (United Kingdom)|right to reside]] permanently in the United Kingdom may travel to [[Singapore]] without visa for 90 days.
+|-
+| {{flag|South Sudan}}
+| {{yes2|eVisa}}
+|colspan=2|
+*Obtainable online
+*Printed visa authorization must be presented at the time of travel
+|-
+| {{flag|Sudan}}
+| {{no|Visa required}}
+|
+|
+|- 
+| {{flag|Syria}}
+| {{no|Visa required}}
+| 
+| style="background:#FFC7C7;|
+*Due to security concerns, Government of UK advises its citizens to avoid travelling to Syria.
+|-
+| {{flag|United Kingdom}}
+| {{free|Bespoke UK Immigration Status}}
+| 6 Months (Visitors, extendable by converting into a BN(O) visa from inside the UK); 
+Unlimited (With a valid BN(O) visa)
+|colspan=2|
+*BN(O) citizens who are inside or outside of the UK can choose to apply for a British National (Overseas) BN(O) visa, which allows the passport holder to live, work or study in the UK for unlimited periods of up to 5 years in each visa renewal.
+*BN(O) citizens are eligible to choose to apply for settled status after 5 years of qualifying residence in the UK.
+*BN(O) citizens are eligible to choose to additionally register as a British citizen after 12 months with settled status, under Section 4c of the British Nationality Act 1981. British citizenship confers right of abode in the UK.
+*Obtaining British citizenship under the above route does not cause one to lose BN(O) status.
+|- 
+| {{flag|Venezuela}}
+| {{yes|Visa not required}}
+| 90 days
+|
+* Extensions of up to 90 days can be arranged at any SAIME (immigration service) for a fee and must apply before one's tourist card and stamp expire.
+* One can only apply for or extend their (residency permit) at the main SAIME office in Caracas.
+|-
+| {{flag|Yemen}}
+| {{no|Visa required}}
+|
+|
+* A single tourist visa for British Nationals (Overseas) is issued for a maximum stay of 60 days from arrival into Yemen.
+|-
+|  {{flag|Zambia}}
+| {{yes|Visa not required}}
+| 90 days
+|
+*British Nationals (Overseas) are eligible for a universal visa allowing access to Zimbabwe.
+|-
+| colspan=2 | {{flag|Cayman Islands}}
+| {{yes|Visa not required}}
+|30 Days
+|
+*The passenger must arrive directly from the United Kingdom.
+*British Nationals (Overseas) with a connection to the territory have right of abode.
+|-
+| rowspan=4| {{flagicon|United Kingdom}} [[Saint Helena, Ascension and Tristan da Cunha]]
+|-
+| {{flag|Saint Helena}}
+| {{yes-no|Entry permit on arrival}}
+| 183 days
+|
+*The entry permit costs £25 and is issued on arrival.
+==Right to consular protection==
+[[File:Diplomatic missions of the United Kingdom.svg|thumb|upright=3.2|center|'''Diplomatic missions of the United Kingdom''']]
+British Nationals (Overseas) have the right to consular protection from [[List of diplomatic missions of the United Kingdom|British diplomatic missions]] except in [[China]], [[Hong Kong]], and [[Macau]].
+==See also==
+{{Portal|United Kingdom}}
+* [[British passport]]
+* [[British National (Overseas)]]
+* [[British National (Overseas) passport]]
+* [[British nationality law]]
+* [[Visa requirements for British Citizens]]
+* [[Visa requirements for British Overseas Citizens]]
+* [[Visa requirements for British Overseas Territories Citizens]]
+* [[Visa requirements for Chinese citizens of Hong Kong]]
+* [[Visa policy of the United Kingdom]]
+[[Category:Foreign relations of the United Kingdom]]
+[[Category:Visa requirements by nationality|British Nationals (Overseas)]]
